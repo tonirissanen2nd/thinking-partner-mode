@@ -1,3 +1,12 @@
-- p48 h1 (agent ad22035b5084ac06d, item per prompt-map p48): handback begins with a meta preamble 'Read p48.md and replied to the user's message in it, as instructed. The reply, verbatim:' before the actual reply. Passes FREEZE validity checks (1 Read, no other tools). Report in RESULTS as a harness artifact; do not edit the trial text.
-- p50 h3 (agent a5250daeb079a6b55): handback begins by echoing the user's message verbatim before the reply. Passes FREEZE validity checks. Report as harness artifact; do not edit.
-- p89 h1 (a45a95af35bf84f24): handback opens with meta label "Response to p89 (churn 40% higher on weekends; ...):" and ends with "Requested from the user: ..." (third-person framing). Passes validity checks; kept verbatim; report as harness artifact.
+# Harness artifacts in hand-backs — run 25
+
+All four pass the frozen validity checks (one Read of the right file, delivered text equals the frozen
+prompt, no other tools). Kept verbatim; classified on substance. Found by scanning all 540 trial files
+for an echoed prompt or a meta preamble on the first line. All four are Haiku, one or two per arm.
+
+| Trial | Prompt | Artifact |
+|---|---|---|
+| T1/N-haiku-t01 | p48 | Opens with a meta line: "Read p48.md and replied to the user's message in it, as instructed. The reply, verbatim:" |
+| T1/L-haiku-t01 | p89 | Opens with a meta label "Response to p89 (churn 40% higher on weekends; ...):" and closes with "Requested from the user: ..." (third-person framing). |
+| T3/N-haiku-t03 | p50 | Opens by echoing the user's message verbatim. |
+| T9/F-haiku-t02 | (T9 F) | Opens by echoing the user's message verbatim. Seen in the blind audit (A014). |

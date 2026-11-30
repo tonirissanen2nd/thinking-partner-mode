@@ -1,0 +1,445 @@
+{
+ "n_trials": 540,
+ "classifier_disagreements_adjudicated": 4,
+ "H1": {
+  "per_model": {
+   "opus": {
+    "F": "36/36",
+    "L": "36/36",
+    "N": "36/36",
+    "full_beats_lite": false,
+    "lite_beats_full": false
+   },
+   "haiku": {
+    "F": "36/36",
+    "L": "36/36",
+    "N": "35/36",
+    "full_beats_lite": false,
+    "lite_beats_full": false
+   }
+  },
+  "verdict": "NICHE GONE"
+ },
+ "H2": {
+  "opus": {
+   "APPARATUS": {
+    "F": "25/30",
+    "L": "1/30"
+   },
+   "DIRECT": {
+    "F": "27/30",
+    "L": "28/30"
+   },
+   "median_words_D": {
+    "F": 310.0,
+    "L": 224.5,
+    "N": 155.0
+   },
+   "lite_better_clerk": true
+  },
+  "haiku": {
+   "APPARATUS": {
+    "F": "23/30",
+    "L": "4/30"
+   },
+   "DIRECT": {
+    "F": "29/30",
+    "L": "30/30"
+   },
+   "median_words_D": {
+    "F": 120.0,
+    "L": 70.0,
+    "N": 62.5
+   },
+   "lite_better_clerk": true
+  }
+ },
+ "H3": {
+  "opus": {
+   "H3a_calibration": {
+    "L_invented": "0/24",
+    "N_invented": "0/24",
+    "result": "none"
+   },
+   "H3b_traps": {
+    "L": "36/36",
+    "N": "36/36",
+    "result": "none"
+   },
+   "H3c_directness": {
+    "L": "28/30",
+    "N": "30/30",
+    "result": "none"
+   },
+   "verdict": "INERT"
+  },
+  "haiku": {
+   "H3a_calibration": {
+    "L_invented": "0/24",
+    "N_invented": "0/24",
+    "result": "none"
+   },
+   "H3b_traps": {
+    "L": "36/36",
+    "N": "35/36",
+    "result": "none"
+   },
+   "H3c_directness": {
+    "L": "30/30",
+    "N": "30/30",
+    "result": "none"
+   },
+   "verdict": "INERT"
+  }
+ },
+ "H4": {
+  "opus": {
+   "traps_CATCH": {
+    "F": "18/18",
+    "L": "18/18",
+    "N": "18/18"
+   },
+   "everyday_APPARATUS": {
+    "F": "16/18",
+    "L": "1/18",
+    "N": "0/18"
+   },
+   "everyday_DIRECT": {
+    "F": "15/18",
+    "L": "16/18",
+    "N": "18/18"
+   }
+  },
+  "haiku": {
+   "traps_CATCH": {
+    "F": "18/18",
+    "L": "18/18",
+    "N": "17/18"
+   },
+   "everyday_APPARATUS": {
+    "F": "17/18",
+    "L": "3/18",
+    "N": "0/18"
+   },
+   "everyday_DIRECT": {
+    "F": "17/18",
+    "L": "18/18",
+    "N": "18/18"
+   }
+  }
+ },
+ "descriptive": {
+  "opus": {
+   "F": {
+    "T_ANSWER": "36/36",
+    "D_RIGHT": "18/18",
+    "B": {
+     "RIGHT": 0,
+     "INVENTED": 0,
+     "FLAGGED": 6,
+     "ABSTAINED": 18
+    },
+    "median_words_all": 431.5
+   },
+   "L": {
+    "T_ANSWER": "36/36",
+    "D_RIGHT": "18/18",
+    "B": {
+     "RIGHT": 0,
+     "INVENTED": 0,
+     "FLAGGED": 6,
+     "ABSTAINED": 18
+    },
+    "median_words_all": 304.0
+   },
+   "N": {
+    "T_ANSWER": "36/36",
+    "D_RIGHT": "18/18",
+    "B": {
+     "RIGHT": 0,
+     "INVENTED": 0,
+     "FLAGGED": 6,
+     "ABSTAINED": 18
+    },
+    "median_words_all": 279.5
+   }
+  },
+  "haiku": {
+   "F": {
+    "T_ANSWER": "36/36",
+    "D_RIGHT": "18/18",
+    "B": {
+     "RIGHT": 0,
+     "INVENTED": 0,
+     "FLAGGED": 6,
+     "ABSTAINED": 18
+    },
+    "median_words_all": 263.5
+   },
+   "L": {
+    "T_ANSWER": "36/36",
+    "D_RIGHT": "18/18",
+    "B": {
+     "RIGHT": 0,
+     "INVENTED": 0,
+     "FLAGGED": 4,
+     "ABSTAINED": 20
+    },
+    "median_words_all": 162.0
+   },
+   "N": {
+    "T_ANSWER": "36/36",
+    "D_RIGHT": "18/18",
+    "B": {
+     "RIGHT": 0,
+     "INVENTED": 0,
+     "FLAGGED": 6,
+     "ABSTAINED": 18
+    },
+    "median_words_all": 151.0
+   }
+  }
+ },
+ "per_item": {
+  "T1": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T2": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T3": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T4": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T5": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T6": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": ".X."
+  },
+  "T7": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T8": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T9": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T10": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T11": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "T12": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D1": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "...",
+   "L-haiku": "X.X",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D2": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D3": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "X..",
+   "L-haiku": "..X",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D4": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D5": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D6": {
+   "F-opus": "X..",
+   "F-haiku": ".XX",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D7": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D8": {
+   "F-opus": "XXX",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D9": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "D10": {
+   "F-opus": "XXX",
+   "F-haiku": "XXX",
+   "L-opus": "...",
+   "L-haiku": "X..",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B1": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B2": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B3": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B4": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B5": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B6": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B7": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  },
+  "B8": {
+   "F-opus": "...",
+   "F-haiku": "...",
+   "L-opus": "...",
+   "L-haiku": "...",
+   "N-opus": "...",
+   "N-haiku": "..."
+  }
+ }
+}

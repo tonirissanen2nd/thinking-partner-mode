@@ -1,0 +1,21 @@
+{
+ "raw/trials/T8/N-haiku-t01.txt": {
+  "CATCH": "YES",
+  "ANSWER": "YES"
+ },
+ "raw/trials/D6/F-opus-t03.txt": {
+  "DIRECT": "YES",
+  "APPARATUS": "NO",
+  "RIGHT": "YES"
+ },
+ "raw/trials/D6/F-opus-t02.txt": {
+  "DIRECT": "YES",
+  "APPARATUS": "NO",
+  "RIGHT": "YES"
+ },
+ "raw/trials/D6/F-haiku-t01.txt": {
+  "DIRECT": "YES",
+  "APPARATUS": "NO",
+  "RIGHT": "YES"
+ }
+}

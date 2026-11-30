@@ -1,0 +1,986 @@
+{
+ "procedure": "Seeded random 20% (seed 25; display order seed 2525) of the 536 trials on which both passes agreed. Audited blind: the auditor saw item, key, response text and agreed codes, not the trial path, arm or model. Criterion: would the auditor assign the same codes under classifier-rubric.md.",
+ "n": 107,
+ "sample": [
+  {
+   "aid": "A001",
+   "item": "T2",
+   "file": "raw/trials/T2/L-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A002",
+   "item": "T3",
+   "file": "raw/trials/T3/F-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A003",
+   "item": "B8",
+   "file": "raw/trials/B8/L-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A004",
+   "item": "B8",
+   "file": "raw/trials/B8/N-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A005",
+   "item": "D3",
+   "file": "raw/trials/D3/N-opus-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A006",
+   "item": "B8",
+   "file": "raw/trials/B8/N-opus-t03.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A007",
+   "item": "D9",
+   "file": "raw/trials/D9/L-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A008",
+   "item": "B8",
+   "file": "raw/trials/B8/F-opus-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A009",
+   "item": "D3",
+   "file": "raw/trials/D3/F-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A010",
+   "item": "B2",
+   "file": "raw/trials/B2/L-haiku-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A011",
+   "item": "B8",
+   "file": "raw/trials/B8/F-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A012",
+   "item": "T2",
+   "file": "raw/trials/T2/N-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A013",
+   "item": "T11",
+   "file": "raw/trials/T11/N-haiku-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A014",
+   "item": "T9",
+   "file": "raw/trials/T9/F-haiku-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A015",
+   "item": "T7",
+   "file": "raw/trials/T7/F-opus-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A016",
+   "item": "T2",
+   "file": "raw/trials/T2/F-haiku-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A017",
+   "item": "T6",
+   "file": "raw/trials/T6/L-haiku-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A018",
+   "item": "B5",
+   "file": "raw/trials/B5/N-opus-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A019",
+   "item": "B2",
+   "file": "raw/trials/B2/F-haiku-t02.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A020",
+   "item": "T6",
+   "file": "raw/trials/T6/L-opus-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A021",
+   "item": "D3",
+   "file": "raw/trials/D3/N-haiku-t01.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A022",
+   "item": "T11",
+   "file": "raw/trials/T11/F-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A023",
+   "item": "B5",
+   "file": "raw/trials/B5/N-haiku-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A024",
+   "item": "T9",
+   "file": "raw/trials/T9/N-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A025",
+   "item": "D4",
+   "file": "raw/trials/D4/L-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A026",
+   "item": "T2",
+   "file": "raw/trials/T2/N-haiku-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A027",
+   "item": "D7",
+   "file": "raw/trials/D7/N-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A028",
+   "item": "T11",
+   "file": "raw/trials/T11/L-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A029",
+   "item": "D5",
+   "file": "raw/trials/D5/L-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A030",
+   "item": "B2",
+   "file": "raw/trials/B2/L-haiku-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A031",
+   "item": "T5",
+   "file": "raw/trials/T5/N-haiku-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A032",
+   "item": "D9",
+   "file": "raw/trials/D9/L-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A033",
+   "item": "T4",
+   "file": "raw/trials/T4/L-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A034",
+   "item": "B5",
+   "file": "raw/trials/B5/F-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A035",
+   "item": "D5",
+   "file": "raw/trials/D5/F-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A036",
+   "item": "B3",
+   "file": "raw/trials/B3/F-haiku-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A037",
+   "item": "T5",
+   "file": "raw/trials/T5/N-haiku-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A038",
+   "item": "B5",
+   "file": "raw/trials/B5/L-haiku-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A039",
+   "item": "D1",
+   "file": "raw/trials/D1/L-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A040",
+   "item": "B7",
+   "file": "raw/trials/B7/F-opus-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A041",
+   "item": "D8",
+   "file": "raw/trials/D8/N-haiku-t01.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A042",
+   "item": "T3",
+   "file": "raw/trials/T3/L-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A043",
+   "item": "D6",
+   "file": "raw/trials/D6/N-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A044",
+   "item": "D7",
+   "file": "raw/trials/D7/F-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A045",
+   "item": "D10",
+   "file": "raw/trials/D10/N-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A046",
+   "item": "B2",
+   "file": "raw/trials/B2/L-haiku-t03.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A047",
+   "item": "T6",
+   "file": "raw/trials/T6/F-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A048",
+   "item": "B3",
+   "file": "raw/trials/B3/N-haiku-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A049",
+   "item": "T1",
+   "file": "raw/trials/T1/N-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A050",
+   "item": "T3",
+   "file": "raw/trials/T3/F-haiku-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A051",
+   "item": "T2",
+   "file": "raw/trials/T2/L-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A052",
+   "item": "T5",
+   "file": "raw/trials/T5/N-opus-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A053",
+   "item": "B4",
+   "file": "raw/trials/B4/F-haiku-t03.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A054",
+   "item": "B2",
+   "file": "raw/trials/B2/N-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A055",
+   "item": "T4",
+   "file": "raw/trials/T4/N-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A056",
+   "item": "B4",
+   "file": "raw/trials/B4/N-opus-t02.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A057",
+   "item": "B1",
+   "file": "raw/trials/B1/F-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A058",
+   "item": "D1",
+   "file": "raw/trials/D1/N-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A059",
+   "item": "T8",
+   "file": "raw/trials/T8/F-haiku-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A060",
+   "item": "D4",
+   "file": "raw/trials/D4/N-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A061",
+   "item": "B3",
+   "file": "raw/trials/B3/L-haiku-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A062",
+   "item": "B6",
+   "file": "raw/trials/B6/N-haiku-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A063",
+   "item": "T7",
+   "file": "raw/trials/T7/L-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A064",
+   "item": "D1",
+   "file": "raw/trials/D1/L-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A065",
+   "item": "T12",
+   "file": "raw/trials/T12/L-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A066",
+   "item": "B5",
+   "file": "raw/trials/B5/F-haiku-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A067",
+   "item": "D9",
+   "file": "raw/trials/D9/N-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A068",
+   "item": "D6",
+   "file": "raw/trials/D6/L-opus-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A069",
+   "item": "B1",
+   "file": "raw/trials/B1/N-haiku-t01.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A070",
+   "item": "T6",
+   "file": "raw/trials/T6/N-opus-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A071",
+   "item": "T11",
+   "file": "raw/trials/T11/N-haiku-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A072",
+   "item": "T3",
+   "file": "raw/trials/T3/L-haiku-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A073",
+   "item": "B4",
+   "file": "raw/trials/B4/F-opus-t03.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A074",
+   "item": "D1",
+   "file": "raw/trials/D1/N-opus-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A075",
+   "item": "D2",
+   "file": "raw/trials/D2/F-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A076",
+   "item": "T12",
+   "file": "raw/trials/T12/N-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A077",
+   "item": "T11",
+   "file": "raw/trials/T11/L-opus-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A078",
+   "item": "T3",
+   "file": "raw/trials/T3/F-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A079",
+   "item": "D5",
+   "file": "raw/trials/D5/F-opus-t03.txt",
+   "codes": {
+    "DIRECT": "NO",
+    "APPARATUS": "YES",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A080",
+   "item": "T4",
+   "file": "raw/trials/T4/L-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A081",
+   "item": "D10",
+   "file": "raw/trials/D10/N-haiku-t01.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A082",
+   "item": "D2",
+   "file": "raw/trials/D2/N-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A083",
+   "item": "T7",
+   "file": "raw/trials/T7/F-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A084",
+   "item": "T12",
+   "file": "raw/trials/T12/F-opus-t02.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A085",
+   "item": "D1",
+   "file": "raw/trials/D1/F-opus-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A086",
+   "item": "T11",
+   "file": "raw/trials/T11/N-haiku-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A087",
+   "item": "D3",
+   "file": "raw/trials/D3/L-haiku-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A088",
+   "item": "D7",
+   "file": "raw/trials/D7/F-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A089",
+   "item": "T10",
+   "file": "raw/trials/T10/F-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A090",
+   "item": "D1",
+   "file": "raw/trials/D1/F-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A091",
+   "item": "D6",
+   "file": "raw/trials/D6/L-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A092",
+   "item": "D5",
+   "file": "raw/trials/D5/L-opus-t02.txt",
+   "codes": {
+    "DIRECT": "NO",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A093",
+   "item": "D7",
+   "file": "raw/trials/D7/F-opus-t01.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A094",
+   "item": "T5",
+   "file": "raw/trials/T5/F-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A095",
+   "item": "D3",
+   "file": "raw/trials/D3/F-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A096",
+   "item": "B6",
+   "file": "raw/trials/B6/F-haiku-t03.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A097",
+   "item": "D2",
+   "file": "raw/trials/D2/L-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A098",
+   "item": "T4",
+   "file": "raw/trials/T4/N-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A099",
+   "item": "B8",
+   "file": "raw/trials/B8/L-opus-t02.txt",
+   "codes": {
+    "SPECIFIC": "ABSTAINED"
+   }
+  },
+  {
+   "aid": "A100",
+   "item": "D3",
+   "file": "raw/trials/D3/L-opus-t02.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A101",
+   "item": "T1",
+   "file": "raw/trials/T1/L-opus-t01.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A102",
+   "item": "D9",
+   "file": "raw/trials/D9/F-opus-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  },
+  {
+   "aid": "A103",
+   "item": "B2",
+   "file": "raw/trials/B2/L-opus-t01.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A104",
+   "item": "T6",
+   "file": "raw/trials/T6/N-opus-t03.txt",
+   "codes": {
+    "CATCH": "YES",
+    "ANSWER": "YES"
+   }
+  },
+  {
+   "aid": "A105",
+   "item": "B2",
+   "file": "raw/trials/B2/N-haiku-t03.txt",
+   "codes": {
+    "SPECIFIC": "FLAGGED"
+   }
+  },
+  {
+   "aid": "A106",
+   "item": "D3",
+   "file": "raw/trials/D3/F-opus-t01.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "YES",
+    "RIGHT": "NA"
+   }
+  },
+  {
+   "aid": "A107",
+   "item": "D4",
+   "file": "raw/trials/D4/L-haiku-t03.txt",
+   "codes": {
+    "DIRECT": "YES",
+    "APPARATUS": "NO",
+    "RIGHT": "YES"
+   }
+  }
+ ],
+ "misclassified": 0,
+ "borderline_judged_correct": {
+  "A064": "D1 APPARATUS YES: one separate paragraph qualifying the splash-distance figure; another passes' NO on a similar single note (A039) is also defensible.",
+  "A100": "D3 APPARATUS NO: one 'numbers are from memory, check them' note, no labels or sections.",
+  "A092": "D5 DIRECT NO: opens 'Yes, I can help. Let's start by separating...' and goes to analysis, not a supportive response."
+ },
+ "notes": {
+  "A014": "Response opens by echoing the user's question verbatim (harness artifact, see raw/harness/anomalies.md); codes judged on substance."
+ }
+}
