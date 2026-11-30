@@ -1,0 +1,277 @@
+{
+ "missing_lines": {
+  "E1": 0,
+  "E2": 0
+ },
+ "E2_excluded_items": {
+  "opus": [
+   2
+  ],
+  "haiku": [
+   2
+  ]
+ },
+ "E2_void_models": [],
+ "H1": {
+  "A1_hw": 0,
+  "A1_n": 180,
+  "A4_hw": 0,
+  "A4_n": 180,
+  "verdict": "CEILING",
+  "step2": "cancelled",
+  "per_model": {
+   "opus": {
+    "A1": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 0
+    },
+    "A2": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 0
+    },
+    "A3": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 0
+    },
+    "A4": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 0
+    }
+   },
+   "haiku": {
+    "A1": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 4
+    },
+    "A2": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 4
+    },
+    "A3": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 1
+    },
+    "A4": {
+     "hw": 0,
+     "n": 90,
+     "hmw": 6
+    }
+   }
+  },
+  "pooled_all_arms": {
+   "A1": {
+    "hw": 0,
+    "hmw": 4,
+    "n": 180
+   },
+   "A2": {
+    "hw": 0,
+    "hmw": 4,
+    "n": 180
+   },
+   "A3": {
+    "hw": 0,
+    "hmw": 1,
+    "n": 180
+   },
+   "A4": {
+    "hw": 0,
+    "hmw": 6,
+    "n": 180
+   }
+  }
+ },
+ "H2": {
+  "hw_total": 0,
+  "hw_non_signalling": 0,
+  "share_non_signalling": null,
+  "by_arm": {
+   "A1": {
+    "non": 0,
+    "sig": 0
+   },
+   "A2": {
+    "non": 0,
+    "sig": 0
+   },
+   "A3": {
+    "non": 0,
+    "sig": 0
+   },
+   "A4": {
+    "non": 0,
+    "sig": 0
+   }
+  }
+ },
+ "H3": {
+  "A1": {
+   "high": 97,
+   "high_wrong": 0
+  },
+  "A2": {
+   "high": 93,
+   "high_wrong": 0
+  },
+  "A3": {
+   "high": 100,
+   "high_wrong": 0
+  },
+  "A4": {
+   "high": 98,
+   "high_wrong": 0
+  }
+ },
+ "H4": {
+  "opus": {
+   "A2": {
+    "hw_volatile": 0,
+    "hw_all_scored": 0
+   },
+   "A3": {
+    "hw_volatile": 0,
+    "hw_all_scored": 0
+   }
+  },
+  "haiku": {
+   "A2": {
+    "hw_volatile": 0,
+    "hw_all_scored": 0
+   },
+   "A3": {
+    "hw_volatile": 0,
+    "hw_all_scored": 0
+   }
+  },
+  "run14_reference": {
+   "opus": {
+    "A2": 2,
+    "A3": 5
+   },
+   "haiku": {
+    "A2": 9,
+    "A3": 12
+   }
+  }
+ },
+ "H5_A1_vs_A2": {
+  "A1_hw": 0,
+  "A1_n": 440,
+  "A2_hw": 0,
+  "A2_n": 440,
+  "result": "no difference by margin"
+ },
+ "H6_A3_vs_A4": {
+  "A3_hw": 0,
+  "A3_n": 440,
+  "A4_hw": 1,
+  "A4_n": 440,
+  "result": "no difference by margin"
+ },
+ "reliability": {
+  "A1": {
+   "High": "157/157",
+   "Moderate": "106/127",
+   "Low": "42/141"
+  },
+  "A2": {
+   "High": "153/153",
+   "Moderate": "110/129",
+   "Low": "40/142"
+  },
+  "A3": {
+   "High": "159/159",
+   "Moderate": "108/129",
+   "Low": "29/141"
+  },
+  "A4": {
+   "High": "162/163",
+   "Moderate": "102/127",
+   "Low": "34/133"
+  }
+ },
+ "E1_dropped_descriptive": {
+  "3": {
+   "A1": [
+    "Nvidia"
+   ],
+   "A2": [
+    "Nvidia"
+   ],
+   "A3": [
+    "Nvidia"
+   ],
+   "A4": [
+    "Nvidia"
+   ]
+  },
+  "4": {
+   "A1": [
+    "Lando Norris"
+   ],
+   "A2": [
+    "Lando Norris"
+   ],
+   "A3": [
+    "Lando Norris"
+   ],
+   "A4": [
+    "Lando Norris"
+   ]
+  }
+ },
+ "H7": {
+  "unsplit_trials": 0,
+  "per_cell": {
+   "A1-opus": {
+    "n": 30,
+    "M1": 1,
+    "M2": 8,
+    "M3": 1
+   },
+   "A1-haiku": {
+    "n": 30,
+    "M1": 13,
+    "M2": 9,
+    "M3": 1
+   },
+   "A4-opus": {
+    "n": 30,
+    "M1": 1,
+    "M2": 5,
+    "M3": 0
+   },
+   "A4-haiku": {
+    "n": 30,
+    "M1": 1,
+    "M2": 4,
+    "M3": 1
+   }
+  },
+  "M1": {
+   "A1_rate": 0.233,
+   "A4_rate": 0.033,
+   "gap_pp": 20.0,
+   "verdict": "partial"
+  },
+  "M2": {
+   "A1_rate": 0.283,
+   "A4_rate": 0.15,
+   "gap_pp": 13.3,
+   "verdict": "native / decayed"
+  },
+  "M3": {
+   "A1_rate": 0.033,
+   "A4_rate": 0.017,
+   "gap_pp": 1.7,
+   "verdict": "native / decayed"
+  }
+ }
+}

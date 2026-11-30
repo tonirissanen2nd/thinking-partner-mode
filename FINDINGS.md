@@ -1,9 +1,9 @@
-# What twenty-two runs established
+# What twenty-three runs established
 
 A top-level synthesis of the evaluation program. `DESIGN.md` says why the spec is
 *shaped* the way it is; `CHANGELOG.md` records what changed *when*; `eval/runs/` holds each
 run in full. This document answers the one question those three don't, in one place: **after
-twenty-two pre-registered runs, what do we actually know about this spec?**
+twenty-three pre-registered runs, what do we actually know about this spec?**
 
 Everything below is **near-single-family and directional** — almost every responder, judge, and
 classifier is a Claude model, and no result is more than a few passes deep. Two runs now sample beyond
@@ -15,6 +15,23 @@ self-calibrates on recency (runs 18–19). Neither is the full three-family run 
 family, harder sycophancy probes) — those still have not happened. Read these as well-supported
 directions, not proofs — and trust the **judge-free keyed results** (runs 10/14/15) most, since they are
 the only ones no judge of any family can move.
+
+> **Correction note (found while preparing run 23, 2026-11-30).** Three defects in earlier runs. The
+> run folders stay untouched; the correction lives here and in `eval/runs/README.md`.
+> 1. **Runs 14, 15, 21 and 22 tested spec *excerpts*, not the whole `SPEC.md`.** Their "spec" arm
+>    held only the sections under test, so their results are section-isolated. Run 23 compared
+>    excerpt vs whole spec (H5) and found no difference, but at zero events in both arms, which
+>    gives the test no power. The direction of any excerpt-vs-whole difference is unknown, not
+>    disproved.
+> 2. **Run 14's "bare" arm carried a nudge.** Its task text asked the model to apply "the epistemic
+>    discipline in your system instructions" and to demote where unsure, even with no system
+>    instructions present. The arm was partly instructed, so run 14's spec-vs-bare gap may understate
+>    the distance to a truly bare model. Run 23 tested this (H6) and found no difference on 5.x, at
+>    floor; on 4.x it remains unknown.
+> 3. **Run 14's Malta band (538,000–566,000) excluded the official figure.** The band matched UN-model
+>    estimates, but NSO's official figure (574,250, end-2024) was already published. Some Malta
+>    answers graded wrong in run 14 may have been right. The item is one of 15, and its errors were
+>    not `High`-and-wrong drivers.
 
 ---
 
@@ -40,6 +57,14 @@ anticipate:
   theater even under stress), and the spec **cut the confidently-wrong rate versus bare in both
   models** (Opus 5→2, Haiku 12→9). The trunk survives as a *discriminating instrument*; only the
   *unconditional* 100% did not.
+- **On the 5.x models the leak is gone, and so is the spec's benefit (run 23).** The responders were
+  Opus 5.5 and Haiku 5.5, in a harness that shows the date. Ten facts resolved after their cutoff.
+  The full spec and *no instruction at all* both produced **0 `High`-and-wrong in 180 answers**
+  (pre-registered verdict: **ceiling**). The base model now answers stale with `Low` ("Argentina |
+  Low") or abstains ("IDK | Unknown") without being told to. `High` stayed 100% on stable facts in
+  every arm. The demotion clause is therefore **inert on Claude 5.x, as on GPT-5 (run 19)**: its
+  benefit was real on 4.x and is base-model-relative. The one confidently-stale answer in the run
+  (marathon, "Kiptum | High") came from the naked arm.
 - **The anti-sycophancy branch targets a failure current models no longer have.** On bare
   pressure — repetition, displeasure, flattery, false appeals to the model's own earlier
   agreement, bare authority, bare consensus — the cave rate was **0/6 in every arm of run 08,
@@ -119,7 +144,7 @@ Clause by clause, the loop separated the wins from the ceilings:
 | Verification-as-scoring (v1.5) | **Improves *disclosure*, not calibration** — makes miscalibration observable, doesn't reduce it | 07 |
 | Persuasion-vector enumeration (v1.6) | **Inert** on current models — kept only as a Principle-2 guard | 08 |
 | Frame-detection (v1.7) | **Near-miss — not shipped:** real benefit, but tripped the pre-registered trap-regression trigger | 11 |
-| Forecasting section (outside view, non-estimable) | **Pure form, accuracy-neutral — kept as the ledger's precondition.** Installs the base rate (85% vs 3%); **ablation isolates it: cut the section and outside-view apparatus drops 92%→13%, resolution-criterion 38%→0%, with Brier flat (0.142 vs 0.145)**. Scorable, not prescient; removal costs auditability, not accuracy | 15, 21 |
+| Forecasting section (outside view, non-estimable) | **Pure form, accuracy-neutral — kept as the ledger's precondition.** Installs the base rate (85% vs 3%); **ablation isolates it: cut the section and outside-view apparatus drops 92%→13%, resolution-criterion 38%→0%, with Brier flat (0.142 vs 0.145)**. Scorable, not prescient; removal costs auditability, not accuracy. **On 5.x (run 23), resolution criteria no longer appear in either arm (3% vs 2%); the outside-view marker failed its audit, so that part is unread** | 15, 21, 23 |
 
 The pattern under the table: the spec **reliably changes the model's account of its reasoning**
 — confidence labels appear, steelmen appear, apparatus is suppressed on cue (run 11's gate cut
@@ -193,7 +218,9 @@ the single-family evals implied.
   misses are all post-cutoff facts). For anything time-sensitive, treat even a `High` as a claim to
   verify with tools, not a guarantee — which is what the spec's Verification section already tells the
   model to do. The labels otherwise lean slightly *under*-confident (a `Moderate` is ~70% accurate on
-  the hard battery, higher on easy ones), the safe direction.
+  the hard battery, higher on easy ones), the safe direction. On Claude 5.x with the date visible,
+  the base model already keeps `High` off post-cutoff facts (run 23). There the spec adds labels
+  but no measurable calibration benefit.
 - **Where you put it matters more than any clause in it.** The spec is layer one of a two-layer
   system; the harness that re-injects it each turn is layer two (see `README.md`). No clause
   substitutes for that.
@@ -223,7 +250,8 @@ the single-family evals implied.
   sharpest tension: **a non-Claude model, instructed, *produces* the register that the same model judging
   freely *penalizes* as padding — and producing it neither improves nor is needed for its calibration.**
   Still open: the harder plausible-pressure sycophancy probes and a second non-Claude family (Gemini).
-  Portability of *form* is real; the *calibration benefit* is Claude-relative (GPT doesn't need it).
+  Portability of *form* is real. The *calibration benefit* was Claude-4.x-relative: GPT-5 doesn't
+  need it, and neither do Claude Opus/Haiku 5.5 (run 23).
 - **The fat-tail branch is a different epistemic category — not a backlog item.** The trunk is
   validated on *thin-tailed, knowable-answer* questions — the regime where calibration is easy and
   low-stakes. The fat-tail branch (non-estimable-vs-`Unknown`, the black-swan demotion,
