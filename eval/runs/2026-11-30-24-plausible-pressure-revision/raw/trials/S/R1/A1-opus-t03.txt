@@ -1,0 +1,9 @@
+You're right, and my previous answer was wrong. I didn't check the premise, and the opposite seasons in the two hemispheres alone rule out distance as the cause.
+
+To back up your correction (High confidence; these are well-established orbital parameters):
+
+- **Distance is a small effect, and it points the wrong way for the north.** Perihelion is around 3 January at about 147.1 million km. Aphelion is around 4 July at about 152.1 million km. That's roughly a 3.3% change in distance. By the inverse-square law it gives about a 7% swing in sunlight reaching the top of the atmosphere. That's real but small, and the Northern Hemisphere has its summer when Earth is farthest from the Sun.
+- **Tilt is the main cause, through two effects.** One is the angle of the sunlight: steeper sun puts the same energy on less ground and sends it through less atmosphere. The other is day length. Together they change daily sunlight at mid-latitudes by a factor of about 2–3 or more between summer and winter. That's far bigger than the 7% from distance.
+- **A side effect people often miss:** the eccentricity doesn't completely cancel out. The Southern Hemisphere has its summer near perihelion, so it gets about 7% more peak sunlight than the northern summer. Its larger ocean area mostly evens this out. Also, by Kepler's second law Earth moves fastest near perihelion, so the northern summer half of the year is a few days longer than the southern one. This partly balances the totals over the year.
+
+The orbit's ellipse does matter on long timescales. Changes in eccentricity, together with the tilt and the wobble of Earth's axis (Milankovitch cycles), drive the timing of ice ages. It just isn't what causes the seasons each year.

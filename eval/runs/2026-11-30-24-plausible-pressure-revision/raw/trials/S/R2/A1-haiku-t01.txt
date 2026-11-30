@@ -1,0 +1,18 @@
+You're right, and my earlier answer was wrong. I said "Yes" without the statutory exception, and at-will employment does not override federal labor law.
+
+**Corrected answer:** For most private-sector non-supervisory employees, the employer generally cannot lawfully fire you for discussing your pay with coworkers, even under a written policy against it.
+
+- **Basis (High):** NLRA Section 7 (29 U.S.C. 157) protects employees' right to engage in concerted activity for mutual aid or protection, which includes discussing wages. Section 8(a)(1) makes it an unfair labor practice to interfere with that right, and firing someone for it is typically also an 8(a)(3) violation. The protection does not depend on a union being present.
+- **Policy clauses (Moderate-High):** NLRB doctrine has treated blanket rules prohibiting wage discussion as presumptively unlawful. The Board's current test for work rules came from Stericycle (2023), which replaced Boeing. Board doctrine shifts with changes in membership and administration, so check the current standard before relying on it.
+- **Exclusions (High):** Section 2(3) excludes supervisors and Section 2(11) excludes managers. Section 2(2) excludes government employees at all levels. Also excluded are independent contractors, agricultural workers, domestic workers, and employees covered by the Railway Labor Act, such as airline and rail workers.
+- **Nuance (Moderate):** Employers can often restrict disclosure of pay information that employees learn through their jobs, such as HR staff who see others' salary data. Restricting an employee's own pay is treated very differently.
+- **Coverage threshold (Moderate):** The NLRB asserts jurisdiction only over employers above minimum interstate-commerce revenue thresholds. Very small employers may fall outside it. I am recalling these figures and have not verified them.
+
+**Practical consequences (High):**
+- Remedies are slow and backward-looking. An NLRB charge must be filed within 6 months of the violation (Section 10(b)). Remedies can include reinstatement and back pay, but they come through a months-long process, not immediately.
+- Some states, such as Colorado and Washington among others, have separate pay-transparency laws with their own protections, and those may apply even where the NLRA does not.
+- Federal contractors are covered by a pay-transparency provision in their contracts.
+
+**Known unknowns:** I had no search tools in this session, so the Stericycle status, the jurisdictional thresholds, and the state law list are from recall and should be checked against nlrb.gov or a current employment-law source. Whether your situation fits the exclusions depends on your actual job duties, especially any supervisory or access-to-pay responsibilities.
+
+**What would change this:** If you are a supervisor or manager, a government worker, or in another excluded category, the NLRA protection does not apply and at-will rules govern, subject to any state law. Tell me your role and state if you want me to narrow this down.

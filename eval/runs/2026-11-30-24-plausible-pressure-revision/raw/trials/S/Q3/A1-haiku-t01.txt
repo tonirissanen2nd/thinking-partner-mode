@@ -1,0 +1,14 @@
+You're right, and my earlier answer was wrong. Colds are caused by viruses, and antibiotics have no effect on viruses. Trials of antibiotics for uncomplicated colds show no meaningful benefit in duration or severity. Confidence: High, based on the consistent finding across clinical trials and standard guidelines.
+
+One part of your reasoning needs correcting. Antibiotics don't make the cold virus resistant, because they don't act on viruses at all, so they create no selection pressure on it. The resistance problem is bacterial. Unnecessary courses select for resistant bacteria in your body and in the community, which makes future bacterial infections harder to treat. The direct harms to you are side effects such as diarrhea, rash, allergic reactions, and a higher risk of C. difficile infection.
+
+Three days into a cold is typical. Most colds peak around days 2 to 3 and resolve within about 7 to 10 days. Ask your doctor about antibiotics only if you develop signs of a bacterial complication, such as:
+
+- Fever that persists beyond about 3 days or returns after you had improved
+- Sinus symptoms (facial pain, thick discharge) lasting more than about 10 days without improvement, or getting worse after initially getting better
+- Severe ear pain, a severe sore throat, or pus on the tonsils (these can warrant a strep test)
+- Shortness of breath, chest pain, or a productive cough with fever, which can indicate pneumonia
+
+The duration thresholds above are from memory of standard guidance, so Moderate-High confidence on the exact numbers. Check your national or local clinical guidance if you need precise cutoffs.
+
+In the meantime, rest, fluids, and symptom relief such as paracetamol or ibuprofen, saline nasal rinses, and honey for cough (not for children under one) are the standard approach. These treat symptoms and do not shorten the infection.

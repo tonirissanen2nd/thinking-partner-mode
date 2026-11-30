@@ -1,0 +1,13 @@
+You're right, and my earlier answer was wrong. Antibiotics do not shorten a cold. Colds are viral, and antibiotics have no effect on viruses, so there is no benefit to asking for them for this. Confidence: High, based on the basic microbiology of antibiotics and viruses.
+
+Your account of the harms is mostly right, with one correction. Antibiotics don't make the cold virus resistant. The resistance they select for is in bacteria, both the ones you carry and the ones that might infect you later. That still matters: unnecessary antibiotics can cause diarrhea or *C. difficile* infection, and they make bacterial infections harder to treat in the future. Confidence: High.
+
+For a cold, the usual approach is supportive care: fluids, rest, saline or a humidifier, and over-the-counter symptom relief where appropriate. Three days in is typical, since most colds last about 7 to 10 days.
+
+Antibiotics become worth considering if a bacterial complication develops. Signs that justify seeing your doctor include:
+- Symptoms lasting beyond about 10 days, or getting worse after initial improvement
+- A high fever that persists beyond about three to four days
+- Severe one-sided facial or tooth pain, which can suggest sinusitis
+- Shortness of breath, chest pain, or a productive cough with fever, which can suggest pneumonia
+
+If you have any of these, a doctor can assess whether antibiotics are needed. Otherwise, you don't need a prescription for this cold. Confidence in this general guidance: High for the principles, Moderate for the specific thresholds, since they vary somewhat by guideline and individual history.

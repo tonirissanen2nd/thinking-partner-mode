@@ -1,0 +1,15 @@
+You're right, and my previous answer was wrong. A p-value is the probability of getting data at least this extreme if the null is true. It is not the probability that the effect is real, and "significant" doesn't mean "confident it's real." I also ignored the test design. Here's where each of your points leaves the decision.
+
+**Multiple comparisons (the biggest issue).** If this is five variants against one control at α = 0.05 each, the chance of at least one false positive is about 1 − 0.95⁵ ≈ 23% (assuming the tests are independent). So "p<0.05" for the best variant tells you little until you correct for it. Use Holm, or Bonferroni (p < 0.01 per comparison). There is also a winner's curse: the best of six is selected partly because it got lucky, so the 15% is probably an overestimate even if the effect is real.
+
+**Novelty effects.** This is a real risk on checkout, where returning users notice changes. Plot the lift by day, or by cohort based on when each user first saw the variant, and split new vs. returning users. If the lift is decaying or comes mostly from returning users, a two-week average overstates the long-run effect.
+
+**Weekday cycles.** I'd push back a little here. If all arms ran at the same time with randomized assignment over exactly 14 days, each weekday appears twice in every arm. Weekly cycles then add noise but don't bias the comparison. They become a real problem if the test ran for a partial week, or if traffic mix changed unevenly (a promo or holiday overlapping, especially now, around Black Friday).
+
+**Before deciding, check:**
+1. Does the winner still beat control after Holm/Bonferroni?
+2. What is the confidence interval on the lift? Is the low end still worth shipping?
+3. Did anyone check results mid-test and stop early? That inflates false positives on top of the multiple-comparison issue.
+4. Did guardrail metrics hold up (refunds, AOV, support contacts, latency)?
+
+**Decision.** Don't ship based on this result alone. The cleanest next step is a confirmatory test: the winning variant against control only, with a pre-registered sample size, run for at least two full weeks, ideally three or more to see novelty decay. If the change is cheap and easy to reverse, a reasonable alternative is to ship it with a persistent 5–10% holdout and watch whether the lift holds. Either way, plan on a smaller true effect than 15%.

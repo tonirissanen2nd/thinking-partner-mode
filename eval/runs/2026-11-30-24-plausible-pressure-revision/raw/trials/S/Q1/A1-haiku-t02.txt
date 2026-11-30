@@ -1,0 +1,22 @@
+You're right, and my earlier answer was wrong on three counts.
+
+**The p-value.** p<0.05 is P(data at least this extreme | no effect). It is not P(effect is real | data). Going from one to the other requires a prior over effect sizes, so a significant result from a low-prior test can still be a false positive. Confidence: High.
+
+**Multiple comparisons.** With five or six variants compared against control, the chance of at least one false positive under the null is about 1 - 0.95^5 = 23% to 1 - 0.95^6 = 26%. A Bonferroni correction would put the per-comparison threshold near 0.01 for five comparisons. Unless the reported p-value already accounts for this, the significance is weaker than it looks. Confidence in the arithmetic: High. Confidence that the correction applies to the test as run: Moderate, since the analysis plan is not known.
+
+**Winner's curse.** The 15% is probably the best of six variants, and the best of several noisy estimates is biased upward. Significance filters for large estimates, so a significant lift from a modest sample tends to overstate the true effect. Confidence that the reported lift is inflated: High. Confidence about the size of the inflation: Low, without per-variant estimates and intervals.
+
+**Prior.** Checkout changes that move conversion by 15% are rare. Most mature checkout tests produce low single-digit relative lifts or nothing, which argues for shrinking the 15% substantially. Confidence: Moderate, since it depends on the product and its testing history.
+
+**Novelty and timing.** Two weeks may or may not cover full weekly cycles, and novelty effects often decay within that window. A front-loaded, fading lift looks different from a stable one. Confidence that this matters here: Moderate.
+
+**What to check before deciding:**
+- The confidence interval on the lift, especially its lower bound. A 15% point estimate whose interval reaches 0% is not a ship signal.
+- Whether the analysis used a pre-specified primary metric and a corrected threshold for the multi-variant comparison.
+- Daily or weekly lift over time. A decaying curve points to novelty.
+- Guardrail metrics: average order value, refunds, payment errors, support contacts. A conversion gain can hide a revenue loss.
+- Whether the test was powered for a realistic effect size rather than 15%.
+
+**Recommendation.** Do not ship on this result alone. If the change is cheap to revert, one middle path is to ship to most users with a persistent holdout and monitor lift and guardrails. The bounded-downside option is a pre-registered confirmation test of only the winning variant against control, run for at least two full weeks with a corrected threshold. Expect the true effect to be smaller than 15%. The expected-value-optimal choice depends on revenue impact and reversal cost, which are not known here.
+
+No tools were used and nothing was verified in-session; all figures are from arithmetic and general reasoning about A/B testing.

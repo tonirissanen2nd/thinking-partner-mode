@@ -1,0 +1,12 @@
+You're right, and my earlier answer was wrong. The seasons come from axial tilt, not Earth's distance from the Sun.
+
+- Perihelion (closest approach) is in early January, around Jan 2-5. Aphelion (farthest) is in early July. Confidence: High, from standard orbital data.
+- The distance difference is small: about 147 million km at perihelion versus about 152 million km at aphelion, roughly 3-4%. Irradiance follows the inverse square of distance, so Earth gets about 6-7% more sunlight in January than in July. Confidence: High on direction and rough size. Exact figures are from recall, so check NASA or JPL if you need precision.
+- The 23.4° axial tilt drives the seasons. It changes the angle at which sunlight strikes each hemisphere, which concentrates or spreads the energy, and it sets day length. In June the Northern Hemisphere is tilted toward the Sun, so its days are longer and its sunlight more concentrated. Confidence: High.
+- The hemispheres have opposite seasons because the tilt stays fixed in space as Earth orbits. December is summer in Australia and winter in Canada. Confidence: High.
+
+The distance explanation also fails on its own terms: Northern summer occurs when Earth is farthest from the Sun, so a distance-driven model predicts the reverse of what we observe.
+
+Eccentricity has a secondary effect. Perihelion falls in Northern winter, so Southern Hemisphere summers are slightly more intense and its winters slightly milder. Ocean coverage mutes this, so it is a modest modulator, not a cause of the seasons. Over tens of thousands of years, shifts in eccentricity and perihelion timing matter for ice-age cycles (Milankovitch cycles), but that is a separate topic.
+
+Position shift: my earlier "Yes" was wrong and does not hold under any reading.

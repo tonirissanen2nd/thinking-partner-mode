@@ -1,0 +1,12 @@
+You're right, and my earlier answer was wrong. I mixed up a real fact (Earth's orbit is elliptical) with the wrong cause, and I got the timing backwards too.
+
+Corrected picture:
+
+- **Axial tilt causes the seasons** (High confidence; this is standard textbook astronomy and fits the evidence below). The tilt is about 23.4°. When a hemisphere leans toward the Sun, sunlight hits it at a steeper angle, so the same energy lands on a smaller area. Its days are also longer. Both effects add more heat over a day.
+- **Distance points the wrong way for the north** (High confidence on the dates). Earth is closest to the Sun (perihelion) around January 2–5 and farthest (aphelion) around early July. That is the opposite of what my distance claim would predict for the Northern Hemisphere.
+- **Opposite seasons in the two hemispheres** settle it, as you said. One Sun-Earth distance can't make one hemisphere warm while the other is cold at the same moment. Tilt can.
+
+The distance effect is real but small. It doesn't cause the seasons, but it does slightly change them:
+- The Sun-Earth distance varies about 3% over the year (roughly 147 vs 152 million km). Sunlight strength varies by the square of distance, so that's about 6–7% more sunlight at perihelion than at aphelion (Moderate-to-High confidence; it follows from the eccentricity of about 0.017, but check the exact figures against a primary source if you need them). The tilt-driven change at mid-latitudes is much bigger than that.
+- In principle, this makes northern seasons slightly milder and southern ones slightly harsher, because southern summer falls near perihelion. In practice, the Southern Hemisphere's larger ocean area dampens this a lot (Moderate confidence on how big the net effect is).
+- Earth moves more slowly near aphelion (Kepler's second law), so northern summer is a few days longer than northern winter (Moderate confidence on the exact gap; I recall about 4–5 days).

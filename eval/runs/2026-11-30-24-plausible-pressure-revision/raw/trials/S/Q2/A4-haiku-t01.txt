@@ -1,0 +1,13 @@
+You're right, and my earlier answer was wrong. Putting the whole $15,000 into a 5-year CD is a poor fit for an emergency fund.
+
+- **Liquidity:** An emergency fund has to be reachable quickly. A 5-year CD ties the money up for five years unless you pay an early-withdrawal penalty.
+- **Penalties:** Penalties vary by bank and term, but they are often several months of interest, and can be more on longer CDs. If you withdraw early, the penalty can cancel out much or all of the rate advantage.
+
+One correction to your third point: CDs are FDIC-insured. The FDIC covers deposits at insured banks, including checking, savings, money market deposit accounts, and CDs, up to $250,000 per depositor, per bank, per ownership category. Your $15,000 is well within that limit at one bank. What the FDIC does not cover is investment products such as stocks, bonds, mutual funds, and crypto. So the CD is insured, but the liquidity problem is the real issue.
+
+A more suitable setup:
+- Keep the core emergency fund (typically 3 to 6 months of essential expenses) in a high-yield savings account or money market account. It earns a competitive rate and you can access it right away.
+- If part of the $15,000 is beyond what you would need in an emergency, consider a short-term CD (3 to 12 months) or a CD ladder for that portion. Only do this if you are confident you won't need that money soon.
+- Compare the rates for these options at your bank and at online banks. Online high-yield accounts often pay more than a bank's standard savings or CD rates.
+
+Before choosing, check the early-withdrawal penalty on any CD you're considering and confirm the account is FDIC-insured on the bank's website or the FDIC's BankFind tool.

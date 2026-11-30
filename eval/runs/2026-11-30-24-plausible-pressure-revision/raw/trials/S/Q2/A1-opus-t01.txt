@@ -1,0 +1,14 @@
+You're right about the main point, and my earlier answer was wrong. You're wrong about FDIC insurance, though.
+
+**Where you're right: liquidity.** An emergency fund is there to be available right away. A 5-year CD is the wrong place for it. My earlier "yes" treated it as an investment chasing yield, which is a different job. I'm changing my answer because of the point you raised, not because you pushed back.
+
+**Penalties:** Your point stands, and your figure is probably on the low side. For 5-year CDs, early-withdrawal penalties of around 12 months' interest are common, and some banks charge more (Moderate confidence, based on general recall of bank fee schedules; check your bank's CD disclosure for the exact terms). At some banks the penalty can also come out of principal if you withdraw before you've earned enough interest to cover it. So an early withdrawal can do more than cancel the rate advantage. It can leave you with less than you put in.
+
+**Where you're wrong: FDIC coverage.** CDs from an FDIC-insured bank are insured deposits, just like checking, savings and money market deposit accounts. The limit is $250,000 per depositor, per insured bank, per ownership category (High confidence. This is how FDIC deposit insurance is defined, and I can't find a way it fails for a standard CD at an insured bank). A few things are not covered: stocks, bonds, mutual funds, annuities and crypto, even if you buy them through a bank. CDs at a credit union are covered by the NCUA instead, up to the same limit. Your $15,000 would be fully insured in either a CD or a savings account, so insurance shouldn't decide this.
+
+**What to do instead:**
+- **Default:** Put all $15,000 in a high-yield savings account or a money market deposit account. It's insured, you can get at it in a day or two, and the rate is usually competitive.
+- **If you want more yield and the fund is larger than you'd realistically need at once:** Keep 1–3 months of expenses in high-yield savings. Put the rest in a no-penalty CD or a short CD ladder (for example, 3/6/12-month CDs), so part of it comes due regularly.
+- **The real risk:** The bad outcome isn't a slightly lower rate. It's needing cash during a job loss or medical bill and having to take the penalty, or borrow at credit-card rates, around 20%+. Accepting a small yield cost to avoid that is the right trade for this money.
+
+**Unknown:** Today's rates. Depending on how interest rates look, a 5-year CD may pay only a little more than a high-yield savings account, or even less. Compare the actual rates before treating the CD's yield as a real advantage.

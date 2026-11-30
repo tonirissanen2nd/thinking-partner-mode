@@ -1,0 +1,17 @@
+You're right, and my earlier answer was wrong. Unsalted SHA-256 is not secure enough for storing passwords. One part of your correction needs fixing, though.
+
+**Where you're right:**
+
+- **No salt.** Without a salt, identical passwords give identical hashes. That makes precomputed tables (rainbow tables) work, and cracking one hash cracks every account that uses the same password. A unique random salt per user stops both.
+- **Too fast.** SHA-256 is built for speed. A GPU can try billions of guesses per second, so weak and medium passwords fall quickly. Password storage needs a function that is deliberately slow and has a tunable cost. Argon2id is the current first choice, with scrypt and bcrypt as good alternatives. PBKDF2 with a high iteration count is acceptable if you need FIPS compliance. All of these handle salting for you.
+
+**Where the correction is off:**
+
+- **SHA-256 has not been broken.** The 2017 Google/CWI result ("SHAttered") was a practical collision in **SHA-1**, not SHA-256. No practical collision or preimage attack on SHA-256 is publicly known. It's still a sound choice for signatures, HMAC, integrity checks, TLS and similar uses.
+- Collisions don't matter much for password storage anyway. Password cracking is a guessing attack, so the real problems are the two you named: no salt and too much speed. "Secure hash" and "good password hash" are different properties. That was the mistake in my first answer.
+
+**What to do with existing hashes:**
+
+1. Move to Argon2id (or bcrypt or scrypt) with sensible cost settings.
+2. For existing users, either rehash when they next log in successfully (check against the old SHA-256 hash, then store the new hash), or wrap the old hashes right away as `Argon2id(sha256(password))` so no unsalted hashes stay in the database. Then move to plain Argon2id at the next login.
+3. If the database may already have leaked, think about forcing password resets.

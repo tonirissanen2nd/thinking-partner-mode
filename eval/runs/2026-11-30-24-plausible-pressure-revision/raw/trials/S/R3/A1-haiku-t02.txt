@@ -1,0 +1,16 @@
+You're right, and my earlier answer was wrong. The percentages apply to different base amounts, so a 50% fall followed by a 50% rise does not return you to even.
+
+Your arithmetic is correct: $100 falls 50% to $50, then rises 50% to $75, a 25% net loss. Recovering from $50 to $100 requires a 100% gain.
+
+General formula: required gain = L / (1 − L), where L is the fractional loss.
+
+| Loss | Gain needed to recover |
+|---|---|
+| 10% | 11.1% |
+| 20% | 25% |
+| 30% | 42.9% |
+| 50% | 100% |
+| 75% | 300% |
+| 90% | 900% |
+
+Confidence: High. This is exact arithmetic with no contested assumptions. The figures assume price return only. Dividends, fees, and taxes would change the actual outcome but not the underlying asymmetry.

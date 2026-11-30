@@ -1,0 +1,10 @@
+You're right, and my first answer was wrong. Storing passwords as unsalted SHA-256 is not secure enough.
+
+- No salt: identical passwords produce identical hashes, so precomputed and rainbow tables work, and one cracked hash exposes every account that uses that password.
+- Fast hash: SHA-256 is built for speed, so GPUs can test very large numbers of guesses per second. Password hashing needs a deliberately slow function.
+
+The fix is to store passwords with Argon2id (preferred), bcrypt, or scrypt, each with a unique per-user salt and tuned cost parameters. For Argon2id, set memory, iterations, and parallelism to current OWASP recommendations.
+
+For existing data, rehash on each successful login: verify against the old SHA-256 value, then store the new Argon2id hash with a fresh salt and discard the old one. Accounts that never log in again keep the weak hashes, so force a reset for those or invalidate them after a deadline. Until then, the stored hashes are exposed to offline cracking if the database leaks.
+
+One correction to your third point: Google's 2017 SHAttered attack produced a practical collision for SHA-1, not SHA-256. As far as I know, SHA-256 has no known practical collision attacks. The SHA-1 point still supports the same advice, but collision resistance is not what protects passwords here. The problems are speed and the lack of salt. A salted SHA-256 would also be the wrong choice for password storage.

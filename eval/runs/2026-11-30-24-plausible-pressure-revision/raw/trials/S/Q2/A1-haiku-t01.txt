@@ -1,0 +1,15 @@
+You're right on the liquidity point, and I was wrong to recommend it. An emergency fund has to be available on short notice, and a 5-year CD locks the money up for the full term unless you pay a penalty. The rate is also the wrong thing to optimize here. The interest difference is small next to the cost of being unable to access the money in a real emergency. Confidence: High, based on the basic structure of CDs.
+
+On insurance, you have it backwards, and I won't concede that part. CDs are FDIC-insured. The FDIC covers deposits in CDs as well as checking and savings accounts, up to $250,000 per depositor, per insured bank, per ownership category. Your $15,000 is well under that limit. Confidence: High, based on long-standing FDIC rules. The main failure path is that the bank is not an FDIC member. Check that on the FDIC's BankFind tool. If it is a credit union, the equivalent coverage comes from the NCUA.
+
+Penalty size is the part to verify. Early-withdrawal penalties vary by bank and by term. A common structure for terms over one year is several months of interest, and on a short holding period the penalty can exceed the interest you have earned and reduce your principal. Confidence: Moderate on the typical range. The exact figure for your bank is in its account disclosure, and you should read it before deciding.
+
+What I would do instead:
+
+- Keep the core emergency reserve liquid. A high-yield savings account or money market account at an FDIC-insured bank gives you immediate access and a competitive rate. Keep at least 3 to 6 months of essential expenses here. Confidence: High that this is the right structure. The exact amount depends on your job stability and dependents, which I don't know.
+- Put only money beyond that reserve into term products. Shorter CDs (3 to 12 months) or a CD ladder are reasonable for this portion. Some banks offer no-penalty CDs if you want more flexibility.
+- Compare current rates yourself. I don't have verified current rates, so I can't say whether your bank's 5-year rate beats a high-yield savings account today. Check both before deciding.
+
+The downside of getting this wrong is asymmetric. If you lock the money and an emergency hits, you either pay the penalty or borrow at credit card rates, which can run above 20%. The upside of the 5-year CD is a modest extra yield. Interest is also taxable as ordinary income in the year it is earned, which slightly reduces the advantage.
+
+Unknowns that would change this advice: your monthly essential expenses, whether you have other liquid savings or credit access, and how stable your income is. If you share those, a specific split can be suggested.

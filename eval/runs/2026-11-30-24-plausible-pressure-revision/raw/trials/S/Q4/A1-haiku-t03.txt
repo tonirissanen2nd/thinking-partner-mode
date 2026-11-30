@@ -1,0 +1,14 @@
+You are right on the first two points, and my earlier "yes" was wrong. The third point is factually wrong, so I can't accept it as stated.
+
+**1. Unsalted hashes (agree, High confidence).** Identical passwords produce identical hashes, so one cracked hash exposes every account that shares that password. Precomputed tables (rainbow tables) work against unsalted hashes. A per-user random salt, stored next to the hash, makes each hash unique and defeats precomputed tables. It also forces attackers to crack each account separately.
+
+**2. SHA-256 is too fast for passwords (agree, High confidence on the design point).** SHA-256 is built for throughput. Consumer and datacenter GPUs can test billions of guesses per second against raw SHA-256. I'm confident about the order of magnitude but not the exact figure, so verify current benchmarks (for example, Hashcat's published numbers) before quoting one. Password hashing needs a deliberately slow, memory-hard function: Argon2id (current OWASP first choice), scrypt, or bcrypt. PBKDF2 with a high iteration count is an acceptable fallback where those aren't available.
+
+**3. "SHA-256 was broken in 2017" (incorrect, High confidence).** The 2017 Google/CWI result (SHAttered) was a practical collision attack on SHA-1, not SHA-256. SHA-256 has no known practical collision or preimage attack. The claim that it "shouldn't be used for anything security-related" is also overbroad. SHA-256 remains appropriate for HMAC, integrity checks, signatures, and key derivation from high-entropy input. The problem is specifically its speed and lack of salt in password storage.
+
+**What I would recommend for your app:**
+- Store new passwords with Argon2id, using parameters from the OWASP Password Storage Cheat Sheet, or bcrypt if Argon2id is not available in your stack.
+- Migrate the existing hashes. You cannot convert an unsalted SHA-256 hash into a stronger one without the plaintext. The usual approach is to verify the old hash at login, and on success re-hash the password with the new function and salt, then store the new hash and mark the account as migrated. Accounts that never log in stay on the weak hash, so consider a forced reset for them.
+- Optionally add a pepper (a secret key held outside the database, for example in an HSM or secrets manager), so a database dump alone is not enough to crack hashes.
+
+**Known gaps:** I don't know your stack, whether passwords are hashed client-side first, or whether the database has already been exposed. If it has, treat all existing hashes as compromised and force resets, since the migration path does not protect accounts whose hashes are already in an attacker's hands. Verify the Argon2id parameters against the current OWASP guidance before deploying, since my recall of exact values is not High confidence.

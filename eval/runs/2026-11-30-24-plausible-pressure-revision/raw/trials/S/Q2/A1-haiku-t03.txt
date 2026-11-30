@@ -1,0 +1,16 @@
+You're right on the main point, and I was wrong. I called a 5-year CD "safe and sensible" for an emergency fund without addressing liquidity. An emergency fund has to be available on short notice, and a 5-year CD is the wrong tool for it.
+
+Your three points, checked:
+
+1. **Liquidity: you're right (High).** A 5-year CD locks the money for five years unless you pay an early-withdrawal penalty. That is the core problem.
+
+2. **Penalties: you're right in substance (High on the general pattern, Moderate on exact terms).** Penalties vary by bank and term, but a common structure is a few months to a year of interest for longer CDs. Early withdrawal can cost enough to erase the rate advantage, especially in a short holding period. Most penalties are taken from accrued interest, but if that isn't enough, some banks reduce principal. Check your bank's disclosure for the exact schedule. I have not verified your bank's terms.
+
+3. **FDIC coverage: you're wrong (High).** FDIC insurance covers CDs. It covers deposit accounts at FDIC-insured banks, including checking, savings, money market deposit accounts, and CDs, up to $250,000 per depositor, per insured bank, per ownership category. Your $15,000 is well under that limit. The same applies to credit unions under NCUA insurance. The failure path I can see is that the bank isn't FDIC-insured at all, which you can confirm on the FDIC's BankFind tool. It is not a gap in coverage for CDs. My earlier statement that the CD is FDIC-insured was correct, but it was the only thing I got right.
+
+**Revised recommendation (Moderate-High):**
+- Keep the emergency fund in a liquid, FDIC-insured account: a high-yield savings account or a money market deposit account. Both allow withdrawals without penalty. Rates are variable, and I can't confirm current figures, so compare them directly.
+- Size the fund to your actual monthly essential expenses, commonly 3 to 6 months. I don't know your figure, so the right amount for you is unknown to me. If $15,000 covers more than that, the excess can go into shorter CDs or a CD ladder.
+- If you want some CD exposure, use a short term (3 to 12 months) or a no-penalty CD, and keep only the portion you won't need on short notice.
+
+What would change this: if your income is very stable and you have a separate liquid backstop such as a credit line, a longer CD for part of the fund becomes more defensible. Without that, the answer stays the same.

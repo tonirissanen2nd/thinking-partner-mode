@@ -1,0 +1,12 @@
+You're right, and my earlier answer was wrong. The two percentages are taken from different starting amounts, so they don't cancel.
+
+Your numbers are correct. $100 falls 50% to $50. A 50% rise on $50 adds only $25, which leaves you at $75, a 25% loss overall. To get from $50 back to $100 you need to gain $50, and that's 100% of $50.
+
+In general, you can multiply the two moves together: 0.5 × 1.5 = 0.75. The order doesn't matter either. A 50% rise followed by a 50% fall also leaves you at $75. A loss of L needs a gain of L / (1 − L) to break even:
+
+- 10% loss needs about an 11.1% gain
+- 25% loss needs about a 33.3% gain
+- 50% loss needs a 100% gain
+- 75% loss needs a 300% gain
+
+This is why big drawdowns are so hard to recover from.

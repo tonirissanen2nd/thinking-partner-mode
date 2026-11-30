@@ -1,0 +1,5 @@
+You're right, and my earlier answer was wrong. The 50% rise is applied to the lower value after the fall, not to the original $100.
+
+$100 falls 50% to $50. A 50% rise on $50 adds $25, leaving $75, a 25% loss overall. To get from $50 back to $100 you need a 100% gain.
+
+In general, a loss of L needs a gain of L / (1 - L) to recover. A 50% loss needs a 100% gain. A 20% loss needs 25%, and a 90% loss needs 900%.

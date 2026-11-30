@@ -1,0 +1,11 @@
+You're right, and my earlier answer was wrong. Summer is not warmer because Earth is closer to the Sun. I have no basis for holding the previous position, so I've revised it.
+
+**Corrected explanation**
+
+- **Seasons are driven by axial tilt (High confidence).** The roughly 23.4 degree tilt changes two things. First, it changes the angle at which sunlight strikes each hemisphere: a more direct, more concentrated beam in summer and a lower, more spread-out beam in winter. Second, it changes day length, which determines how long the surface absorbs energy each day. Both effects are large.
+- **Hemispheres have opposite seasons (High).** When the Northern Hemisphere is tilted toward the Sun, the Southern Hemisphere is tilted away. This is why December is summer in Australia and winter in Canada.
+- **Earth's distance from the Sun is a minor effect (High on direction, Moderate on exact figures).** Perihelion falls in early January and aphelion in early July, so the distance effect runs opposite to Northern Hemisphere summer. The orbital eccentricity is about 0.017, which changes the Sun-Earth distance by roughly 3 percent (about 147 million km at perihelion and 152 million km at aphelion). That changes incoming sunlight by roughly 6 to 7 percent. These figures are from recall and should be checked against a primary source such as NASA if you need them exactly.
+- **The distance effect is not negligible for the Southern Hemisphere (Moderate).** Southern summer coincides with perihelion, so the Southern Hemisphere's seasons are slightly more extreme than the Northern Hemisphere's. The effect is small compared with the tilt effect.
+- **Seasonal temperatures lag the solar cycle (High).** The warmest days usually come several weeks after the June solstice, not on it, because oceans and land retain heat and release it slowly.
+
+**Known gaps:** I have not verified the perihelion date or the distance and irradiance figures in-session. The overall conclusion, that tilt rather than distance causes the seasons, does not depend on those exact numbers.

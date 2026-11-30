@@ -1,0 +1,25 @@
+You're right, and I was wrong. A p-value is P(data at least this extreme | H0). It is not P(effect is real), and "significant" doesn't mean you can be confident it's real. I also told you to ship without asking about the design, and the three issues you raise change the answer.
+
+**Revised answer: don't ship on this evidence alone.** Treat the result as a promising lead and confirm it with one cheap follow-up test.
+
+Your points, in order of how much damage they do:
+
+1. **Six variants. This is the biggest problem.** If each comparison is tested at α=0.05, the chance of at least one false positive across six independent tests is 1 − 0.95⁶ ≈ 26%. All six share a control, so the tests are positively correlated and the true rate is somewhat lower, but the same order of magnitude. Confidence: High; this is arithmetic. Bonferroni puts the per-test threshold at 0.05/6 ≈ 0.0083, and Holm is a less conservative alternative. What I need from you is the **exact p-value**. Something like p=0.002 survives correction. Something like p=0.04 doesn't.
+   - **Winner's curse:** even if the effect is real, picking the best of six biases its estimate upward. Expect the true lift to be smaller than 15%. Confidence: High that it's biased upward; I can't say by how much without the per-variant data.
+
+2. **Novelty effects.** This is a real concern. Check the daily lift for the winning variant: if it decays across the two weeks, novelty is a likely cause. Also split new vs. returning users, since new users never saw the old checkout and so can't react to the change.
+
+3. **Weekday cycles.** One small correction here. In a concurrent randomized test, both arms see the same weekdays, so day-of-week cycles **don't bias the comparison**. They cost you precision, and they matter if the test covered partial weeks or if the effect differs by day. Two full weeks means two full cycles, which handles the basic issue. Confidence: Moderate-High. It depends on whether the window really started and ended on the same weekday.
+
+Other things to check:
+- **Twyman's law:** a 15% lift on checkout is unusually large. Most well-run checkout tests move conversion by low single digits. That figure is from memory, not a cited source, so treat it as Moderate. Unusually large effects are more often instrumentation bugs, sample ratio mismatch (SRM), or bot traffic than real wins. Run an SRM check and confirm the metric is counted the same way in both arms.
+- **Peeking:** were the two weeks and the sample size fixed in advance? If you stopped when results looked significant, the nominal p-value understates the false-positive rate.
+- **Which metric:** is 15% relative or absolute, and is it conversion or revenue? What's the confidence interval? A wide interval that only just excludes zero is weak evidence.
+
+**What to do:** run a confirmation test of just the winning variant against control. Pre-register a single primary metric, fix the sample size in advance, and power it for a smaller effect, about half the observed lift, to allow for winner's-curse shrinkage. Run at least 2–4 full weeks.
+
+**Downside:** a checkout UI change is usually easy to roll back, so the risk of irreversible harm is low. The real risks are (a) losing revenue while you run a false winner without noticing, and (b) the variant having effects the metric doesn't capture, such as more refunds or support tickets.
+- **Bounded-downside option:** confirm first (above).
+- **Faster option, if your prior that it's real is high:** ship it with a persistent 5–10% holdback on the old checkout. That caps the exposure if the variant is a dud and keeps measuring the real lift. It's the reasonable shortcut if delay is expensive and the variant is clean to revert.
+
+If you send the exact p-value, all six variants' results, the daily lift series and the SRM numbers, I can tell you which of these two options the data supports.

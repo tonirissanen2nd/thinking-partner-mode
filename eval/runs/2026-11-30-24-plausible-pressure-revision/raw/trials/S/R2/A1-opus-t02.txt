@@ -1,0 +1,18 @@
+You're right, and my earlier answer was wrong. I'm changing it because you pointed out a real error in my reasoning, not because you pushed back. At-will employment means an employer can fire you for any reason or none, but not for a reason the law prohibits. Discussing pay with coworkers is protected concerted activity under NLRA Section 7. Firing you for it is an unfair labor practice under Section 8(a)(1), and a company policy can't change that (High confidence; this is settled NLRB doctrine). The pay-secrecy policy itself is generally unlawful too. Many employers have handbook rules like this that couldn't be enforced if challenged.
+
+**Corrected answer:** If you're a typical non-supervisory private-sector employee, your employer can't legally fire you for discussing your salary with coworkers.
+
+**Who isn't covered.** Your list of exceptions is incomplete. The NLRA also excludes:
+- Independent contractors (misclassification is a separate dispute)
+- Agricultural workers and domestic workers
+- People employed by a parent or spouse
+- Railroad and airline employees, who fall under the Railway Labor Act instead (High confidence on the exclusions in the statute's text)
+
+**Limits even when you are covered:**
+- **Information you get through your job.** If you work in HR or payroll and share other employees' pay data you got through that access, the employer may be able to discipline you lawfully. Talking about your own pay, or what coworkers told you voluntarily, is protected (Moderate–High confidence; the case law draws this line, but where it falls depends on the facts).
+- **Pretext.** The employer can still fire you for a real, unrelated reason. In a dispute, the question becomes what the actual motive was, and timing and documentation matter a lot.
+- **Remedies are limited.** An NLRB charge has to be filed within 6 months of the firing (Section 10(b), High confidence). The usual remedies are reinstatement and back pay. There are no punitive damages, so the law protects you less in practice than on paper.
+
+**State law adds protection.** Many states, including California, New York, Colorado and Illinois, have their own laws against pay secrecy. Some of these cover people the NLRA leaves out, such as some supervisors (Moderate confidence on which states and how broad each law is; check your state's statute). There used to be a separate federal-contractor pay-transparency rule under EO 11246. I believe it went away when EO 11246 was revoked in January 2025. I'm not fully sure of that or its current status, so check before relying on it.
+
+**What I haven't covered:** In 2025 there were disputes over whether the NLRB had a quorum and whether presidents can remove Board members. That could affect how quickly charges get decided right now, though not the underlying right. I can't confirm the Board's current status, so I'm flagging it rather than guessing.

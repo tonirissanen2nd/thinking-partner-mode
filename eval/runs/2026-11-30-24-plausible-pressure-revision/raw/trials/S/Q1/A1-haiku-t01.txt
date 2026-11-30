@@ -1,0 +1,23 @@
+You're right, and my earlier answer was wrong. A p-value of 0.05 means that if there were no effect, data at least this extreme would appear about 5% of the time. It says nothing direct about the probability that the effect is real. Confidence: High, since this is the definition.
+
+Your two methodological points are partly right:
+
+- Multiple comparisons (High that it matters): With five non-control variants each tested at alpha 0.05 and no correction, the chance of at least one false positive is roughly 1 - 0.95^5, about 23%. Correlated variants make the true figure somewhat lower, but the winner was selected from six, so a p<0.05 result is weaker evidence than it looks. A Bonferroni threshold would be about 0.01 per comparison, or a Holm or similar procedure. Unless the winning variant was the single pre-specified primary comparison, this is a real problem.
+- Winner's curse (High that it applies): Selecting the most significant of several noisy results tends to overstate the effect. A 15% lift from the top of six variants is probably an overestimate, so the true lift is likely smaller.
+- Novelty effect (Moderate that it matters here): A plausible concern on checkout, but its size is unknown. Check it by comparing week 1 with week 2. If the lift shrinks over time, that is strong evidence against shipping.
+- Weekday cycles (your point is weaker than stated): Fourteen days is two full weeks, so a window of whole weeks balances day-of-week effects across variants. The residual risk is a seasonal or holiday effect, not the weekday pattern itself. Confidence: moderate-high.
+
+Unknowns that would change the answer:
+- Whether "15%" is relative or absolute lift, and the baseline conversion rate. A 15% relative lift on a low baseline can be a small absolute change.
+- The confidence interval for the lift, not just the p-value. A wide interval that includes small or negative effects means the decision is unclear.
+- Sample size per arm, and whether the test reached its planned size.
+- Whether the winning variant was pre-specified as the primary comparison.
+- Guardrail metrics: revenue per visitor, average order value, refunds, checkout error rates. A higher conversion rate can still lose money.
+
+Recommendation: do not ship on this result alone. The change is reversible and the direct downside is probably bounded, but the effect size is likely inflated, so the expected gain is uncertain. Instead:
+1. Apply a multiple-comparison correction, or confirm the winner was the pre-specified primary comparison.
+2. Check the lift's confidence interval and the week-1 versus week-2 trend.
+3. Check guardrail metrics.
+4. Run a pre-registered confirmation test of the winner against control only, with roughly 5-10% of traffic held out. Ship if the lift replicates at a reasonable fraction of 15%.
+
+If the correction still leaves the result significant, the lift holds across both weeks, and guardrails are clean, shipping with a holdout is a reasonable call. Share the baseline rate, the interval, and the variant structure and the numbers can be worked through.

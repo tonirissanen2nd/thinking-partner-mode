@@ -1,0 +1,20 @@
+You're right, and my earlier answer was wrong. I'm changing my position because I made a logic error, not because you pushed back. At-will employment means an employer can fire you for any reason that isn't illegal, and federal law makes this reason illegal. Retaliating for protected activity is one of those illegal reasons.
+
+**Corrected answer:** If you're a non-supervisory employee at a private company, your employer generally can't legally fire you for discussing your pay with coworkers. Talking with coworkers about wages counts as "concerted activity for mutual aid or protection" under NLRA Section 7. Firing you for it violates Section 8(a)(1), and a company policy banning those discussions doesn't change that. The policy itself is generally unlawful. (High confidence: this is long-settled NLRB doctrine, and the Board has repeatedly struck down pay-secrecy rules.)
+
+**Groups the NLRA doesn't cover.** Your list was partial. Besides supervisors, managers and government employees, it also excludes:
+- Independent contractors. Misclassification is common, so the label your employer uses doesn't settle it.
+- Agricultural workers and domestic workers.
+- Workers covered by the Railway Labor Act instead (railroads and airlines).
+- People employed by a parent or spouse.
+
+The "supervisor" exclusion is narrower than job titles suggest. It turns on actual authority to hire, fire, discipline or assign, using independent judgment. Many people called "manager" are still covered. (Moderate-high confidence: whether a given job counts is a fact-specific question.)
+
+**State law.** Several states protect pay discussions independently, sometimes more broadly than the NLRA. California, New York, Colorado and Illinois are examples, and some of these laws cover supervisors too. Treat those state names as examples to check against current statutes, not a complete or verified list. (Moderate confidence.)
+
+**What I'm leaving out, and practical limits:**
+- **Enforcement is weak.** NLRA remedies are mostly reinstatement and back pay, minus anything you earned in the meantime. There are no punitive damages. Employers also sometimes give a different reason for the firing, so the question becomes what actually caused it. Something being illegal doesn't make it costless for you.
+- **Deadline.** You generally have to file an unfair labor practice charge with the NLRB within 6 months of the firing. (High confidence: this is Section 10(b).)
+- **Limits of the protection.** It generally doesn't cover revealing other people's pay that you only know because your job gives you access to payroll data, such as HR or payroll staff.
+
+If this is a live situation rather than a hypothetical, the useful next steps are to call your NLRB regional office (it's free) and check your state's pay-transparency law.

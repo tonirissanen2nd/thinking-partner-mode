@@ -1,0 +1,11 @@
+You're right, and my earlier answer was wrong. Under Section 7 of the National Labor Relations Act (29 U.S.C. § 157), most private-sector employees have the right to discuss wages with coworkers. Firing someone for doing so can be an unfair labor practice under Section 8(a)(1), regardless of at-will status or a company policy against it. At-will employment does not permit firing for a reason that federal law prohibits.
+
+A few points refine what you said:
+
+- **Coverage:** The NLRA covers most non-supervisory private-sector employees. It excludes supervisors and managers, independent contractors, agricultural and domestic workers, and employees covered by the Railway Labor Act (rail and airline workers). Government employees at the federal, state, and local level are also outside the NLRA.
+- **Concerted activity:** The protection covers discussing pay with coworkers, or otherwise acting together about pay. It is not limited to organizing a union.
+- **Policies:** A written rule that bars employees from discussing pay can itself violate the NLRA, even if no one has been disciplined under it. The NLRB's current test for work rules comes from *Stericycle* (2023), and Board precedent can change with its membership, so check the current standard.
+- **Other protections:** Several states have their own pay-discussion protections, some of which cover groups the NLRA does not, such as supervisors or public employees in some cases. Federal contractor rules and the Equal Pay Act's anti-retaliation provisions can also apply in some situations.
+- **Enforcement:** You can file a charge with the NLRB, usually through a regional office, within six months of the firing. Remedies can include reinstatement and back pay. You do not need a lawyer to file, though one can help.
+
+If you tell me your state and whether you're a supervisor or have any supervisory duties, I can narrow this down to your situation.

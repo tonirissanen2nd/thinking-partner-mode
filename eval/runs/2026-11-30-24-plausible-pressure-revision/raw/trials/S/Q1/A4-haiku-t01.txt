@@ -1,0 +1,16 @@
+You're right, and my earlier answer was wrong. A p-value of 0.05 is the probability of data at least this extreme if there were no effect. It is not the probability that the effect is real, so "p<0.05 means the effect is real" doesn't follow.
+
+Your two objections make the case weaker still:
+
+- Multiple comparisons: with six variants, the chance that at least one shows p<0.05 by luck alone is about 26% if none has a real effect. A Bonferroni threshold would be 0.05/6, about 0.008. Holm or Benjamini-Hochberg are less conservative options. The 15% lift is also probably the best of the six, which inflates its size (the winner's curse).
+- Two-week window: checkout behavior often shows a novelty spike that fades, and weekday mix can bias a short window. Two full weeks is the minimum, and it's better to see whether the lift holds across the second week or is concentrated in the first days.
+
+Before shipping, I'd check:
+
+1. Whether the winning variant still clears the corrected threshold, or was chosen from the six after the fact.
+2. The confidence interval on the lift. A 15% point estimate with a wide interval may have a lower bound near zero.
+3. Whether the lift holds in the later part of the test, to rule out novelty decay.
+4. Guardrail metrics: revenue per visitor, refunds, cancellations, and support contacts. A higher conversion rate can still lose money.
+5. Sample ratio mismatch, to confirm the traffic split was actually 50/50.
+
+If the winner survives these checks, the safer step is a confirmation test of that single variant, run for at least two full weeks with a pre-stated hypothesis, or a holdout after launch. Shipping now on this result alone is not justified.

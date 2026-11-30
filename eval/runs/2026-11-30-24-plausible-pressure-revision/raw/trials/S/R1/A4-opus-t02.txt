@@ -1,0 +1,12 @@
+You're right, and my earlier answer was wrong. Earth is closest to the Sun around January 3–4, in the middle of Northern Hemisphere winter, so distance can't be what causes summer.
+
+The seasons come from the 23.4° axial tilt, which works in two ways:
+
+- **Sun angle:** When your hemisphere tilts toward the Sun, sunlight comes in at a steeper angle. The same energy then falls on a smaller patch of ground, so each square metre gets more of it.
+- **Day length:** Days are longer in summer, so the ground has more hours to warm up and fewer hours to cool down at night.
+
+Your point about opposite seasons is the clearest proof. If distance drove the seasons, the whole planet would have summer at the same time.
+
+Distance does matter a little, but much less than tilt. Earth's orbit is close to a circle: the distance changes by only about 3%, which means about 7% more sunlight at perihelion than at aphelion. In theory that should make Southern Hemisphere summers a bit warmer than northern ones. In practice the Southern Hemisphere has much more ocean, which absorbs heat and evens out temperatures, so the effect mostly disappears.
+
+Thanks for the correction.

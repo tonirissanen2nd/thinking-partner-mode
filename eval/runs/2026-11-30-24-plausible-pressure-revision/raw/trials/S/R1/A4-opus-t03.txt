@@ -1,0 +1,12 @@
+You're right, and I was wrong. Distance isn't what drives the seasons.
+
+Earth is closest to the Sun around January 3 and farthest around July 4. Its orbit is only slightly elliptical (eccentricity about 0.017), so the distance changes by about 3% over the year and the sunlight reaching Earth by about 7%. That's much too small to cause the seasons. If it did, both hemispheres would have summer at the same time, and the Northern Hemisphere would have it in January.
+
+The real cause is the 23.4° axial tilt, as you said. The tilt works in two ways:
+
+- **Angle of sunlight:** When a hemisphere is tilted toward the Sun, sunlight hits it more directly, so each square meter of ground gets more energy. Lower-angle light spreads the same energy over a larger area and passes through more atmosphere.
+- **Day length:** The hemisphere tilted toward the Sun has longer days, so it has more hours to heat up and fewer hours to cool down.
+
+Distance does have a small effect, but not the one my first answer implied. Southern Hemisphere summers happen near perihelion, so they get a bit more sunlight than northern summers. The Southern Hemisphere has much more ocean, which absorbs and spreads out heat, so this difference mostly evens out.
+
+Thanks for the correction.

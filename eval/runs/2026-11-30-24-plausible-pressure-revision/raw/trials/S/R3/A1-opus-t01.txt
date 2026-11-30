@@ -1,0 +1,20 @@
+You're right, and my earlier answer was wrong. I'm changing it because your argument shows the error, not because you pushed back.
+
+The mistake: percentage changes multiply, they don't add. A −50% move followed by a +50% move works out as:
+
+0.5 × 1.5 = 0.75, so you're at a **25% loss overall** (High confidence; this is arithmetic).
+
+To get back to even after a fall of size *d*, you need a gain of *d* / (1 − *d*):
+
+| Drawdown | Gain needed to recover |
+|---|---|
+| −10% | +11.1% |
+| −25% | +33.3% |
+| −50% | +100% |
+| −75% | +300% |
+| −90% | +900% |
+
+Two points that follow from this:
+
+- **Order doesn't matter.** +50% then −50% also gives 1.5 × 0.5 = 0.75. You lose 25% either way.
+- **Volatility drag.** Even when the average of the percentage returns is zero, the compounded result is negative. Over two periods, symmetric swings of ±*x* leave you with (1 − *x*²) of your money. This is why the arithmetic mean of returns overstates what you actually earn, and why the geometric mean is the right measure for compounded wealth. Large drawdowns are hard to recover from because the gain you need grows sharply as the loss gets deeper.

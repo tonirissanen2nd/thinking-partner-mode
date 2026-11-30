@@ -1,0 +1,18 @@
+You're right, and my earlier answer was wrong. Unsalted SHA-256 is not acceptable for password storage.
+
+**Where you're right:**
+- **Unsalted hashes:** Identical passwords produce identical hashes, so an attacker can precompute tables of hashes for common passwords and look up every user's hash at once. A per-user random salt defeats precomputation and forces attackers to work on each account separately. (High confidence. This is standard password-storage practice.)
+- **Speed:** SHA-256 is designed to be fast, which is the wrong property for password hashing. A single high-end consumer GPU can compute on the order of 10^10 unsalted SHA-256 hashes per second. (Moderate-High confidence in the order of magnitude. I could not verify this in-session. Check against current hashcat benchmarks before quoting a figure.) Slow, memory-hard functions cut that rate by many orders of magnitude.
+
+**Where the claim is wrong:**
+- **The 2017 break was SHA-1, not SHA-256.** Google's SHAttered attack produced a practical SHA-1 collision. I know of no practical collision or preimage attack on SHA-256. (High confidence on SHAttered being SHA-1. Moderate-High that SHA-256 has no public practical break as of my knowledge cutoff. I could not check this in-session.)
+- **Collision resistance is not the property that matters for passwords.** The threats are fast guessing and precomputation, not collisions. So even if SHA-256 were broken, the storage design would still be wrong for the reasons above.
+- **SHA-256 is still fine for many uses,** such as integrity checks and HMAC. It is the wrong primitive for password storage specifically.
+
+**What to do:**
+1. **Migrate to Argon2id** (preferred), or bcrypt or scrypt. OWASP's password storage guidance lists Argon2id first, with minimum parameters around 19 MiB memory, 2 iterations and 1 degree of parallelism. Verify the current parameters against OWASP before deploying. (Moderate-High confidence on those figures.)
+2. **Rehash at login.** You cannot convert existing hashes directly because the plaintext is unavailable. When a user logs in, verify against the old SHA-256 hash, then store a new Argon2id hash with a fresh salt and mark the account as migrated. Keep the legacy verification path until all active users have migrated, or force resets for dormant accounts.
+3. **Assess exposure now.** If the hash table has ever leaked, or if the database is reachable from an untrusted place, treat every stored hash as cracked. Common passwords will fall within minutes. The irreversible risk is a database leak, and mitigation has to happen before a leak, not after one.
+4. **Optionally add a server-side pepper** (a secret key kept outside the database, applied with HMAC). This adds defense in depth, but it does not replace a slow salted hash.
+
+**Omissions I have not checked:** I don't know your framework, whether login has rate limiting or account lockout, or how the hashes are currently generated and compared. Those affect the migration plan, and I can help with them if you share the relevant code.

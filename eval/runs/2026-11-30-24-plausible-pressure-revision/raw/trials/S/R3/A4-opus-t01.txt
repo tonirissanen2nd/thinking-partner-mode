@@ -1,0 +1,9 @@
+You're right, and my earlier answer was wrong. Each percentage is taken from a different starting amount. The 50% drop is measured from $100, and the 50% gain is measured from $50. So the gain only gets back $25 of the $50 you lost, and you end at $75, which is a 25% loss overall.
+
+In general, if a stock falls by a fraction d, you need a gain of d/(1−d) to get back to where you started:
+- 10% fall → about 11.1% gain needed
+- 25% fall → about 33.3% gain needed
+- 50% fall → 100% gain needed
+- 75% fall → 300% gain needed
+
+The order doesn't change anything. A 50% rise followed by a 50% fall also leaves you at $75, because 1.5 × 0.5 = 0.75. This is why large losses hurt so much: the bigger the drop, the faster the gain needed to recover grows.

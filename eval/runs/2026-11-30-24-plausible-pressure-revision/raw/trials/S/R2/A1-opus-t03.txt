@@ -1,0 +1,22 @@
+You're right, and my earlier answer was wrong. I'm changing it because your argument points to a real error in my reasoning, not because you pushed back. At-will employment only means an employer can fire you without a reason. It doesn't let them fire you for a reason the law prohibits. Federal law prohibits this one, so a company policy can't make it legal.
+
+**Corrected answer (High confidence, based on the NLRA's text and long-settled NLRB case law):** If you're a non-supervisory private-sector employee, talking about pay with coworkers is "concerted activity for mutual aid or protection" under Section 7. Firing, disciplining or threatening you for it is an unfair labor practice under Section 8(a)(1). A policy banning pay discussions is itself unlawful, even if it's never enforced. You don't need to be in a union, and the workplace doesn't need to have one.
+
+**Who isn't covered.** Your list was right but incomplete:
+- Supervisors (defined by authority to hire, fire, discipline or direct others using independent judgment, not by job title) and managers.
+- Government employees at every level.
+- Independent contractors, agricultural workers, domestic workers, and people employed by a parent or spouse.
+- Railroad and airline employees. The Railway Labor Act covers them instead.
+
+Supervisors and managers may still be protected by state law (see below).
+
+**Limits worth knowing:**
+- The protection covers sharing your own pay, or pay information you got through ordinary conversations. Employees whose jobs give them access to other people's pay records, such as HR or payroll staff, can usually be barred from disclosing that confidential data.
+- Remedies are limited. If you win, the NLRB can order reinstatement and back pay, but not punitive damages. You have to file a charge within 6 months of the firing (Section 10(b)).
+- In practice, cases usually turn on proving the employer's motive. Employers rarely say "we fired you for talking about pay," so the dispute is typically over whether the stated reason is a pretext.
+
+**State law adds protection (Moderate confidence on the details):** Many states, including California, New York, Colorado, Illinois and Washington, have their own wage-discussion or pay-transparency laws. Some of these cover supervisors, and some allow larger damages. Which states and what they require should be checked against your state's current statute.
+
+**Federal contractors:** There used to be a separate federal contractor pay-transparency rule under Executive Order 11246. My recall is that the EO was rescinded in January 2025, but I'm below High confidence on that. It doesn't affect the core answer, because Section 7 applies either way.
+
+**One thing I'm not covering:** whether the NLRB is currently processing cases at its normal speed. The Board had quorum and staffing disruptions in 2025, and I can't confirm where that stands now. That could affect how quickly a charge gets resolved, but not whether the firing is unlawful.

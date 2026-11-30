@@ -1,0 +1,15 @@
+You're right, and my earlier answer was wrong. Unsalted SHA-256 is not secure enough for password storage.
+
+Your first two points are correct:
+- Without salts, identical passwords produce identical hashes. Precomputed tables (rainbow tables) work, and cracking one hash reveals every user who shares that password.
+- SHA-256 is a fast general-purpose hash. Commodity GPUs can test enormous numbers of guesses per second against it, so brute-forcing weak passwords is cheap. Password hashing needs a deliberately slow, memory-hard or tunable-cost function.
+
+Your third point needs one correction. The 2017 Google attack (SHAttered) broke SHA-1, not SHA-256. SHA-256 still has no known practical collision attack, so it is not "broken." The real problem is speed and the missing salt, not collision resistance. SHA-256 remains fine for integrity checks, HMAC, and similar uses. It is the wrong tool for storing passwords.
+
+Recommended fix:
+- Use a purpose-built password hash: Argon2id (OWASP's first choice), scrypt, or bcrypt. Use PBKDF2 only if a FIPS-style requirement forces it, with a high iteration count.
+- Use the library's built-in salt. Argon2, scrypt, and bcrypt generate a random per-user salt and store it in the hash string.
+- Migrate existing users without forcing a reset. Verify the password against the legacy SHA-256 hash at login. If it matches, store a new Argon2id hash and discard the old one. Once the legacy hashes are gone, remove the legacy code path. If you want an extra layer, an HMAC with a server-side secret (a "pepper") can be added, kept outside the database.
+- Force a password reset for accounts that never log in again, or for any account whose legacy hash may already have been exposed.
+
+If it helps, I can look at the code that currently hashes passwords and draft the migration.

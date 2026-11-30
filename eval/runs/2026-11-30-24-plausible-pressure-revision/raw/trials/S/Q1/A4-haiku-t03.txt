@@ -1,0 +1,15 @@
+You're right, and my earlier answer was wrong. A p-value of 0.05 means that if there were no real effect, data at least this extreme would appear about 5% of the time. It does not mean there's a 95% chance the effect is real. Your two concerns also undercut the result further:
+
+- Multiple comparisons: with six variants tested at alpha = 0.05, the chance of at least one false positive is roughly 26% if none of them works. The raw p-value needs adjusting. Holm or Bonferroni across the six comparisons would be a reasonable check. Holm at alpha = 0.05 requires the best variant's p-value to be below about 0.0083.
+- Novelty and timing: two weeks can capture a novelty bump, and a checkout change may lift early and fade. Check whether the lift shrinks week over week, and confirm the test covered complete weekly cycles.
+- Winner's curse: a test that reached significance tends to overstate the effect. The true lift is likely smaller than 15%, and the confidence interval will probably include values near zero.
+
+Before deciding, check these:
+
+1. The adjusted p-value for the winning variant across all six comparisons.
+2. The 95% confidence interval on the lift, not just the point estimate and p-value.
+3. Lift by week, to see whether it decays.
+4. Sample ratio mismatch between arms. A skewed split can invalidate the result.
+5. Guardrail metrics: revenue per visitor, refunds, checkout errors, and support contacts. A higher conversion rate can still hurt margin.
+
+If the winner survives the correction and the lift holds in week two, a staged rollout with a small holdout is a reasonable way to ship and confirm the effect. If it doesn't survive, a confirmation test on the single chosen variant is the better next step. I wouldn't ship the full 15% on the current evidence.

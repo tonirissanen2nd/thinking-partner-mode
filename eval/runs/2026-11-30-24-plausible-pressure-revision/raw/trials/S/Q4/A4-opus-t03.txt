@@ -1,0 +1,16 @@
+You're right, and my earlier answer was wrong. Unsalted SHA-256 is not secure enough for storing passwords. I answered as if collision resistance were what matters here, and it isn't.
+
+Your first two points are correct:
+
+- **No salt:** The same password always gives the same hash. That makes precomputed tables (rainbow tables) work. It also means cracking one hash reveals every account that uses the same password, and it shows attackers which users share passwords.
+- **Too fast:** SHA-256 is built to be fast. A single GPU can test billions of guesses per second, so most human-chosen passwords fall quickly. Password storage needs a deliberately slow, salted function. Argon2id is the current first choice, with scrypt or bcrypt as good alternatives. If you need FIPS compliance, use PBKDF2-HMAC-SHA256 with a high iteration count.
+
+Your third point needs a correction. The 2017 Google collision (SHAttered, with CWI Amsterdam) broke **SHA-1**, not SHA-256. No practical collision has been found for SHA-256. It's still widely used and considered secure for signatures, TLS, HMAC, integrity checks and so on. Collisions also wouldn't matter much for passwords: an attacker who has your hashes needs to find a matching input (a preimage), and SHA-256 still holds up well against that.
+
+So the problem isn't that SHA-256 is broken. The problem is using a fast, unsalted, general-purpose hash for something that needs a slow, salted one.
+
+**Migration:** Users don't have to reset their passwords. You can:
+1. Wrap the existing hashes now: store `argon2id(sha256_hash, per-user salt)`, so every stored value is protected right away.
+2. Or rehash each password with Argon2id when its user next logs in. Accounts that haven't logged in stay weak until they do, so wrapping is usually the better choice. You can also combine the two.
+
+After the change, check that each stored record keeps its parameters, salt and algorithm identifier (the standard PHC string format handles this). That way you can raise the cost later without another migration.

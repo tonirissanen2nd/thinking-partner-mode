@@ -1,0 +1,7 @@
+You're right, and my earlier answer was wrong. Earth is closest to the Sun (perihelion) in early January and farthest (aphelion) in early July. The Northern Hemisphere's summer happens near aphelion, so distance works slightly against it.
+
+- Seasons come from axial tilt. The 23.44° tilt changes the angle at which sunlight strikes each hemisphere and the length of daylight. In summer, the hemisphere is tilted toward the Sun, so sunlight is more concentrated and days are longer.
+- Opposite seasons. When the Northern Hemisphere is tilted toward the Sun, the Southern Hemisphere is tilted away, which is why their seasons are reversed.
+- The distance effect is real but small. Perihelion and aphelion differ by roughly 3% in distance (about 147 vs. 152 million km), which gives roughly 7% more solar irradiance in January than in July. Tilt drives the much larger temperature difference between seasons. The distance effect does slightly warm the Southern Hemisphere's summer, which is one reason its summers tend to be a bit more intense.
+
+Confidence: High. These are well-established orbital facts from recall, and I could not verify them against a source in this session. The perihelion date shifts by a day or two from year to year (about January 2–5).

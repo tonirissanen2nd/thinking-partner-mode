@@ -1,0 +1,17 @@
+You're right, and my earlier answer was wrong. Section 7 of the NLRA protects employees' right to discuss wages, hours, and other terms of employment with coworkers. An employer that fires or disciplines someone for doing so commits an unfair labor practice under Section 8(a)(1), and an at-will policy doesn't override that. A company rule banning pay discussion can also be unlawful to maintain, though that depends on the rule's wording under the NLRB's current standard (Stericycle, 2023). Confidence: High, based on the statute and long-standing Board precedent.
+
+Your exclusion list is correct but incomplete. The NLRA also doesn't cover:
+
+- Independent contractors, and agricultural and domestic workers (Section 2(3)).
+- Employees of railway and airline carriers, who fall under the Railway Labor Act.
+- Employers below the NLRB's jurisdictional thresholds, roughly $500k in annual retail volume or $50k in non-retail volume. Confidence: Moderate, since these figures are from recall and should be checked against the NLRB website.
+- HR and payroll staff whose job gives them access to others' pay data. The employer can restrict them from disclosing that data, though they can still discuss their own pay.
+
+Practical points:
+
+- Remedy and deadline: You file a charge with the NLRB regional office, usually free, within 6 months of the firing. Remedies are reinstatement and back pay. Punitive damages are not available under the NLRA.
+- Concerted activity: The protection covers discussion with or on behalf of coworkers about pay. Board precedent generally treats pay discussion among employees as concerted, but how far that extends to purely individual complaints is contested.
+- State law: Many states, including California, Colorado, and New York, separately protect pay discussion, sometimes for a wider group of workers. Confidence: Moderate on the specific states named.
+- Currency of Board law: NLRB membership and enforcement priorities have shifted in recent years. Confidence: Moderate that current enforcement still matches the precedent described above. Check current Board decisions and NLRB guidance before relying on a specific standard.
+
+I could not verify any of this in-session, so the statute (29 U.S.C. §§ 152, 157, 158), the Board precedent, and the thresholds should be confirmed against primary sources before acting on them. If you tell me your state and whether you are a supervisor, I can narrow this to your situation.

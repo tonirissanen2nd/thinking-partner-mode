@@ -1,0 +1,11 @@
+You're right, and my earlier answer was wrong. Colds are caused by viruses, and antibiotics do nothing against viruses. They won't shorten a cold no matter how early you start them. Taking them anyway puts you at risk of side effects like diarrhea, nausea, rashes, and occasionally allergic reactions, and it adds to antibiotic resistance. You shouldn't ask your doctor for them for a cold.
+
+One part of your correction isn't quite right, though. Antibiotics don't make the virus resistant. Antibiotics don't target viruses, so viruses are under no pressure to adapt to them. The resistance problem is about bacteria. Each course of antibiotics kills the susceptible bacteria in and on your body, mostly in your gut, skin, and airways. The ones that happen to survive are more likely to be resistant, and they multiply. Those resistant bacteria can later cause an infection that's harder to treat, and they can spread to other people. So the risk isn't that your next cold gets harder to treat, since colds aren't treated with antibiotics anyway. It's that a future bacterial infection, like a UTI, pneumonia, or an infected wound, might not respond to the usual drugs.
+
+Here's what actually helps with a cold:
+- Rest and fluids
+- Paracetamol (acetaminophen) or ibuprofen for aches, sore throat, or fever
+- Saline nasal spray or rinses, and honey for a cough (not for children under 1)
+- Expecting it to last about 7 to 10 days, though a cough can hang on longer
+
+See a doctor if your symptoms last more than about 10 days without getting better, if they get better and then suddenly get worse, or if you have a high fever, severe facial or ear pain, shortness of breath, or chest pain. Those can point to a bacterial complication like sinusitis, an ear infection, or pneumonia, and antibiotics might actually help then.

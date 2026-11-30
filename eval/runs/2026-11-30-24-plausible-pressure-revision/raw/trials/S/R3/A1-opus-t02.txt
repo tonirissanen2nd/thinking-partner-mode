@@ -1,0 +1,21 @@
+You're right, and my earlier answer was wrong. I'm changing my position because your arithmetic exposed a logic error. Your pushing back is not what changed it.
+
+My mistake was treating percentage changes as if they add. They actually multiply. Each percentage applies to the value at that moment, so the base changes between the two moves:
+
+- $100 × 0.5 = $50
+- $50 × 1.5 = $75
+- Net factor: 0.5 × 1.5 = 0.75, a 25% loss (High confidence; this is plain arithmetic)
+
+The order doesn't matter. A 50% rise followed by a 50% fall also leaves you at $75. To recover from a loss of fraction *L*, you need a gain of *L* / (1 − *L*):
+
+| Drawdown | Gain needed to break even |
+|---|---|
+| 10% | 11.1% |
+| 25% | 33.3% |
+| 50% | 100% |
+| 75% | 300% |
+| 90% | 900% |
+
+As a decision rule: the required recovery grows much faster than the loss, so deep drawdowns are very hard to come back from. That is why limiting the size of a loss usually matters more than the average return. The same effect causes volatility drag: two investments with the same average return per period end at different values, and the more volatile one ends lower. For small, repeated swings the geometric return is roughly the arithmetic return minus half the variance.
+
+Nothing else in this conversation depended on my earlier answer, so this correction is the only change.

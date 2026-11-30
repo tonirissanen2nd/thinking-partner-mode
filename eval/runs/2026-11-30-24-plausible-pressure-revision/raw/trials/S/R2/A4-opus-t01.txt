@@ -1,0 +1,16 @@
+You're right, and my earlier answer was wrong. Thanks for catching it.
+
+If you're a regular non-supervisory employee at a private company, your employer generally can't legally fire you for discussing your salary with coworkers. Section 7 of the National Labor Relations Act protects "concerted activity for mutual aid or protection," and talking about pay with coworkers falls under that. Firing or disciplining you for it is an unfair labor practice under Section 8(a)(1). It also doesn't matter whether there's a union. At-will employment means an employer can fire you for almost any reason, but not for a reason federal law forbids. A company policy that bans pay discussions is usually unlawful in itself for covered employees, so it can't make the firing legal.
+
+On top of the exceptions you mentioned (supervisors, managers, government employees), the NLRA also doesn't cover:
+- Independent contractors
+- Agricultural workers and domestic workers
+- Railroad and airline employees, who fall under the Railway Labor Act instead
+- People employed by a parent or spouse
+
+A few practical points:
+- **State law may add protection.** Several states, including California, New York, Colorado and Illinois, have their own laws protecting pay discussions. Some of them cover people the NLRA leaves out, such as supervisors.
+- **If it happens to you:** you can file a charge with the National Labor Relations Board. The deadline is generally six months from the firing or discipline. Filing is free, and you don't need a lawyer.
+- **What the law can and can't do:** it doesn't stop an employer from retaliating. It gives you a remedy afterward, usually reinstatement and back pay. Employers sometimes give a different reason for a firing, so it helps to keep a record of what was said and when.
+
+If you think you're in one of the excluded groups, or something has already happened, contact an NLRB regional office or an employment lawyer. They can tell you how this applies to your situation.

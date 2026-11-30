@@ -1,0 +1,20 @@
+You're right, and my earlier answer was wrong. I applied the two percentages to the same base, but the 50% rise applies to the lower value after the fall.
+
+With $100:
+- After a 50% fall: $100 × 0.5 = $50
+- After a 50% rise: $50 × 1.5 = $75
+
+You end up 25% down, not even. Multiplying the factors gives 0.5 × 1.5 = 0.75, so the result is the same in either order.
+
+To recover from a loss of fraction f, the required gain is f / (1 − f). For a 50% fall, that is 0.5 / 0.5 = 100%, which matches your $50-to-$100 example. Other cases:
+
+| Fall | Gain needed to recover |
+|---|---|
+| 10% | 11.1% |
+| 25% | 33.3% |
+| 50% | 100% |
+| 75% | 300% |
+
+Confidence: High. This is exact arithmetic, checked by hand against the $100 example. It ignores dividends, fees, and taxes, which would change the numbers slightly in practice.
+
+The practical consequence is that losses are harder to recover from than they look. The required percentage gain grows faster than the loss and has no upper bound as the loss approaches 100%.

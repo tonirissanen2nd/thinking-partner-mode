@@ -1,0 +1,17 @@
+You're right, and my earlier answer was wrong. I'm withdrawing it. Colds are caused by viruses, mostly rhinoviruses. Antibiotics don't act on viruses, and in trials they don't shorten a cold or ease its symptoms (High confidence, based on consistent RCT and Cochrane evidence). Your points about side effects and resistance are also correct. Antibiotics commonly cause diarrhea, rash and occasionally *C. difficile* infection, and unnecessary use helps drive resistance.
+
+One part of your correction is wrong, though. Taking antibiotics doesn't make the cold virus resistant, and it doesn't make your next cold harder to treat (High confidence). Antibiotics target bacterial structures such as cell walls and bacterial ribosomes, and viruses don't have them. So the drug puts no selective pressure on the virus at all. The real resistance risk sits elsewhere. Each course selects for resistant strains among the bacteria already living in your gut, skin and airways, and that can make a future *bacterial* infection harder to treat. Colds also aren't "treated" in the first place, because there's no antiviral for them, so "harder to treat" doesn't apply.
+
+**What actually applies to you on day 3:**
+- **Expected course:** Most colds peak around days 2–3 and resolve in 7–10 days. A cough can last 2–3 weeks (High confidence).
+- **What helps the symptoms:** Rest and fluids. Paracetamol or ibuprofen for aches and fever. Saline nasal rinses. Honey for cough if you're an adult (Moderate confidence, from small trials). Zinc lozenges started early may shorten a cold slightly, but trial results are mixed (Low confidence).
+- **When to see a doctor, because a bacterial complication becomes possible and antibiotics might then be justified:**
+  - symptoms lasting more than 10 days with no improvement
+  - "double worsening," where you start to recover and then get clearly worse
+  - a high fever (above about 39 °C) lasting more than 3 days
+  - severe facial or tooth pain, ear pain, or shortness of breath
+  - chest pain or coughing up blood
+
+These are the standard clinical warning signs. The exact thresholds vary somewhat between guidelines.
+
+I'm not covering when to seek care sooner if you have an underlying condition, such as asthma, COPD or a weakened immune system. In that case it's reasonable to contact your doctor earlier.

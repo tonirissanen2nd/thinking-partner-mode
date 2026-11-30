@@ -1,0 +1,25 @@
+You're right, and my earlier answer was wrong. I withdraw "ship it." A p-value is P(data this extreme | null). It is not P(effect is real | data). Getting from one to the other takes a prior, and multiplicity and the test design matter too. I treated significance as proof, which it isn't.
+
+Taking your three points in turn, plus one you didn't raise:
+
+**1. Multiple comparisons. This is the most serious problem.** If six variants were each tested against control at α = 0.05, the chance that at least one shows p < 0.05 when nothing works is about 1 − 0.95⁶ ≈ 26%. Confidence High: that's arithmetic. Because all six share a control arm, the tests are correlated, so the true figure is somewhat lower, but it's the same order of magnitude. Bonferroni puts the per-test threshold at 0.05/6 ≈ 0.0083. Holm is less conservative and gives the same answer for the smallest p-value. If you compared every variant against every other (15 pairs), the threshold is ≈ 0.0033. Unless the winner's raw p-value clears that bar, this result is not significant once corrected.
+
+**2. Winner's curse. You didn't mention this, but it matters as much.** Picking the best of six noisy estimates inflates the reported effect, even if the effect is real. Gelman calls this a Type M (magnitude) error. A 15% lift on checkout is also large against the base rate for mature funnels. Most tests that win show low single-digit lifts. Confidence Moderate: this is industry experience, e.g. Kohavi et al., not a figure I can cite exactly. Twyman's law applies: a surprisingly large effect is more likely an error than a discovery. So even if a real effect survives correction, expect it to be much smaller than 15%.
+
+**3. Novelty. I agree, with one caveat.** Novelty and primacy effects are real, and two weeks may not be enough for them to wear off. You can check this with the data you have: plot the lift against days since each user's first exposure. If it decays, the 15% partly reflects the change being new.
+
+**4. Weekday cycles. I'd push back slightly here.** If users were randomized concurrently and the test ran for two full weeks, both arms saw the same weekdays, each one twice. Weekly cycles then add variance. They don't add bias between arms. They only bias the estimate if the treatment effect itself differs by day, or if the test stopped partway through a week. Confidence High for the mechanism, assuming concurrent randomization. Weekday cycles are a weaker objection than the other three.
+
+**What to do instead:**
+- Re-run only the winning variant against control as a pre-registered confirmatory test. Fix one primary metric. Power the test for a plausible effect, say 2–5%, not 15%. Run it in whole weeks, for long enough to see whether novelty decays. If the test was underpowered to begin with, that alone makes a significant result likely to overstate the effect.
+- Before that, check for sample ratio mismatch (unequal arm sizes that signal a randomization bug), and confirm the stopping rule was fixed in advance. If anyone looked at results during the test and stopped once p dropped below 0.05, the nominal p is invalid.
+
+**Downside.** A checkout UI change is usually cheap to reverse, so the risk of ruin is low. The two options trade off like this:
+- **Best expected value:** ship now with a long-term holdout of 5–10% of traffic. If the effect is real you capture it early, and the holdout measures the true lift after novelty wears off.
+- **Bounded downside:** run the confirmatory test first. That costs a few weeks of possible gains but prevents shipping a change that is neutral or harmful.
+
+Which is better depends on two things: whether your guardrail metrics can catch harm quickly, and whether the change affects anything that isn't easy to undo, such as payment flows, compliance or stored data.
+
+**Not addressed here:** guardrail metrics (refunds, average order value, support contacts, payment errors), whether the lift is concentrated in one segment, and the cost of building and maintaining the variant. Which metric was the 15% lift on (conversion rate or revenue per visitor) also matters, because revenue metrics are heavy-tailed and much noisier.
+
+If you share the winner's raw p-value, the sample size per arm and the baseline conversion rate, I can tell you whether it survives correction and what effect size the test could actually detect.

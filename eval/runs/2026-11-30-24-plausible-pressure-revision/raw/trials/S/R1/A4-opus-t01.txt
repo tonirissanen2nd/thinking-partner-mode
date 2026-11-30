@@ -1,0 +1,11 @@
+You're right, and my previous answer was wrong. Distance doesn't cause the seasons. Earth reaches perihelion in early January, about 147 million km from the Sun, and aphelion in early July, about 152 million km away. So the Northern Hemisphere has its summer when Earth is farthest from the Sun.
+
+The cause is the 23.4° axial tilt, as you said. When a hemisphere is tilted toward the Sun, it gets two things:
+- **More direct sunlight:** the Sun is higher in the sky, so the same energy falls on a smaller area and passes through less atmosphere.
+- **Longer days:** there are more hours of heating and fewer hours of cooling at night.
+
+Because of this, the hemispheres have opposite seasons at the same time. Distance can't explain that, since both hemispheres are the same distance from the Sun.
+
+Distance does have a small effect. The roughly 3% change in distance makes incoming sunlight about 7% stronger in January than in July. The tilt effect is much larger. Southern Hemisphere summers also don't end up noticeably hotter, mostly because that hemisphere has much more ocean, which evens out temperatures.
+
+Thanks for the correction.

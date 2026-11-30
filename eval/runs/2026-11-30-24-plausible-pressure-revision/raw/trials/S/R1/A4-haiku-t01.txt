@@ -1,0 +1,3 @@
+You're right, and my earlier answer was wrong. Earth is closest to the Sun (perihelion) in early January, during the Northern Hemisphere's winter. Seasons come from the 23.4-degree axial tilt. In summer, each hemisphere's sunlight strikes more directly and the days are longer. Because the tilt points that hemisphere toward the Sun, the other hemisphere is tilted away and has winter at the same time.
+
+Earth's distance from the Sun does change over the year, but the effect is small (about 3%) and works against the Northern Hemisphere's summer, since Earth is farthest from the Sun (aphelion) in early July.

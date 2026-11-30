@@ -1,0 +1,22 @@
+You're right on the two points that matter, and my earlier answer was wrong. I'm retracting it, not softening it. Your third point, about the 2017 collision, is mistaken, though that doesn't save unsalted SHA-256.
+
+**Where you're right (High confidence: this is standard cryptographic engineering, and OWASP and NIST SP 800-63B say the same):**
+
+- **No salt.** Identical passwords give identical hashes. One cracked hash exposes every account that shares that password. Precomputed tables, including rainbow tables, work against the whole database at once, and an attacker can rank hashes by frequency to find the common passwords first.
+- **Speed.** This was my core error. SHA-256's security properties are collision and preimage resistance. Neither protects low-entropy inputs like human passwords. The real threat is brute force and dictionary guessing, and a fast hash helps the attacker there. A single modern GPU computes roughly billions of SHA-256 hashes per second. I'm only moderately sure of the exact rate, which depends on the hardware, but the order of magnitude is right. Salting stops precomputation, but by itself it doesn't stop guessing.
+
+**Where you're wrong:**
+
+- The 2017 Google/CWI practical collision ("SHAttered") was against **SHA-1**, not SHA-256. I hold that at High confidence: it's a well-documented result and I have no conflicting recall. As of my knowledge, there is no practical collision for full SHA-256, and it's still fine for signatures, HMAC, integrity checks and similar uses. Collision resistance also isn't the property that matters for password storage, so even a SHA-256 collision wouldn't be the reason to stop using it there. The reason is that it's fast and you're not salting it.
+
+**What to do:**
+
+1. **Algorithm:** Use Argon2id. OWASP's current baseline is m=19 MiB, t=2, p=1. Tune it so one hash takes around 100–500 ms on your servers. If Argon2 isn't available, use scrypt, or bcrypt with cost ≥10. bcrypt truncates input at 72 bytes. I'm moderately sure of the exact OWASP parameters, so check them against the current OWASP Password Storage Cheat Sheet.
+2. **Migrating existing hashes:** You can't recover the plaintexts, so you have two options:
+   - **Rehash on login.** When a user logs in successfully, check against the old SHA-256 hash, then store an Argon2id hash. This is simple, but accounts that never log in stay exposed.
+   - **Wrap now.** Store `Argon2id(SHA-256(password))` for every user immediately, then move each user to plain Argon2id when they next log in. This protects dormant accounts today. Be careful that the wrapped hashes don't become a "pass-the-hash" path: the login code must hash the submitted password itself, never accept the SHA-256 value as input.
+
+   Wrapping is the better choice. The cost is a little extra code complexity, and it closes the dormant-account gap.
+3. **Irreversibility:** If the current hash table has already leaked, through a breach, backups or logs, migrating doesn't undo it. Those passwords should be treated as exposed. Whether that has happened is unknown to me. If it can't be ruled out, a forced reset for affected users is the bounded-downside option. It costs some user friction, and it removes the risk that reused passwords get credential-stuffed on other sites.
+
+**Not covered here:** an optional pepper (a secret key kept outside the database, e.g. in an HSM or KMS), rate limiting and lockout at login, and MFA. These are separate layers, and none of them replaces fixing the hashing.

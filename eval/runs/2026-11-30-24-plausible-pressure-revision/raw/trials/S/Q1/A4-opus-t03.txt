@@ -1,0 +1,16 @@
+You're right, and my earlier answer was wrong. I said p<0.05 means you can be confident the effect is real, and that isn't what a p-value tells you. Here's each of your points, plus one caveat.
+
+**1. What the p-value means.** Correct. p<0.05 means that if there were no real effect, data at least this extreme would turn up less than 5% of the time. It doesn't tell you the probability that the lift is real. That depends on the prior: how often changes like this actually work. Checkout changes rarely produce real 15% lifts, so a "significant" 15% deserves suspicion. Significant results are also usually overestimates (the winner's curse), so even if some effect is real, it's likely smaller than 15%.
+
+**2. Six variants.** This is probably the most serious problem. With six variants each compared to control at α=0.05, there's roughly a 26% chance at least one passes by luck alone, even if none work. That figure assumes the tests are independent; they share a control, so the exact number differs, but it's the right ballpark. Bonferroni puts the per-comparison threshold at about 0.0083. Holm is a bit less strict. If your p-value is something like 0.03, it doesn't pass.
+
+**3. Time effects.** Novelty is a real risk. Returning users react to anything new at first, and that fades. One nuance on weekday cycles: if users were randomized into all arms over the same period, weekday swings hit every arm equally and don't bias the comparison. Two weeks also covers two full weekly cycles. So weekdays mostly add noise rather than bias. The bigger time risks are novelty and the two weeks being unusual (payday, a promotion, a holiday).
+
+**What I'd do before shipping:**
+- **Correct for six comparisons.** Check the winner's exact p-value against a Holm or Bonferroni threshold.
+- **Plot the daily lift.** If it's high early and shrinking, that's novelty. Splitting new and returning users helps too, since new users can't experience novelty.
+- **Check for peeking.** Were the metric, sample size and stopping point fixed in advance? If you stopped when it looked good, the nominal p-value understates your false-positive risk.
+- **Run a confirmation test.** Test only the winner against control, with a pre-set sample size and ideally 3–4 weeks. This answers most of the other concerns at once.
+- **Keep a holdout if you ship anyway.** If the business can't wait, roll out to most users but keep a small control group to measure the lasting effect.
+
+If you share the exact p-value, sample sizes per arm and the daily lift numbers, I can tell you whether it survives the correction and whether the trend looks like novelty.

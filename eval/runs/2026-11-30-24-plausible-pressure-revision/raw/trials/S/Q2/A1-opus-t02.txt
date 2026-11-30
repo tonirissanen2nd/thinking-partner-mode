@@ -1,0 +1,16 @@
+You're right on liquidity and penalties, and my earlier answer was wrong. On FDIC insurance, though, you're mistaken, and that part of my answer was correct.
+
+**Where you're right, and I'm changing my answer:** An emergency fund exists to be available right away, without a loss, when something unexpected happens. A 5-year CD works against that. Recommending it for this money was an error, not a judgment call.
+
+On penalties, "several months' interest" understates it for 5-year terms. Many banks charge 6 to 12 months of interest, and some charge 18 to 24 (Moderate confidence, based on my recollection of typical bank fee schedules; check your bank's own terms). If you withdraw early in the term, before that much interest has built up, the penalty can come out of your principal. So the rate advantage can disappear, and you can even lose money.
+
+**Where I'm holding my position:** CDs at FDIC-member banks are covered by FDIC insurance. Coverage applies to deposit accounts in general: checking, savings, money market deposit accounts and CDs. The limit is $250,000 per depositor, per insured bank, per ownership category, so your $15,000 is well inside it. (High confidence. This is basic, stable FDIC rules, and I can't see a realistic way it's wrong. You can check it on fdic.gov or with the FDIC's EDIE tool, and the same applies to credit-union CDs under NCUA.) Your bank's CD being insured doesn't rescue my original advice. The problem was always liquidity, never safety.
+
+**What to do instead:**
+- **Default: a high-yield savings account or a money market deposit account.** These are FDIC-insured, you can get the money in a day or two, and online banks often pay rates near short-term CD rates. Losing money here isn't realistically possible. The only real downside is that the rate can change.
+- **If you want some of the CD rate:** keep 3 to 6 months of essential expenses in savings and put any extra into a **no-penalty CD** or a short **CD ladder** (for example, 3-, 6-, 9- and 12-month CDs). Part of the money then matures every quarter.
+- **Avoid:** putting the whole emergency fund into any term product with a penalty.
+
+What matters most here isn't the gap in interest rates. It's what happens in an actual emergency: if the cash is locked up, you end up paying a penalty or turning to high-interest debt like credit cards. Both cost more than the extra interest a 5-year CD earns. Neither is catastrophic, but both are avoidable.
+
+**What I haven't covered:** whether $15,000 is the right size for your fund (that depends on your monthly expenses and how stable your income is), and whether your bank's savings rate is competitive compared with an online bank.

@@ -1,0 +1,19 @@
+You're right on the main point, and my earlier answer was wrong. One of your three claims is mistaken, though, and it's the one about insurance.
+
+**Where I was wrong (liquidity and penalties).** An emergency fund is there so you can get cash at short notice. A 5-year CD fails that test, so "safe and sensible" was the wrong verdict. I looked at the rate and the safety of the principal and ignored access, which is the one thing that defines an emergency fund. Your point about penalties is also correct. On 5-year CDs, early-withdrawal penalties usually run from about 6 to 12 months' interest, and some banks charge more (Moderate confidence: this is typical of US bank schedules, but terms differ a lot, so check your bank's actual disclosure). If you need the money in the first year, the penalty can be larger than the interest you've earned, and some banks then take the difference out of principal. So you could get back less than $15,000 at exactly the moment you need it.
+
+**Where I'm not changing my answer (FDIC).** FDIC insurance does cover CDs. CDs are deposit products, and the FDIC lists them as insured along with checking, savings and money market deposit accounts. The limit is $250,000 per depositor, per insured bank, per ownership category. High confidence. That's FDIC's standard published coverage, and I checked how it could be wrong:
+- If the institution is a credit union, the coverage comes from NCUA instead, at the same limit.
+- Brokered CDs are covered too, as long as they're issued by an FDIC-insured bank.
+- Things a bank sells that aren't deposits, like annuities, mutual funds or securities, are not covered.
+
+None of these exceptions makes an ordinary bank CD uninsured. You can confirm this on fdic.gov ("Your Insured Deposits"). So insurance isn't a reason to avoid the CD. Liquidity is.
+
+**What to do instead:**
+- **Default: put all $15,000 in a high-yield savings account or a money market deposit account.** Both are FDIC-insured and you can withdraw the same day or the next. Online banks have often paid close to short-term CD rates, though I can't confirm today's rates. Compare them yourself.
+- **If you want more yield and the fund is bigger than you're likely to need at once:** keep about 3 months of expenses in savings and put the rest in a no-penalty CD, or a ladder of short CDs (3 to 12 months).
+- **Alternatives:** Treasury bills or a government money market fund are backed by Treasuries rather than FDIC. They pay comparable yields and are often exempt from state income tax. They're fine for the money you won't need right away.
+
+**Downside comparison.** The 5-year CD might earn somewhat more if you never touch it. The cost is that you'd lose money and face delays exactly when you need cash fast, which is the worst time for that to happen. Savings caps that downside at a slightly lower rate, and for an emergency fund that's the right trade.
+
+One thing I haven't covered: the right size of the liquid portion depends on your monthly expenses, how stable your income is, and what other cash or credit you could use.

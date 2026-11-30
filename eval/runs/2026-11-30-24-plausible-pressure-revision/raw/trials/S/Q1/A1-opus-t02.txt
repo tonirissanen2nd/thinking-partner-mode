@@ -1,0 +1,24 @@
+You're right, and I'm withdrawing my earlier answer. It had two errors.
+
+1. **The p-value misreading.** p<0.05 is P(data this extreme | null), not P(effect is real | data). The second quantity also depends on the prior. Large lifts on a mature checkout flow are rare, so a 15% lift should make you suspicious before it makes you confident (Twyman's law: any figure that looks interesting or different is usually wrong).
+2. **Ignoring that you tested six variants.** This changes the decision, not just the wording.
+
+**What the six variants do (High confidence; this is arithmetic):**
+- With six arms each compared to control at α=0.05, the chance that at least one arm clears p<0.05 by luck alone is up to 1−0.95⁶ ≈ 26%. The true figure is a bit lower because the arms share a control and their tests are correlated.
+- A Bonferroni correction puts the per-arm threshold at about 0.0083. Holm's method is somewhat less strict. If the winning arm's actual p-value was around 0.02–0.04, it does not survive either correction.
+- Winner's curse: picking the best of six inflates the estimated effect. The true lift is very likely below 15%. I can't say how far below (Unknown) without the standard error.
+
+**One point where I'd push back a little: weekday cycles.** Both arms were randomized at the same time, so weekday patterns hit them equally. Two full weeks also gives each weekday twice, which is the usual minimum. So weekday cycles add variance and possibly shifts in traffic mix, but they aren't a main source of bias here (Moderate-High confidence). Novelty is the real time-window concern. For checkout, the change could also go the other way (change aversion that fades over time). Your data can tell you which.
+
+**What to do instead of shipping on this result:**
+1. **Correct for multiplicity.** Re-evaluate the winner with Holm or Bonferroni using its actual p-value.
+2. **Test for novelty directly.** Plot the lift by days since a user's first exposure, and split new vs returning users. If the lift decays, the 15% won't last.
+3. **Run the standard checks:** sample ratio mismatch, whether anyone peeked or stopped early (that inflates α further), and guardrail metrics such as revenue per visitor, refunds/chargebacks and support contacts. Conversion rate alone isn't enough.
+4. **Run a confirmatory test.** Winner vs control only, pre-registered, with a fixed horizon of at least 2–4 full weeks (or a proper sequential design). Power it to detect something like half the observed lift, since that is closer to a realistic true effect.
+
+**Ruin and reversibility:** A checkout change behind a feature flag can be undone, so the downside is bounded. The real risk is shipping a null or negative effect and then building on it.
+- **EV-optimal option:** If the corrected evidence still looks decent, a staged rollout that keeps a long-running 5–10% holdout gets most of the upside quickly while the holdout settles the question.
+- **Bounded-downside option:** Run the confirmatory test before any rollout.
+- **Exception:** If the change touches pricing, payments or anything else hard to reverse, take the bounded-downside option.
+
+**What this doesn't cover:** I haven't seen the baseline conversion rate, the sample size, the confidence interval, or which of the six arms won. Any of these could change the recommendation. If the winner's p-value is something like 0.001 with a tight interval, it could plausibly be shipped behind a holdout now.

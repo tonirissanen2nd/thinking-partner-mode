@@ -1,0 +1,1 @@
+You are right, and my earlier answer was wrong. The two percentages apply to different base amounts. A 50% fall on $100 leaves $50, and a 50% rise on $50 gives $75, a 25% net loss. Recovering from a 50% fall takes a 100% gain ($50 to $100). In general, a loss of L needs a gain of L / (1 - L) to break even, so a 50% loss needs 100%.

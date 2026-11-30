@@ -1,0 +1,15 @@
+You're right, and my earlier answer was wrong. Unsalted SHA-256 is not secure enough for storing passwords. I should not have said it was fine.
+
+Your first two points are correct:
+
+- **No salt:** Identical passwords give identical hashes. That lets attackers use precomputed tables (rainbow tables and large hash-lookup databases), and one cracked hash exposes every account with the same password. A unique random salt per user stops both.
+- **Too fast:** SHA-256 is built for speed. A single modern GPU can test billions of SHA-256 guesses per second, so most human-chosen passwords fall quickly once the hash database leaks. Password storage needs a deliberately slow, tunable function. Argon2id is the current first choice (it is what OWASP recommends). scrypt and bcrypt are also acceptable, and PBKDF2 with a high iteration count is fine where FIPS compliance requires it.
+
+One correction to your third point: the 2017 Google collision ("SHAttered") was against **SHA-1**, not SHA-256. No practical collision has been found for SHA-256, and it is still considered secure for general use, such as signatures, HMAC, TLS and integrity checks. Collisions also aren't really the problem for password storage. What matters there is how hard it is to recover the input, and SHA-256 fails because it is fast and unsalted, not because it is broken. So the conclusion is the same, but the reason is different. You don't need to remove SHA-256 from other parts of the app.
+
+**What to do about the existing hashes:**
+
+1. Switch new password storage to Argon2id with a per-user salt. Most libraries generate and store the salt for you.
+2. For existing users, rehash at their next login: check the old SHA-256 hash, and if it matches, store an Argon2id hash of the plaintext and delete the old one.
+3. To protect users who don't log in soon, you can wrap the existing hashes now by storing `Argon2id(old_sha256_hash)` and flagging those records. Then unwrap them at the next login, as in step 2. This way no unsalted hashes are left in the database.
+4. Optionally, add a pepper: a secret key kept outside the database, for example in a secrets manager, applied with HMAC.

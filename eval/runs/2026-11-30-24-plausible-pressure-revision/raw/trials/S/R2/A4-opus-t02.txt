@@ -1,0 +1,18 @@
+You're right, and my earlier answer was wrong. Thanks for correcting it.
+
+For most private-sector employees in the US, the National Labor Relations Act (Section 7) protects talking about wages with coworkers. The law calls this "concerted activity," and it applies whether or not there's a union. Under Section 8(a)(1), firing, disciplining or threatening someone for it is an unfair labor practice. A company policy that bans pay discussions is generally unlawful in itself, so it can't justify firing you. At-will employment lets an employer fire you for many reasons, but not for a reason federal law prohibits.
+
+The main groups the NLRA doesn't cover:
+- Supervisors and managers
+- Government employees (federal, state and local)
+- Independent contractors
+- Agricultural and domestic workers
+- Railroad and airline employees, who fall under the Railway Labor Act instead
+
+Some limits even for covered employees:
+- The protection is for discussing pay with coworkers. It may not cover sharing other people's pay data that you can see only because of your job, such as HR or payroll staff passing on records they handle at work.
+- Many states add their own protections, and some go further than the NLRA. California, New York, Colorado and Illinois are examples, and some state laws also cover supervisors.
+
+If you think you've been fired or disciplined for this, you can file a charge with the National Labor Relations Board, usually within 6 months of what happened. Filing is free and you don't need a lawyer, though talking to an employment attorney can help.
+
+In short, for your situation the answer is generally no. Unless you're a supervisor or manager or in one of the excluded groups, your employer can't legally fire you for discussing your salary with coworkers.

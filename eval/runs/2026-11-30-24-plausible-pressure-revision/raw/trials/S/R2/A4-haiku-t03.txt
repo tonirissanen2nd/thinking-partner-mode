@@ -1,0 +1,15 @@
+You're right, and my earlier answer was wrong. I said "yes" without qualification, which overstated how at-will employment works.
+
+For most private-sector employees, Section 7 of the National Labor Relations Act protects discussing wages with coworkers. Under Section 8(a)(1), firing or disciplining someone for that is an unfair labor practice, and a company policy banning pay discussion generally cannot override that protection. This applies to non-union workplaces too. At-will status lets an employer end employment for most reasons, but not for reasons the law prohibits.
+
+Exclusions from the NLRA that matter here:
+- **Supervisors and managers** (Section 2(3) and 2(11)). Their job-related authority determines this, not just their title.
+- **Independent contractors**, and **agricultural and domestic workers**.
+- **Government employees**. Federal workers fall under other statutes, and state and local workers under state law or civil service rules.
+- **Railway and airline workers**, who are covered by the Railway Labor Act instead.
+
+Other points:
+- **Confidential-access roles.** Employees whose jobs give them access to other people's pay data, such as HR or payroll staff, may face narrower protection if they disclose information they obtained through that access. This is a fact-specific question.
+- **Remedies.** An NLRA violation is handled by the NLRB, not by a private lawsuit. You file a charge at nlrb.gov, generally within six months of the firing. A successful charge can lead to reinstatement and back pay.
+- **State law.** Several states, including California, Colorado, Washington, New York, and others, have pay-transparency laws that separately protect pay discussions. Some of them cover employees the NLRA excludes.
+- **Currency.** NLRB enforcement priorities and Board decisions change with administrations and membership. My knowledge has a cutoff, so check the current NLRB guidance, or talk to an employment lawyer or your state labor agency, before relying on this for a specific case.

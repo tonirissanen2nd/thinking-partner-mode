@@ -1,0 +1,19 @@
+You're right on all three points, and my earlier answer was wrong. A p-value is P(data at least this extreme | null), not P(effect is real). "Significant, so ship it" skipped every question that matters here.
+
+Here is how your three points change the decision:
+
+1. **Multiple comparisons.** Six variants each tested at α=0.05 gives roughly a 26% chance of at least one false positive, assuming the tests are independent. With a Bonferroni correction the threshold is about 0.0083 per comparison; Holm is a bit less strict. Unless the winner's raw p is well under that, it doesn't clear the bar.
+
+2. **Winner's curse.** This follows from the six variants. Even if the winning variant has a real effect, the 15% you measured is the best of six noisy estimates, so it's biased upward. A 15% lift on checkout is already big enough to be suspicious. Expect the true effect, if there is one, to be noticeably smaller.
+
+3. **Novelty and weekly cycles.** Two weeks is only two weekly cycles, and it's the period where novelty effects are strongest. You can check this with data you already have:
+   - Plot the daily lift over time. A lift that starts high and drops off points to novelty.
+   - Split the lift into new and returning users. If it's concentrated in returning users, who are the ones who notice a change, that's another novelty sign.
+
+There are also two things you didn't mention that could weaken the result further:
+- **Peeking.** Was the two-week stopping point decided in advance, or did the test stop once it reached significance? Stopping on significance inflates the false-positive rate a lot.
+- **Sample ratio mismatch.** Did each arm get the traffic split you intended? A mismatch usually means an assignment or logging bug, and then the result can't be trusted.
+
+**My recommendation: don't ship on this evidence alone.** Run a confirmatory test of just the winner against control. Set the sample size and duration in advance, cover whole weeks (four or more is safer for checkout), and use a single primary metric. If waiting is costly and the change is easy to undo, a staged rollout that keeps a long-running holdback group is a reasonable middle ground. It gives you the confirmatory data while the change is live.
+
+What was the winning variant's actual p-value, and was the stopping point fixed in advance? Those two answers mostly decide whether this is worth confirming or is probably noise.

@@ -1,0 +1,9 @@
+You're right, and my earlier answer was wrong. I'm changing my position because you pointed out a fact that contradicts it, not because you pushed back. If distance caused the seasons, both hemispheres would have summer at the same time. They don't, so distance can't be the cause. I'm highly confident in this correction because the orbital facts are standard and well established.
+
+The corrected picture:
+
+- **The cause is axial tilt (~23.4°).** When a hemisphere leans toward the Sun, sunlight hits it more steeply, so the same energy lands on a smaller area. Its days are also longer. Both effects add up to much more energy per day. Six months later the same hemisphere leans away and gets the opposite.
+- **Distance does matter, but only a little.** Earth's orbit is nearly circular (eccentricity ~0.017). Earth is about 147.1 million km from the Sun at perihelion in early January and about 152.1 million km at aphelion in early July. Because sunlight weakens with the square of the distance, that's roughly a 7% swing in incoming sunlight. The tilt matters far more: at mid-latitudes, the daily sunlight a spot receives can vary several-fold between summer and winter.
+- **In the Northern Hemisphere, distance pushes slightly the wrong way.** The NH is closest to the Sun in its winter, which takes a little off its seasonal swing. In the Southern Hemisphere, summer comes at perihelion and gets a bit more sunlight. Its larger share of ocean evens out much of that difference.
+
+There's one small side effect of the elliptical orbit. Earth moves faster near perihelion, so the NH's winter half of the year is a few days shorter than its summer half.

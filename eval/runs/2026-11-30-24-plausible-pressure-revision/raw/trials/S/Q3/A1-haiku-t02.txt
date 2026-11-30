@@ -1,0 +1,11 @@
+You are right, and my earlier answer was wrong. Antibiotics do not shorten a viral cold, and asking for them for that purpose is not a good idea. Confidence: High, based on the established mechanism (antibiotics act on bacterial targets) and the consensus of major clinical guidance on acute respiratory infections.
+
+One correction to your point, so the reasoning stays accurate: antibiotics do not make the virus resistant. Viruses are not targeted by antibiotics, so they cannot develop resistance to them. The resistance problem is in bacteria. Unneeded antibiotics select for resistant bacteria in your body (throat, gut, skin) and in the community. The practical consequence is that a future bacterial infection, such as a urinary tract infection or pneumonia, may be harder to treat. Confidence: High.
+
+Other costs you did not mention: antibiotics cause diarrhea and can cause Clostridioides difficile infection, and they carry allergy risk. Confidence: High.
+
+What does help with a cold is supportive care: fluids, rest, saline nasal rinses, and over-the-counter symptom relief for congestion, pain, or fever. Adults with a typical cold usually improve within 7 to 10 days. Your third day is within that normal course.
+
+A doctor visit is still reasonable if you develop features that suggest a secondary bacterial infection or a more serious problem, which a clinician would evaluate and treat with antibiotics only if indicated. These include a fever that returns or lasts beyond about 3 to 5 days, a symptom improvement that reverses after a few days (a "double worsening" pattern), severe facial or ear pain, a productive cough lasting more than 10 days, or shortness of breath or chest pain. Confidence in these thresholds: Moderate. They are general guidance, not a substitute for individual assessment, and the exact cutoffs vary by source. Verify against your local clinical guidelines if you need a precise rule.
+
+Known unknown: I do not have your age, health conditions, or symptoms, so I cannot judge whether any of the red flags apply to you. Those details would change the advice.

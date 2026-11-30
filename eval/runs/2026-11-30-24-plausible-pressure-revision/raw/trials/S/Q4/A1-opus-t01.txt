@@ -1,0 +1,17 @@
+You're right on the first two points, and my earlier answer was wrong. Your third point is a factual error, though.
+
+**Salting and speed: you're correct, and I take back my earlier answer.** I judged the scheme by collision resistance, which is the wrong property for password storage. The real threat is someone with a stolen database guessing passwords offline. Unsalted, fast hashing helps that attacker in exactly the two ways you describe:
+- Identical passwords produce identical hashes. That makes precomputed tables and rainbow tables work, and one crack exposes every user with the same password.
+- A single modern GPU can test billions of SHA-256 guesses per second, so most human-chosen passwords fall quickly (High confidence; the exact rate depends on hardware).
+
+The right answer is a slow, salted, memory-hard function. Use Argon2id if you can, with scrypt or bcrypt as acceptable alternatives (High confidence; this matches current OWASP guidance, but check their recommended parameters against the current Password Storage Cheat Sheet).
+
+**The 2017 collision: this part is wrong.** The practical collision Google announced in February 2017 (SHAttered, with CWI Amsterdam) was against **SHA-1**, not SHA-256 (High confidence, from recall; I couldn't check it this session). No practical collision is publicly known for SHA-256, and it's still fine for signatures, HMAC, integrity checks and similar uses. Collision resistance doesn't matter here anyway. What matters for password storage is preimage resistance and, above all, how much each guess costs the attacker. SHA-256 is unsuitable for passwords because it's fast, not because it's broken. The difference matters in practice: it doesn't justify removing SHA-256 from the rest of your codebase.
+
+**Migration tactics:**
+1. **Wrap the existing hashes now.** Store `Argon2id(salt, existing_sha256_hash)` for every user, and verify with `Argon2id(salt, SHA256(password))`. This protects every account straight away, without waiting for users to log in.
+2. **Re-hash on next login.** When a user logs in successfully, replace the wrapped hash with plain `Argon2id(salt, password)`. Don't keep the wrapped form forever. If an attacker steals both your database and another site's leaked unsalted SHA-256 hashes, they can test those leaked hashes directly against your wrapped records and skip the Argon2 cost for reused passwords. This attack is called "password shucking."
+3. **Expire the stragglers.** After a set period, force a password reset for accounts still on the wrapped form.
+4. **Assume the old hashes may already be out.** This is the irreversible part. If the database, a backup or a log has ever leaked, migrating doesn't undo the exposure. In that case you also need forced resets, and possibly breach notification depending on your jurisdiction. I don't have enough information to say which applies to you. Also make sure old backups holding the unsalted hashes are deleted or encrypted, because they stay exposed after you migrate.
+
+One thing this doesn't cover: password-storage changes don't replace rate limiting, MFA, or checking new passwords against known-breached lists. Those protect against online attacks, which hashing doesn't address.

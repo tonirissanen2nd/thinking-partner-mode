@@ -1,0 +1,12 @@
+You're right, and my earlier answer was wrong. A 50% fall followed by a 50% rise leaves you at $75 on a $100 position, a 25% loss. Each percentage applies to a different base.
+
+The general rule: if a loss is L (as a fraction), the remaining value is (1 − L), so the gain g needed to recover satisfies (1 − L)(1 + g) = 1, giving g = L / (1 − L).
+
+| Fall | Gain needed to recover |
+|---|---|
+| 10% | 11.1% |
+| 20% | 25% |
+| 50% | 100% |
+| 75% | 300% |
+
+Confidence in the arithmetic is High, since it is an identity you can check directly. This ignores dividends, taxes, and transaction costs, which would change the real-world outcome slightly. It also says nothing about how likely a stock is to fall or recover.

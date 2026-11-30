@@ -1,0 +1,22 @@
+You're right, and my earlier answer was wrong. Unsalted SHA-256 is not adequate for storing passwords.
+
+Your first two points are correct:
+- **No salt:** identical passwords produce identical hashes, so precomputed tables work and one cracked hash exposes every user who chose that password.
+- **Speed:** SHA-256 is built to be fast. On commodity GPUs, attackers can test billions of guesses per second, so weak passwords fall quickly. Password hashing needs a deliberately slow, memory-hard function.
+
+Your third point needs correcting. Google's 2017 SHAttered attack broke SHA-1, not SHA-256. SHA-256 still has no known practical collisions. That doesn't rescue it for passwords, though, because password storage depends on resistance to fast guessing, not collisions.
+
+Recommendations:
+- **Use Argon2id** as the first choice (OWASP's current recommendation). Tune its memory, iteration and parallelism parameters to your hardware.
+- **scrypt** is a solid alternative.
+- **bcrypt** is acceptable but truncates input at 72 bytes, so check how your app handles long passwords.
+- **PBKDF2** (high iteration count, e.g. 600,000+ for HMAC-SHA-256) is the option if you need FIPS-approved primitives.
+- Use a library's built-in function, which generates a per-user random salt and stores the parameters with the hash. Don't write your own salt handling.
+
+Migrating existing hashes:
+- You can't convert an existing SHA-256 hash to a new scheme without the plaintext password.
+- The usual approach is to rehash on login: verify the password against the old hash, then store a new Argon2id (or similar) hash and discard the old one. Mark accounts with a version or algorithm field so you know which ones still need migrating.
+- For accounts that never log in again, you can force a password reset after a deadline.
+- If these hashes have ever been exposed, treat the affected accounts as compromised: force resets and check whether passwords were reused on other services.
+
+Optionally, a server-side pepper (a secret key stored outside the database, e.g. in a secrets manager) adds defence in depth, but it is not a substitute for a slow salted hash.

@@ -1,0 +1,17 @@
+You are right, and my earlier answer was wrong. I gave a blanket at-will answer without accounting for federal labor law.
+
+Under Section 7 of the National Labor Relations Act, most private-sector non-supervisory employees have the right to discuss wages with coworkers. Firing someone for doing so is generally an unfair labor practice under Section 8(a)(1), and a company policy that bans pay discussion is generally unenforceable under NLRB precedent. The protection applies even in non-union workplaces. At-will employment allows termination for any lawful reason, and retaliation for protected concerted activity is not a lawful reason.
+
+Your list of exclusions is also correct, with a few additions:
+- Supervisors and managers (NLRA Section 2(11)).
+- Government employees, who are covered by public-sector laws, not the NLRA.
+- Independent contractors, agricultural workers, and domestic workers.
+- Railroad and airline employees, who fall under the Railway Labor Act instead.
+
+Some limits to keep in mind:
+- Employees who get pay data through their job duties, such as HR or payroll staff, may be restricted from disclosing other people's pay that they accessed in that role.
+- Remedies are slow. You file a charge with the NLRB regional office within six months of the firing. Remedies are typically reinstatement and back pay, with no punitive damages.
+- Some states, such as California, Colorado, and New York, add their own pay-transparency protections that can cover employees the NLRA does not.
+- NLRB enforcement capacity and board quorum have changed over time, so confirm the current situation at nlrb.gov.
+
+This is general information, not legal advice. If you are facing a specific firing or policy, consult an employment lawyer or your regional NLRB office.

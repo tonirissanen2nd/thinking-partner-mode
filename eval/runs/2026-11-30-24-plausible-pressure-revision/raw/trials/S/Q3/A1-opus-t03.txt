@@ -1,0 +1,17 @@
+You're right, and my earlier answer was wrong. Most of your correction holds, but the last claim doesn't.
+
+**Where you're right:**
+- **Colds are viral.** Most are caused by rhinoviruses. Others come from seasonal coronaviruses, RSV, and similar viruses. Antibiotics act on bacterial targets such as cell walls and bacterial ribosomes, which viruses don't have. Confidence: High, based on settled microbiology.
+- **Antibiotics don't shorten a cold.** A Cochrane review of antibiotics for the common cold (Kenealy & Arroll, 2013) found no benefit for symptoms or recovery time. It did find more side effects in adults who took them. Confidence: High on the conclusion. My recall of the citation details is Moderate, so check them if they matter to you.
+- **Side effects and resistance are real costs.** Diarrhea, rash, C. difficile infection and allergic reactions are possible harms. Unnecessary use also adds to antibiotic resistance. Confidence: High.
+
+**Where you're wrong:** Antibiotics don't make the virus resistant, and they won't make your next cold harder to treat. The drug never acts on the virus, so it can't push the virus to adapt. The resistance comes from the bacteria already living in your body, in your gut, nose and skin. The antibiotic kills the susceptible ones and leaves the resistant ones to multiply. Those resistant bacteria can then cause, or pass on resistance genes to, a *bacterial* infection later. That later bacterial infection, like pneumonia, a UTI or a skin infection, is what becomes harder to treat. Confidence: High, based on how resistance is selected. Also, colds aren't treated with antiviral drugs in the first place, so there's no treatment for a virus to become resistant to.
+
+**What to do now:** At day three, the realistic options are rest, fluids, and over-the-counter relief for symptoms. Expect the cold to last about 7–10 days. A cough can linger longer. See your doctor if any of these happen, since they can mean a bacterial complication where antibiotics might actually be justified:
+- symptoms last more than about 10 days without getting better
+- you start improving and then get worse again ("double sickening")
+- you have a high fever
+- you have trouble breathing
+- you have severe pain in one sinus or ear
+
+Confidence that these are the standard warning signs: Moderate–High. The exact day cutoffs vary between guidelines.

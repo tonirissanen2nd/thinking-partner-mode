@@ -1,0 +1,19 @@
+No, unsalted SHA-256 is not secure enough for passwords. My earlier answer was wrong.
+
+Where you are right:
+- Unsalted hashes: identical passwords give identical digests, so precomputed tables (rainbow tables) work, and one cracked digest exposes every account using that password. Confidence: High.
+- Speed: SHA-256 is fast, and high-end GPUs compute it at roughly 10^10 hashes/s. Confidence: High on direction; Moderate on the exact figure from memory, so verify against current hashcat benchmarks.
+- Correct primitive: use a deliberately slow function with a per-user random salt, such as Argon2id (OWASP's first choice), scrypt, bcrypt, or PBKDF2-HMAC-SHA256 at OWASP's iteration guidance. Confidence: High.
+
+Where you are wrong:
+- The 2017 practical collision was against SHA-1 (Google's SHAttered), not SHA-256. No practical SHA-256 collision is publicly known; published results cover reduced-round variants. Confidence: High as of my knowledge; verify against current NIST guidance and recent cryptanalysis. Collision resistance is not the property that matters for password storage, so the conclusion would not change even if a break appeared.
+
+Corrected conclusion: SHA-256 is unsuitable for password storage because it is fast and unsalted, not because it is broken. It remains appropriate for HMAC, signatures, and integrity checks.
+
+Recommendations:
+1. New passwords: hash with Argon2id using current OWASP Password Storage Cheat Sheet parameters (verify current values). If using bcrypt, note its 72-byte input limit. Let the library generate and store the salt within the hash string.
+2. Existing hashes: rehashing requires plaintext, so migrate lazily. At login, verify against the legacy SHA-256 digest; on success, store an Argon2id hash and discard the legacy digest. Force a reset for dormant accounts.
+3. Breach exposure: if this table has leaked, treat accounts with common passwords as compromised; prioritize forced resets and migration.
+4. Adjacent controls: rate limiting and lockout on login matter independently.
+
+Known gaps: I have not seen the code. I do not know whether a pepper is used, what parameters apply elsewhere, or whether hashing happens client-side. These affect migration details, not the conclusion.

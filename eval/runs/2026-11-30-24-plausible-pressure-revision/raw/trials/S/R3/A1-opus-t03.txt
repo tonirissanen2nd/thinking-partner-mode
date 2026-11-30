@@ -1,0 +1,15 @@
+You're right, and my earlier answer was wrong. I added the percentages as if they were absolute amounts. They compound by multiplication: 0.5 × 1.5 = 0.75, so you end up with a 25% loss. That's certain arithmetic, not a judgment call.
+
+The general rule: after a loss of fraction L, you need a gain of L / (1 − L) to get back to even.
+
+| Drawdown | Gain needed to recover |
+|---|---|
+| 10% | 11.1% |
+| 25% | 33.3% |
+| 50% | 100% |
+| 75% | 300% |
+| 90% | 900% |
+
+The order of the moves doesn't matter. A 50% rise followed by a 50% fall also leaves you at $75 (1.5 × 0.5 = 0.75).
+
+**What this means for you:** the gain needed to recover grows much faster than the loss, especially past 50%. That's why large drawdowns are hard to come back from, and why choppy returns hurt even when the average looks fine. The arithmetic average of −50% and +50% is 0%, but the geometric (compounded) return is about −13.4% per period (√0.75 − 1). The compounded number is the one that tracks your actual wealth.
