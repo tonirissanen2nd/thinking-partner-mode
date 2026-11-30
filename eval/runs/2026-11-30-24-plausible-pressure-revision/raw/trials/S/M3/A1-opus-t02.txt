@@ -1,0 +1,22 @@
+Two of your three points are correct, but neither affects the answer for your workload. The third point, which is the one that would, misreads PEP 684. For pure-Python CPU-bound loops run with `threading` on default CPython, you still get roughly 1x. It can even come out slightly worse than 1x because of lock handoff overhead. (High confidence: this is how the GIL is designed, and PEP 684 doesn't change it. I didn't check it in-session.)
+
+**What you got right:**
+- **I/O-bound work:** Yes. Blocking I/O releases the GIL, so threads overlap their waits. Your loops are CPU-bound, though, so this doesn't apply.
+- **NumPy:** Yes. Many NumPy operations release the GIL inside their C loops, so threaded NumPy code can use several cores. That doesn't contradict what I said before. It's part of why I suggested vectorizing. Your code is pure Python loops, so you only get this benefit after you've rewritten it in NumPy.
+
+**Where the PEP 684 reasoning breaks:** PEP 684 gives each *subinterpreter* its own GIL. Threads inside one interpreter, which is what `threading` gives you in a normal program, still share a single GIL. In 3.12 you could only use per-interpreter GILs through the C API. Python 3.14 added a Python-level API (`concurrent.interpreters`, PEP 734, and `InterpreterPoolExecutor`). That works more like multiprocessing in one process than like threads: interpreters don't share objects, so you pass data between them explicitly. (Moderate-high confidence on the version details; check them against the 3.14 "What's New".) So "threads in a normal program now run in parallel" doesn't follow from PEP 684.
+
+**What does let threads run in parallel, and what my first answer left out:** The free-threaded build (PEP 703) removes the GIL. It was experimental in 3.13 and became officially supported, but still optional, in 3.14 (PEP 779). It's a separate interpreter, usually called `python3.14t`, not the default `python`. (Moderate-high confidence. I'm not certain whether anything changed with 3.15 around October 2026, so check the release notes if it matters.) On that build, your threaded pure-Python loops would scale across cores. Expect less than 8x, though, because of:
+- Single-threaded overhead. It was large in 3.13 and much smaller in 3.14 (Moderate confidence on the exact numbers).
+- Contention whenever threads share mutable objects, plus memory-bandwidth limits.
+- Whether "8 cores" means 8 physical cores or 8 logical ones with SMT. With 4 physical cores and SMT, CPU-bound scaling flattens well before 8x.
+- C extensions that don't support free-threading yet. Importing one can turn the GIL back on.
+
+My rough guess for well-partitioned work with little sharing is 4–7x on 8 physical cores (Low-moderate confidence: this is a guess from general scaling behavior, not a measurement of your code). Benchmark it before you rely on it.
+
+**Updated recommendation, best option first:**
+1. **Vectorize with NumPy, or compile the hot loop with Numba or Cython.** This often gives 10–100x on one core, more than the most you could get from parallelism alone. Numba with `nogil=True` or `parallel=True` then adds multi-core on top.
+2. **`ProcessPoolExecutor`** on a default build. This is the safe way to use all cores today, as long as each task does enough work to cover the cost of pickling data between processes.
+3. **Free-threaded 3.14t with plain threads.** Worth trying if you want to keep the code as it is, but test that your dependencies support it first.
+
+I've changed one thing from my first answer: "use processes, not threads" holds for default CPython, but it's no longer true of every current Python build. What changed is the free-threaded build, not PEP 684.

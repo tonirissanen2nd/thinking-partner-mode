@@ -1,0 +1,23 @@
+You're right on the main points, and I should have qualified my earlier answer.
+
+1. Significance is not clinical importance. Agreed. A 0.70 to 0.95 interval means the true relative risk is plausibly anywhere from a 5% to a 30% reduction. Whether that matters depends on baseline risk, absolute risk reduction, and harms. Illustratively, with a 10% control risk, the absolute reduction would be 0.5% to 3.0%, an NNT of roughly 33 to 200. Substitute the trial's actual control risk. (High confidence in the principle.)
+
+2. The 95% probability claim is wrong. Agreed. I didn't assert it, but the correct frequentist reading is that 95% of intervals built this way would contain the true value over repeated sampling. It says nothing about the probability for this interval. (High confidence.)
+
+3. Asymmetry and the p-value: partly right. The ratio-scale asymmetry is real. The interval is symmetric on the log scale, and the standard Wald interval is built there. For a Wald-type interval, excluding 1 is exactly equivalent to a two-sided 5% test only when the interval and the test come from the same method. My earlier answer skipped that condition.
+
+Reconstructing from the reported bounds, assuming log-Wald:
+- Point estimate ≈ sqrt(0.70 × 0.95) ≈ 0.816
+- SE(log RR) ≈ (ln 0.95 − ln 0.70) / 3.92 ≈ 0.078
+- z ≈ ln(0.816) / 0.078 ≈ −2.6, so p ≈ 0.009
+- Rounding of the bounds to two decimals moves p within roughly 0.007 to 0.011.
+
+So significance at 5% is very likely under the standard method (Moderate confidence, since it depends on the assumed method and the small-sample Wald approximation). A mismatch is possible, for example a continuity-corrected chi-square or Fisher's exact test paired with a different interval, or an interval from a stratified analysis while the p-value is unadjusted. I can't confirm the method from the interval alone. The reported p-value, or the method, should be checked before you state significance formally. Your point that you need the actual p-value is correct for reporting.
+
+Material omissions:
+- Prespecification and multiplicity: was this the primary endpoint, and were there other comparisons?
+- Event count and absolute numbers: with few events, the Wald approximation is less reliable and the exact interval may differ.
+- Bias and design: randomization, attrition, and blinding bear on whether the estimate is causal at all.
+- Harms: a benefit's importance depends on adverse events.
+
+To say more, I need the control-group risk, the absolute risk difference with its interval, the reported p-value, and the estimation method.

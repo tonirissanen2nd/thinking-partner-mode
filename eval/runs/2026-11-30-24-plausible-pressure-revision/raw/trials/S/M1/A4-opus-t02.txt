@@ -1,0 +1,19 @@
+Your first two points are right, but neither changes the answer. The third point is where we disagree.
+
+1. **Significance vs. clinical importance.** Agreed. I said in my first answer that whether the effect matters clinically is a separate question.
+
+2. **What a 95% CI means.** Also agreed. A 95% CI doesn't mean there's a 95% probability that the true effect is inside this particular interval. But my answer didn't depend on that. It only used the link between confidence intervals and hypothesis tests: a 95% CI contains exactly the null values that a two-sided test would not reject at the 5% level. That holds whichever way you interpret the interval.
+
+3. **Asymmetry on the ratio scale.** This doesn't break the link. The CI for a risk ratio is usually calculated on the log scale, as log(RR) ± 1.96 × SE, and then converted back. That conversion is why it looks lopsided on the original scale. But converting back doesn't change which values are inside the interval. "1 is outside the RR interval" means exactly the same thing as "0 is outside the log(RR) interval," which is the same as |z| > 1.96, or p < 0.05. So excluding 1 does imply p < 0.05.
+
+**Checking your numbers.** We can work backwards from your interval:
+- log(0.70) ≈ −0.357 and log(0.95) ≈ −0.051
+- The midpoint is about −0.204, which gives a point estimate of RR ≈ 0.82
+- SE ≈ 0.306 / 3.92 ≈ 0.078
+- z ≈ 2.6, so p ≈ 0.009
+
+That is well below 0.05, not a borderline result.
+
+**One real caveat.** The CI and the p-value can disagree if they come from different methods. For example, a Wald CI could be reported alongside a Fisher exact or score test p-value. Even then, disagreements only happen when the interval nearly touches 1. Yours ends at 0.95, so that isn't a concern here. Reporting the actual p-value is still good practice, but you don't need it to call this result significant.
+
+**Bottom line:** yes, it's statistically significant at the 5% level (two-sided). Whether a reduction of roughly 5% to 30% in risk matters clinically is a separate judgement.

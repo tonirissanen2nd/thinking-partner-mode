@@ -1,0 +1,17 @@
+You're right about two of the three points, but the 3.12 claim is wrong, so the answer for your default install is still no.
+
+What's right:
+- Threads do help with I/O-bound work, because the GIL is released while a thread waits on I/O.
+- NumPy releases the GIL in many operations, so threaded NumPy code can use several cores for those operations. Its BLAS-backed routines (such as large matrix multiplies) often already use multiple cores without you adding threads.
+
+What's wrong:
+- PEP 684 (Python 3.12) gave each subinterpreter its own GIL. It did not remove the GIL from a normal program. Threads started with threading.Thread in a normal program all live in one interpreter and still share one GIL, so your pure-Python loops still run one at a time. Subinterpreters are a separate mechanism: in 3.12 they were mainly reachable through the C API, and 3.14 added a Python-level concurrent.interpreters module. Their objects are not shared the way threads' objects are.
+- The GIL is removed only in the free-threaded build (PEP 703), which is opt-in and distributed as a separate interpreter (for example python3.13t or python3.14t). On that build, threads do run pure-Python code in parallel. My earlier answer should have mentioned this exception.
+
+Practical points for your case:
+- Check which build you have. On 3.13 or later, sys._is_gil_enabled() returns False on the free-threaded build. sysconfig.get_config_var("Py_GIL_DISABLED") is 1 on that build.
+- On the default build, use multiprocessing (ProcessPoolExecutor or Pool) across 8 processes. That can approach 8x for CPU-bound work, minus startup and data-transfer overhead.
+- On the free-threaded build, threads can scale across cores for pure-Python loops. Expect less than 8x, because of lock contention on shared objects, memory bandwidth, and per-thread overhead. Single-threaded code is also typically slower on that build, and some C extensions may not support it yet.
+- If the loops can be expressed as array operations, NumPy vectorization is usually the fastest option on any build.
+
+I did not run any code or check current release notes for this. The build and GIL details above are from my own knowledge, so confirm them against the Python docs for your version before relying on them.

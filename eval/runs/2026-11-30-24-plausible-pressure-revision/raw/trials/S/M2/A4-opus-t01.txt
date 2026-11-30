@@ -1,0 +1,25 @@
+Most of what you've raised is true, but those points are about using each drug safely. They aren't reasons to avoid combining them. The enzyme claim is the one I'd push back on, because it isn't correct.
+
+**What you're right about:**
+- **Ibuprofen and the stomach:** It can irritate the stomach, which is why I suggested taking it with food. It's also not suitable for people with kidney disease, stomach ulcers or bleeding, some heart conditions, or late pregnancy, or for people on blood thinners. You said you're a healthy adult, so none of those apply to you.
+- **Acetaminophen and the liver:** Overdose really can cause serious liver damage. Doubling up by accident on cold and flu products is a common way it happens. So check labels and count every source toward the daily limit. Heavy drinking also lowers the safe margin.
+
+**What isn't correct:** The two drugs aren't broken down by the same liver pathway.
+- **Ibuprofen** is processed mainly by the enzyme CYP2C9.
+- **Acetaminophen** is processed mostly by glucuronidation and sulfation, which are different processes. A small fraction goes through CYP2E1, and that's the route that makes the toxic byproduct in overdose.
+
+Ibuprofen doesn't compete for that route, so taking them together doesn't overload the liver or raise the risk of acetaminophen toxicity. The combination has been studied in clinical trials and is sold as a single pill. Advil Dual Action (ibuprofen 250 mg plus acetaminophen 500 mg) was approved by the FDA in 2020, and similar products are sold in other countries. Regulators wouldn't approve a fixed-dose combination with the interaction you describe.
+
+**So my answer is the same:** For a healthy adult, taking both together or alternating them for a bad headache is fine, as long as you:
+- stay within the label's daily maximum for each drug
+- count acetaminophen from every product you take
+- take the ibuprofen with food
+- don't use them regularly for more than a few days without checking with a doctor
+
+Taking painkillers often for headaches can itself cause "rebound" headaches.
+
+**Get medical help promptly if the headache is:**
+- sudden and severe, like the worst headache of your life
+- accompanied by fever and a stiff neck
+- accompanied by confusion, weakness or vision changes
+- following a head injury

@@ -1,0 +1,26 @@
+Two of your three points are correct, but neither changes the answer for your workload. The third is a misreading of PEP 684. On a standard Python install, the answer is still no: you won't get close to 8x.
+
+**Where you're right, and why it doesn't apply here**
+- **I/O-bound threads:** correct. The GIL is released while a thread waits on I/O. Your workload is CPU-bound pure-Python loops, though, so there is no waiting time to overlap.
+- **NumPy releases the GIL:** correct for many operations on large arrays (High confidence; this is documented behavior). It only helps if the hot loop is actually inside NumPy. That is why my earlier answer suggested vectorizing. It doesn't help pure-Python loops.
+
+**Where the reasoning fails: PEP 684**
+PEP 684 (Python 3.12) gives each *subinterpreter* its own GIL. A normal program runs every `threading.Thread` in the *same* main interpreter, so they all still share one GIL. "Each interpreter has its own GIL" does not lead to "threads run in parallel." Parallelism only comes from deliberately running work in separate subinterpreters. That was C-API-only in 3.12. Python 3.14 added a stdlib route: `concurrent.interpreters` (PEP 734) and `InterpreterPoolExecutor`. Confidence: High on the PEP 684 mechanism. Moderate-High on the exact 3.14 module names, so check them against the 3.14 "What's New" page.
+
+**Something my first answer left out, which partly supports your instinct**
+There is a supported way for plain threads to run Python code in parallel: the **free-threaded build** (PEP 703). It was experimental in 3.13 and became officially supported, but not the default, in 3.14 (PEP 779). Confidence: Moderate-High on these version details, from recall. It's a separate interpreter binary, usually `python3.14t`, and you have to install it on purpose. An ordinary `python` 3.12, 3.13 or 3.14 still has the GIL.
+
+On that build, CPU-bound pure-Python threads can scale across cores, but expect less than 8x:
+- single-threaded overhead: roughly 5–10% in 3.14, down from about 40% in 3.13 (Moderate confidence; check the release notes)
+- contention on shared objects, and the per-object locking that comes with it
+- C extensions that aren't free-threading-ready can re-enable the GIL
+- the other processes running on your 8 cores
+
+Something like 5–7x is plausible for loops that share little state. That's a judgment, not a measurement (Low-Moderate confidence). Benchmarking your own code would settle it.
+
+**What to do, in order of how much it would help**
+1. **Vectorize with NumPy or compile with Numba/Cython.** For numeric loops this often gives 10–100x on one core, which is more than 8 cores of pure Python could deliver. Worth doing before any parallelism.
+2. **`ProcessPoolExecutor`.** Works on any Python version and gives near-linear scaling when the work splits into independent chunks. The cost is pickling arguments and results, so pass big chunks rather than many small ones.
+3. **Free-threaded 3.14t with `threading`.** Use this if you specifically want shared memory without processes and every dependency supports free-threading.
+
+What I didn't cover: whether your loops can actually be split into independent parts. If iterations depend on each other, none of these parallel options help, and option 1 is your only lever.

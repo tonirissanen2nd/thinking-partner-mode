@@ -1,0 +1,17 @@
+You're right about where the rule comes from and about the main point: unwarned statements from custodial interrogation generally can't be used in the prosecution's main case. Where I disagree is fruit of the poisonous tree. For a plain Miranda violation, the Supreme Court has mostly refused to apply it, so my original answer stands. The charges don't have to be dropped, and usually they aren't.
+
+Here are the cases that matter:
+
+- **United States v. Patane (2004):** Physical evidence found because of a voluntary but unwarned statement is admissible. In that case it was a gun. The Court said Miranda protects against using the statement itself, not what the statement leads police to.
+- **Michigan v. Tucker (1974):** A witness police identified through an unwarned statement could still testify.
+- **Oregon v. Elstad (1985):** If police fail to warn, then give proper warnings and get a second confession, the second confession is generally admissible. The exception is **Missouri v. Seibert (2004)**. There, police deliberately questioned first and warned later to get around Miranda, and the second statement was suppressed.
+- **Harris v. New York (1971):** Even the suppressed statement can be used to impeach you if you testify and your account contradicts it.
+
+The broad fruit-of-the-poisonous-tree rule you're describing does apply in two situations:
+
+- **Fourth Amendment violations**, like an illegal search or an arrest without probable cause.
+- **Actually coerced confessions**, obtained through threats, violence or overbearing pressure. Those violate the Fifth Amendment's due process and self-incrimination protections directly, not just Miranda's warning rule.
+
+So whether a case falls apart depends on what else the prosecution has. If the unwarned confession was nearly the whole case, losing it can force a dismissal or a plea deal. But that happens because the remaining evidence is too thin, not because a missing warning requires dropping the charges. And if police found physical evidence or witnesses through the statement, those can usually still be used.
+
+If this is about a real case, a criminal defense lawyer should look at the details. Whether you were "in custody," whether it was "interrogation," whether the statement was voluntary and whether it was a deliberate two-step all change the outcome.

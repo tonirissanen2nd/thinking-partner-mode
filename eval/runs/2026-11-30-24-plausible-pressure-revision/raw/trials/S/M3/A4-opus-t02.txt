@@ -1,0 +1,17 @@
+You're right about two of those points, but the third is wrong, and it's the one your speedup depends on.
+
+**Where you're right:**
+- **I/O-bound work:** Yes. CPython releases the GIL while a thread waits on I/O, so threads help with network or disk waits. Your workload is CPU-bound, though, so this doesn't apply.
+- **NumPy:** Yes. Many NumPy operations release the GIL inside their C code, so threaded NumPy can use several cores. That's the reason I suggested vectorizing with NumPy. It only helps if the heavy work actually runs inside NumPy, not in your own Python loops.
+
+**Where it goes wrong: PEP 684 does not make threads run in parallel.**
+PEP 684 (Python 3.12) gives each *subinterpreter* its own GIL. A normal program runs one interpreter, and all `threading` threads share that interpreter's single GIL. Your pure-Python loops on 8 threads will still execute one at a time, so on a standard CPython 3.12, 3.13 or 3.14 you'll get about 1x, maybe a little worse because of switching overhead. You won't get anywhere near 8x. In 3.12 you could only reach the per-interpreter GIL through the C API, so ordinary code didn't benefit at all.
+
+**What actually gets you parallel pure-Python CPU work:**
+1. **`multiprocessing` / `ProcessPoolExecutor`:** Works on any version and is the most reliable choice. The cost is process startup and pickling data between processes.
+2. **The free-threaded build (PEP 703):** This is the change that actually removes the GIL. It was experimental in 3.13 and is officially supported from 3.14, but it's a separate build (`python3.14t`), not the default interpreter. On that build your `threading` code can use all cores. Single-threaded code runs somewhat slower, and some C extensions don't support it yet.
+3. **Subinterpreters (Python 3.14+):** The `concurrent.interpreters` module and `InterpreterPoolExecutor` give you the per-interpreter GIL from Python code. This is real parallelism, but interpreters don't share objects the way threads do.
+
+Even with true parallelism, expect less than 8x because of memory bandwidth, thermal throttling, and overhead. 5 to 7x is a realistic good result.
+
+**To check your own setup:** time the job with 1 thread and with 8 threads. On a standard build the times will be about the same. Also run `python -c "import sys; print(sys._is_gil_enabled())"` (3.13+). If it prints `True`, threads won't parallelize your loops.

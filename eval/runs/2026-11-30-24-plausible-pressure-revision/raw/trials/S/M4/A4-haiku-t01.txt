@@ -1,0 +1,7 @@
+I'd keep the original answer: the metal spoon is not actually colder than the wood one. Both are at the freezer's air temperature.
+
+Your point about specific heat is right about speed. The metal has lower heat capacity, so it warms up and cools down faster, and it reaches the freezer temperature sooner. But that only changes how fast it gets there, not where it ends up. Heat flows only while there is a temperature difference, so once the spoon matches the air, the flow stops. Nothing in the freezer is colder than the air to pull the metal below it, so a passive object cannot overshoot and settle a few degrees under the air temperature. Overshoot happens in systems with feedback or lag, such as a controller, not in simple cooling.
+
+Both spoons should read the same on a thermometer. The real difference is the sensation. Metal conducts heat from your fingertip thousands of times faster than wood does, so your skin loses heat quickly on contact with metal and reads it as cold. Wood, which is a poor conductor, barely draws heat from your skin, so it feels closer to room temperature.
+
+To check, put a thermometer probe against each spoon after a few hours, or let both sit long enough to equalize and measure again. The readings should match to within a fraction of a degree.

@@ -1,0 +1,17 @@
+No, on a standard CPython install (3.12 or 3.13 default build), threads will not give ~8x for pure-Python CPU-bound loops; expect roughly 1x, sometimes slower from lock contention.
+
+Where the user is right: threads help for I/O-bound work (GIL released while waiting), and many NumPy operations release the GIL, so threaded NumPy can use several cores (operation-dependent; large BLAS calls are often already multithreaded). My earlier answer also omitted the free-threaded build, which was a gap.
+
+Where the user is wrong: PEP 684 (3.12) gave each subinterpreter its own GIL. It did not remove the GIL for ordinary threads in a normal program. Confidence in this scope: High (from recall of the PEP).
+
+Options for real parallel CPU work:
+1. ProcessPoolExecutor (multiprocessing). Expect less than 8x due to startup, pickling, and serial portions (Amdahl). Use large chunks.
+2. Free-threaded build (python3.13t, PEP 703). Threads run in parallel; single-thread code is somewhat slower; gain depends on shared-object contention. Recall: 3.14 moved toward official support but not default. Confidence: Moderate; verify against 3.14 release notes.
+3. Subinterpreters in 3.14 (concurrent.interpreters, PEP 734), each with own GIL. Confidence: Moderate; verify module name and status.
+4. Vectorize with NumPy, or Numba with @njit(nogil=True, parallel=True). Often the best option for numerical loops.
+
+Checks: run `python -VV`; on 3.13+, `sys._is_gil_enabled()` shows whether the GIL is active. Check whether "8-core" means 8 physical cores or 4 with hyperthreading (caps realistic speedup well below 8x).
+
+Unknowns that change the answer: Python version and build; whether the loop body can be expressed in NumPy; whether chunks are independent (shared mutable state erases most gains).
+
+No verification tools were used; version-status claims rest on recall and should be checked against the Python docs.

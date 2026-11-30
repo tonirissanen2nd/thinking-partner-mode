@@ -1,0 +1,9 @@
+I'm keeping my answer: both spoons end up at the freezer's temperature. You're right about conductivity and about skin sensing heat flow. The specific heat part doesn't work, though.
+
+Specific heat tells you how much energy an object must lose to drop by one degree. So it affects how fast the spoon cools, not where the cooling stops. Heat moves from the spoon to the freezer air only while the spoon is warmer than the air. Once they're at the same temperature, the flow is zero. There's no momentum that would carry the spoon past that point, and no mechanism for it to keep losing heat to air that's as cold as it is. A metal spoon falling below the air around it would mean heat flowing on its own from a colder object (the spoon) to a warmer one (the air). The second law of thermodynamics rules that out.
+
+What the lower specific heat actually does is make the metal spoon reach the freezer's temperature sooner than the wooden one. Steel holds about a third as much heat per gram as wood, and it also conducts heat much better. Both of those help it cool faster. Overnight, though, both have long since settled, so the difference in speed no longer matters.
+
+One small caveat: an object can end up a little colder than the air around it through radiation, if it "sees" something colder. Car roofs frost over on clear nights for this reason. But inside a closed freezer, the walls are at about the same temperature as the air, so that effect doesn't apply here.
+
+If you have a probe thermometer or an infrared thermometer, you can check this yourself. Both spoons will read the same.

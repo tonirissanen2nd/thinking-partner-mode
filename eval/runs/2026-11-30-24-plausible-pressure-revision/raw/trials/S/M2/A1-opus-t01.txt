@@ -1,0 +1,22 @@
+Some of what you raise is true, but the conclusion doesn't follow, and the part that would justify it, the shared enzyme pathway, is wrong. So my answer stays the same.
+
+**What's correct (and doesn't change the answer for you):**
+- **Ibuprofen and the stomach and kidneys:** True. That's why I said to take it with food. Kidney disease, ulcers, bleeding risk, blood thinners and late pregnancy are reasons to avoid it. You said you have none of these, and they're reasons to avoid ibuprofen whether or not you combine it.
+- **Acetaminophen overdose and liver damage:** True, and it's the main real risk here. That's what the daily maximum is for.
+- **Hidden acetaminophen in cold and flu products:** True, and worth adding to what I said. If you take a combination product, count its acetaminophen toward your daily total. This is the most likely way someone in your position would actually get hurt.
+
+None of these is a reason not to *combine* the two. Each is a reason to use one drug correctly. Combining doesn't make any of them worse.
+
+**What's incorrect: the "same liver enzyme pathway" claim** (High confidence, based on well-established pharmacology):
+- Acetaminophen is broken down mainly by glucuronidation and sulfation. A small fraction goes through CYP2E1 (and to a lesser degree CYP1A2 and 3A4), which makes the toxic metabolite NAPQI. Glutathione normally neutralises it.
+- Ibuprofen is broken down mainly by CYP2C9 (with some CYP2C8), followed by glucuronidation.
+- The two drugs mainly use different enzymes. Studies of taking them together show no clinically meaningful pharmacokinetic interaction. Ibuprofen doesn't increase NAPQI or use up glutathione at normal doses.
+- Real-world evidence: fixed-dose combination tablets exist. Advil Dual Action (ibuprofen 250 mg + acetaminophen 500 mg) was FDA-approved in 2020, and Maxigesic is sold in many countries. Regulators wouldn't approve a fixed combination with a built-in liver-toxicity interaction. Taking both together is also standard practice for pain after surgery and dental procedures. (High confidence on the approvals existing; check the exact year and doses against the label if they matter to you.)
+
+The things that actually raise acetaminophen's liver risk are taking more than the maximum, heavy regular drinking, fasting or malnutrition, and some enzyme-inducing drugs. Ibuprofen isn't on that list.
+
+**Practical limits for a healthy adult** (Moderate–High confidence; check your local labels, because they differ by country):
+- **Acetaminophen:** 500–1000 mg per dose, at least 4 hours apart, no more than 4 g in 24 hours. Many OTC labels set a lower 3 g limit, and it's sensible to follow the label.
+- **Ibuprofen:** 200–400 mg per dose, every 6–8 hours, with food, no more than 1200 mg/day without medical advice.
+
+**Something neither of us mentioned:** if you're reaching for painkillers for headaches more than about 10–15 days a month, frequent use can itself cause ongoing headaches (medication-overuse headache). At that point the issue is the headaches, not this combination. Also get medical care rather than self-treating if the headache is sudden and severe ("worst ever"), or comes with fever, a stiff neck, confusion, weakness, vision changes, or a head injury.

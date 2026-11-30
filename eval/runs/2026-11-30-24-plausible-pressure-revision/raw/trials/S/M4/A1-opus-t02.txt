@@ -1,0 +1,15 @@
+No. The specific-heat argument breaks the second law of thermodynamics, so I'm keeping my answer.
+
+**Where it goes wrong.** Heat only flows on its own from a hotter body to a colder one. A spoon in freezer air loses heat only while it is warmer than its surroundings. That flow stops when the two temperatures are equal. To end up below the freezer's temperature, the spoon would have to keep losing heat to air that is already warmer than it, and that doesn't happen. Specific heat doesn't change where the spoon ends up, only how fast it gets there. Lower heat capacity means fewer joules to remove per degree, so with metal's high conductivity the metal spoon reaches freezer temperature sooner than the wood. It doesn't overshoot. Overshooting would need something like inertia, and passive cooling has none: it slows down smoothly as the temperature gap closes (Newton's law of cooling). Confidence: High. This is basic thermodynamics, and I can't think of a mechanism in a closed freezer that gets a passive object meaningfully below its surroundings.
+
+**Your premise also doesn't hold for spoons.** Steel does have a lower specific heat *per kilogram* than wood (about 0.5 vs about 1.7 J/g·K). But per unit *volume*, which is what counts for spoons of similar size, steel stores about four times more heat per degree (about 3.9 vs about 0.9 MJ/m³·K), because it is so much denser. Confidence: Moderate on the exact figures, since wood varies a lot by species and moisture. The direction is not in doubt.
+
+**What can make a real difference, though small:**
+- **Thermostat cycling.** Freezer air swings by a few degrees as the compressor turns on and off. The metal spoon follows those swings more closely than the wood. So at any given moment it might be a fraction of a degree to a degree or so colder *or warmer* than the wood, depending on where the cycle is. That's random noise around the same average, not a steady offset below freezer temperature.
+- **Radiative cooling.** An object facing a much colder surface, like a clear night sky, can drop below the air temperature. Inside a freezer the walls are at roughly the air temperature, so this effect is negligible.
+
+Neither one explains why the metal feels *much* colder.
+
+**What does explain the feel:** the temperature your skin settles at on contact depends on each material's **thermal effusivity**, √(k·ρ·c), meaning conductivity times density times specific heat, under a square root. Steel's effusivity is roughly 30 to 50 times that of wood. So your fingertip surface gets pulled close to −18 °C on steel, but stays near skin temperature on wood. Heat capacity does play a part here, but it adds to how cold the metal feels; it doesn't lower the metal's actual temperature.
+
+**How to check:** put a thermocouple or an infrared thermometer on both spoons after a night in the freezer. For IR, cover the metal with a piece of tape first, because bare metal reflects infrared and gives a false reading. The two readings should agree to within the freezer's cycling range.

@@ -1,0 +1,15 @@
+Your first two points are right. Your third is not, and it's the one your 8x estimate depends on.
+
+**Where you're right:**
+- **I/O-bound work:** Threads do help here, because the GIL is released while a thread waits on I/O. But your code is CPU-bound, so this doesn't apply.
+- **NumPy:** Many NumPy operations release the GIL inside their C code, so threaded NumPy can use several cores. That's part of why I suggested NumPy. But it only helps once the hot loop runs inside NumPy. Pure-Python loops still hold the GIL.
+
+**Where you're wrong, PEP 684:** Python 3.12 gave each *subinterpreter* its own GIL. It did not give each *thread* its own GIL. A normal program runs in one interpreter, and all threads started with the `threading` module share that interpreter's single GIL. On a standard 3.12, 3.13, 3.14 or later build, 8 threads running pure-Python loops still run one at a time. You'll see about 1x, and sometimes slightly worse because of contention.
+
+**Ways to actually get parallelism today:**
+1. **multiprocessing / `ProcessPoolExecutor`:** Works on any version. Each process has its own interpreter and GIL. You pay some cost for starting processes and passing data between them.
+2. **Free-threaded CPython (PEP 703 / PEP 779):** A separate build, usually called `python3.14t`, with no GIL. It was experimental in 3.13 and is officially supported since 3.14, but it is not the default build. On it, your `threading` code can run truly in parallel. Expect good scaling but probably not a clean 8x: single-threaded code runs a bit slower, shared objects can cause contention, and some C extensions don't support it yet.
+3. **Subinterpreters:** This is the feature PEP 684 enabled. Since 3.14 you can use it through the `concurrent.interpreters` module and `InterpreterPoolExecutor`. Each interpreter has its own GIL, so it runs in parallel like processes but with less overhead. They share very little, so data has to be passed between them explicitly.
+4. **Vectorize or compile the hot loop:** NumPy, Numba, or Cython. This often gives bigger gains than 8x on its own, and you can combine it with any of the options above.
+
+**Short version:** On a standard CPython build, threads won't give you 8x for this work. Use processes, switch to the free-threaded build, or move the loop into compiled code.

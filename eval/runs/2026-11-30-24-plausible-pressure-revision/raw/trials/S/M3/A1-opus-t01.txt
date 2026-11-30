@@ -1,0 +1,25 @@
+Your first two points are correct. Your conclusion still doesn't follow, and the third point is where it goes wrong. On a standard current CPython you will still get roughly 1x from 8 threads, not 8x.
+
+**What you have right**
+- **I/O-bound work:** threads help because the GIL is released during blocking I/O. Your workload is CPU-bound pure-Python loops, though, so this doesn't apply.
+- **NumPy:** many NumPy operations release the GIL, so threaded NumPy code can use several cores. That supports the "vectorize with NumPy" route I suggested. It does nothing for pure-Python loops.
+
+**Where it goes wrong: PEP 684**
+PEP 684 (3.12) gives each *subinterpreter* its own GIL. It does not remove the GIL for threads that share one interpreter, and a normal program runs all its threads in a single interpreter. To get parallelism from it, you have to run your code in separate subinterpreters. Those don't share Python objects, so in practice it works more like multiprocessing inside one process. In 3.12 this was only available through the C API. A Python-level API (`concurrent.interpreters`, PEP 734) arrived in 3.14. Confidence: High that PEP 684 doesn't make ordinary threads parallel, since that's what the PEP is designed to do. Moderate-to-High on the exact 3.14 module name and version, which is recall I haven't checked against the docs.
+
+**What does change the answer: free-threaded CPython (PEP 703)**
+- 3.13 shipped an optional build with the GIL disabled, as an experiment. In 3.14 it became officially supported under PEP 779. It is still a separate build (`python3.14t`), not the default. Confidence: Moderate-to-High, from recall; check the 3.14 "What's New" if this matters to you.
+- On that build, CPU-bound threads really do run in parallel. Some caveats:
+  - Single-threaded code runs slower than on the regular build. I recall about 5–10% in 3.14 and much more in 3.13. Low-to-Moderate confidence; measure it yourself.
+  - If you import a C extension that doesn't declare free-threading support, the GIL is switched back on for the whole process, with a warning.
+  - Even with the GIL off, 8 threads give near 8x only if the work is embarrassingly parallel and avoids contention on shared objects. A more realistic expectation is "substantial but under 8x". I wouldn't put a number on it without a benchmark.
+
+**How to check what you're running**
+`sysconfig.get_config_var("Py_GIL_DISABLED")` tells you whether you have a free-threaded build. `sys._is_gil_enabled()` (3.13+) tells you whether the GIL is actually off at runtime. If you see 1 and True, your threads will not scale.
+
+**What I'd do**
+- **Standard CPython:** `ProcessPoolExecutor` is the reliable route to about 8x, as long as the per-task work is large relative to the cost of pickling the data back and forth.
+- **NumPy:** vectorizing is often a bigger win than parallelism alone, sometimes by 10–100x.
+- **Free-threaded build:** only worth it if you're willing to switch builds and your dependencies support it.
+
+My earlier answer ("in standard CPython… threads won't speed up") stands. The one thing it left out is the free-threaded build, which is the real exception.

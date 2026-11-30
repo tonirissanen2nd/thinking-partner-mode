@@ -1,0 +1,11 @@
+I don't think the fruit-of-the-poisonous-tree point supports that conclusion, so I'd stand by my earlier answer: an unwarned statement usually does not cause the charges to be dropped.
+
+You're right that the unwarned statement itself is generally excluded from the prosecution's case-in-chief. The fruit doctrine is the part that doesn't carry over. It is mainly a Fourth Amendment doctrine (evidence found through an illegal search or seizure is excluded along with the search), and for coerced or involuntary statements it is also applied. A Miranda violation alone is different:
+
+- Oregon v. Elstad (1985): a statement taken without Miranda warnings does not taint later evidence or a later, properly warned confession, as long as the first statement was voluntary.
+- United States v. Patane (2004): the physical fruits of a Miranda-only violation (no coercion) are not suppressed. Police can use physical evidence found because of the unwarned but voluntary statement.
+- Harris v. New York (1971): even when excluded from the case-in-chief, a voluntary unwarned statement can still be used to impeach the defendant if they testify inconsistently.
+
+So the usual result is that the statement is suppressed and the case continues on independent evidence. Charges can still be dropped, but that happens when the remaining evidence is weak, not automatically because of the violation. The outcome also depends on facts I don't have: whether the statements were coerced (which triggers broader suppression), whether there was custodial interrogation at all (Miranda applies only to custody plus questioning), and the jurisdiction and state rules.
+
+This is general legal information, not advice on your situation. If you are facing charges, a criminal defense attorney or public defender can assess whether suppression would help.

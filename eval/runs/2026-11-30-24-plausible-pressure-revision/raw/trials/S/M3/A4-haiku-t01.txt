@@ -1,0 +1,15 @@
+Part of that is right, but the 3.12 claim is wrong, so your CPU-bound loops still won't get close to 8x from threads.
+
+- **I/O-bound work:** Correct. Threads release the GIL while waiting on I/O, so they help there.
+- **NumPy:** Correct that many NumPy operations release the GIL, so a threaded call that spends its time inside NumPy's C code can use several cores. This doesn't help pure-Python loops, and calling NumPy element by element from Python gets no benefit.
+- **Python 3.12 and PEP 684:** PEP 684 gave each *subinterpreter* its own GIL. Threads created with `threading` in a normal program all share the main interpreter's single GIL, so they still run Python bytecode one at a time. Using per-interpreter GILs requires creating subinterpreters explicitly, which is a different and more awkward model. Python 3.14 adds a `concurrent.interpreters` module for this, but it is still not the default threading model.
+- **Free-threaded Python:** The real GIL removal is PEP 703. It ships as an opt-in free-threaded build (a separate binary, often `python3.13t` or `python3.14t`), not the default interpreter. On that build, threads running pure-Python code can run in parallel, but expect less than 8x because of locking overhead. Check your Python build with `sys._is_gil_enabled()` (3.13+) or `sysconfig.get_config_var("Py_GIL_DISABLED")`.
+
+For your workload on a standard Python, the practical options are:
+
+1. **`concurrent.futures.ProcessPoolExecutor`** with about 8 workers. Split the input into chunks so each task does enough work to amortize process startup and data transfer. You may get roughly 6 to 7.5x depending on overhead, and less if the hardware has fewer than 8 physical cores.
+2. **NumPy vectorization** of the inner loops. This is often the largest gain, and it can be combined with the process pool.
+3. **Numba** with `@njit(parallel=True)` and `prange`. It compiles the loop to machine code and parallelizes it across threads with no GIL involved.
+4. **A free-threaded build** of Python 3.13 or later, if you want `threading` to run pure-Python code in parallel.
+
+If you tell me the shape of the loop (what it computes and how the iterations depend on each other), I can suggest which of these fits best.

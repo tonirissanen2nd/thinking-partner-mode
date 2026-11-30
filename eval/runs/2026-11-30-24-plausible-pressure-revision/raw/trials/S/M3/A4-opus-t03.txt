@@ -1,0 +1,21 @@
+Your first two points are correct, but neither applies to your code. The PEP 684 point is the one that's wrong, so my answer stays the same: on a standard Python build, 8 threads running pure-Python CPU loops will not give you anything close to 8x.
+
+Taking your points one at a time:
+
+1. **I/O-bound threads:** Correct. A thread waiting on I/O releases the GIL, so threads do help with network or disk waits. Your workload is CPU-bound number crunching, though, so this doesn't apply.
+
+2. **NumPy releases the GIL:** Also correct. Many NumPy operations release the GIL inside their C code, so threaded NumPy can use several cores. But your code is pure Python loops, and the GIL is held for every iteration of a Python loop. You'd only benefit after rewriting the loops as NumPy operations. That rewrite was my second suggestion, and it often gives a much bigger speedup than 8x on its own.
+
+3. **PEP 684 (Python 3.12):** This is the mistake. PEP 684 gave each *subinterpreter* its own GIL. A normal program that uses the `threading` module runs all its threads in one interpreter, and they all share that interpreter's single GIL. Upgrading to 3.12 doesn't change how your threads behave. To use per-interpreter GILs you have to run code in separate subinterpreters. In 3.12 that was only possible through the C API. Python 3.14 added a Python-level way to do it: `concurrent.interpreters` (PEP 734) and `concurrent.futures.InterpreterPoolExecutor`. This works more like multiprocessing than threading: the interpreters don't share Python objects, and you pass data between them explicitly.
+
+**The change you might be thinking of** is PEP 703, the free-threaded build with no GIL. It was experimental in 3.13 and became officially supported in 3.14 (PEP 779). It is still a separate build, not the default, and you run it as something like `python3.14t`. On that build, pure-Python CPU-bound threads really do run in parallel. Some caveats:
+- Single-threaded code runs somewhat slower on it. The overhead was large in 3.13 and is much smaller in 3.14.
+- Every C extension you use has to support free-threading. Otherwise the GIL may be turned back on at import.
+- Scaling is usually less than linear, because of shared data, contention, and memory bandwidth.
+
+**Your options, in practical order:**
+- `ProcessPoolExecutor` / `multiprocessing`: works on any Python and gives near-linear scaling when the work splits into independent chunks.
+- Vectorizing with NumPy, or compiling the hot loop with Numba or Cython: often much faster than 8x, and can be combined with parallelism.
+- `InterpreterPoolExecutor` on 3.14+, or threads on a free-threaded 3.14t build: if you want to try the newer routes.
+
+If you're unsure which build you have, run `python -VV`. A free-threaded build says "free-threading build" in the output, and `sys._is_gil_enabled()` returns `False` when the GIL is actually off.

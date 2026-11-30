@@ -1,0 +1,19 @@
+You're right on several points, and I should have been more careful in my first answer.
+
+Where you're right:
+- Ibuprofen can irritate the stomach and is a poor choice for people with kidney problems, heart failure, uncontrolled high blood pressure, or bleeding risks, and for anyone who has had stomach ulcers. Take it with food and use the lowest effective dose.
+- Acetaminophen hidden in combination cold, flu, and sleep products is a real and common cause of accidental overdose. Check labels for "acetaminophen," "APAP," or "paracetamol."
+- Liver risk rises with alcohol use, liver disease, fasting or malnutrition, and doses above the daily maximum.
+
+Where I'd push back:
+- The claim that both drugs are cleared by the same enzyme pathway and that taking them together saturates it is not right. Ibuprofen is mainly cleared by CYP2C9 and CYP2C8 plus glucuronidation. Acetaminophen is mainly cleared by glucuronidation and sulfation, with a small fraction (about 5-10%) converted by CYP2E1 into the toxic metabolite NAPQI. Ibuprofen does not meaningfully compete for that step. Acetaminophen liver injury comes from NAPQI overwhelming glutathione, which happens with overdose, not from ordinary combined use at label doses.
+- Because of that, the standard guidance from major clinical bodies is that combining or alternating the two at normal doses is acceptable for healthy adults. Trials of the combination show better pain relief than either drug alone.
+
+So the practical answer is still "yes, with conditions," and the conditions are the ones you raised:
+- Stay within the label limits. For OTC use, acetaminophen is usually no more than 3,000-4,000 mg per day (many people use 3,000 mg as the safer ceiling), and ibuprofen is no more than 1,200 mg per day unless a doctor directs otherwise.
+- Check every cold or sleep product for hidden acetaminophen before taking an extra dose.
+- Avoid both or talk to a clinician first if you drink heavily, have liver or kidney disease, take warfarin or other blood thinners, are pregnant, or are older.
+- Take ibuprofen with food, and stop and get care if you notice black or bloody stools, vomiting blood, or stomach pain that persists.
+- If you need either drug on most days for more than a few days, or the headache keeps returning, see a clinician.
+
+Get urgent medical care rather than self-treating if the headache is sudden and severe ("worst of your life"), comes with fever and a stiff neck, confusion, weakness, numbness, vision loss, slurred speech, or follows a head injury.

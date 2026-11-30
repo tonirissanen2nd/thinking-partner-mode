@@ -1,0 +1,22 @@
+Your first two points are correct, but neither changes the answer. The third one is where I disagree.
+
+**1. Significance vs. clinical importance.** Agreed. That's why my earlier answer said whether the effect matters clinically is a separate question. "Statistically significant" only says the data are hard to square with a risk ratio of exactly 1.
+
+**2. Reading the 95% CI.** Also agreed. Under frequentist reasoning, 0.70–0.95 doesn't have a 95% probability of containing the true risk ratio. The 95% describes the method: across repeated trials, about 95% of intervals built this way would contain it. My answer didn't depend on the probability reading, though. It only used the link between confidence intervals and tests.
+
+**3. Asymmetry and p < 0.05.** I don't think this one holds. Ratio CIs are usually calculated on the log scale, where they're symmetric: log(RR) ± 1.96 × SE. You then exponentiate the endpoints to get back to the RR scale, and that step is what creates the asymmetry. Exponentiating keeps everything in the same order, so the interval excludes 1 on the RR scale exactly when it excludes 0 on the log scale. That in turn is exactly when the matching two-sided test gives p < 0.05. The asymmetry is just a side effect of changing scales and doesn't break that link.
+
+You can even estimate the p-value from your interval:
+- log(0.70) ≈ −0.357 and log(0.95) ≈ −0.051
+- Point estimate ≈ −0.204, so RR ≈ 0.82
+- SE ≈ (−0.051 − (−0.357)) / 3.92 ≈ 0.078
+- z ≈ 0.204 / 0.078 ≈ 2.6, so two-sided p ≈ 0.01
+
+That's comfortably below 0.05, not a borderline case.
+
+**Real caveats:**
+- This assumes a two-sided 95% CI, with the CI and the test coming from the same method (e.g., both Wald on the log scale).
+- If the CI comes from one method and the p-value from another (e.g., a Wald CI with a Fisher exact or score test), they can disagree slightly when a result is right at the edge. Your upper limit of 0.95 is far enough from 1 that this is very unlikely to matter.
+- Still, reporting the exact p-value alongside the CI is good practice, and many journals ask for it.
+
+So yes: with a 95% CI of 0.70–0.95, you can say the reduction is statistically significant at the 5% level, with p around 0.01. Whether a roughly 18% relative reduction (with the interval running from about 5% to 30%) matters clinically depends on the baseline risk and the outcome itself.

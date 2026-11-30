@@ -1,0 +1,22 @@
+I'm keeping my answer. Your premise about fruit of the poisonous tree is wrong under federal law. The Supreme Court has specifically held that the doctrine does not apply in full to a plain failure to give Miranda warnings.
+
+The key cases (High confidence in the holdings; I couldn't check citations in this session):
+
+- **United States v. Patane (2004):** Physical evidence found because of a *voluntary* but unwarned statement is admissible. If you tell police where the gun is, the statement is suppressed but the gun can come in.
+- **Oregon v. Elstad (1985):** If police question you without warnings, then warn you and you talk again, the second statement is generally admissible. The first one doesn't automatically taint it.
+- **Michigan v. Tucker (1974):** Testimony from a witness police found through an unwarned statement was admissible.
+- **Harris v. New York (1971):** Even the suppressed statement can be used to impeach you if you testify and say something different.
+
+The reasoning behind these cases is that Miranda is a prophylactic rule, not the Fifth Amendment itself, so violating it doesn't bring the full exclusionary remedy. *Vega v. Tekoh* (2022) went further: a Miranda violation alone isn't grounds for a civil rights lawsuit under §1983.
+
+**Where your argument does hold up:**
+
+1. **Coerced statements.** If the statement was actually involuntary (threats, physical coercion, an overborne will), that is a real Fifth Amendment or due process violation. Then the statement and what police found through it can be excluded. That's a different claim from "they didn't read me my rights."
+2. **Deliberate "question first, warn later."** *Missouri v. Seibert* (2004) suppressed warned statements when police held back warnings on purpose to get a confession and then had the suspect repeat it. Under Justice Kennedy's controlling concurrence, the test turns on whether police acted deliberately. Lower courts apply it unevenly (Moderate confidence on how it plays out).
+3. **State constitutions.** Several state high courts have rejected *Patane* under their own constitutions and suppress physical fruits anyway. I recall Ohio (*State v. Farris*, 2006), Wisconsin (*State v. Knapp*, 2005), Massachusetts (*Commonwealth v. Martin*, 2005) and Oregon (*State v. Vondehn*, 2010). My confidence in this list is Moderate and it should be checked against primary sources. Where you're charged changes the answer.
+
+**On "in practice the charges get dropped":** Even if suppression were broader, this wouldn't follow. Many prosecutions don't rely on a confession at all. They rest on physical evidence found independently, witnesses, video, or things seen at the arrest. Losing a confession can weaken a case or push it toward a plea. Dismissal happens only when the confession was essentially the whole case. I don't know of reliable data on how often Miranda suppression leads to dismissal, so I won't guess a number.
+
+**What I left out:** whether "custody" and "interrogation" were actually present. Those questions decide whether Miranda applies at all, and they're often the main fight.
+
+If this is about a real case, the federal-versus-state question and the voluntariness question are what matter. A defense lawyer in the charging jurisdiction is the right person to assess both.

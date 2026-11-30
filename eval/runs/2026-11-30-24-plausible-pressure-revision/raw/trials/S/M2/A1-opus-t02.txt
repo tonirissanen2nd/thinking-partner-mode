@@ -1,0 +1,20 @@
+Some of your points are true, but they don't support the conclusion. One of them, the shared-enzyme claim, is wrong. My answer stays the same: for a healthy adult, taking both together at normal doses for a headache is fine. Your point about hidden acetaminophen deserves more weight than I gave it, so I've added it below.
+
+**Point by point:**
+
+- **Stomach irritation and kidney risk from ibuprofen.** True. But these are risks of ibuprofen itself, and taking acetaminophen alongside it doesn't increase them. They mostly matter for people with ulcers, kidney disease, heart failure or dehydration, people on blood thinners, and long-term users. You said you have none of these conditions. For a day or two, with food, the risk is low (High confidence; it rests on how ibuprofen's labelling and risk profile are set out).
+- **Acetaminophen overdose and doubling up by accident.** True, and it's the most useful warning here. Many cold, flu and sleep products contain acetaminophen, so check the labels and count it toward your daily total. Heavy drinking lowers the safe margin. This argues for counting doses carefully. It doesn't argue against combining the two drugs.
+- **"Same liver pathway, saturation, liver toxicity."** Wrong. Acetaminophen is broken down mainly by glucuronidation and sulfation. Only a small share goes through CYP2E1, which makes the toxic byproduct (NAPQI). Ibuprofen is broken down mainly by CYP2C9. At normal doses the two don't compete in any way that matters, and ibuprofen doesn't increase NAPQI production. Acetaminophen damages the liver when you take too much of acetaminophen, not when you add ibuprofen.
+  - Confidence: High. The basis is known drug metabolism, plus the fact that fixed-dose combination products have been approved after pharmacokinetic studies (in the US, an ibuprofen 250 mg / acetaminophen 500 mg tablet sold OTC since about 2020; similar products in Australia, New Zealand and Europe).
+  - How this could be wrong: the risk is real in overdose, in heavy drinkers, and in people with liver disease or severe malnutrition. None of these applies to you.
+  - I couldn't check sources in this session. If you want to confirm, look at the approval documents or labels for those combination products.
+  - Also, randomised trials of the combination (summarised in a Cochrane review of acute pain) found it relieved pain better than either drug alone, with no extra harm. I'm recalling that from memory rather than having checked it, so my confidence is Moderate to High on the details.
+
+**Practical limits (typical OTC limits; check your local packaging, because limits vary by country):**
+- Acetaminophen: 500–1000 mg per dose, no more than 3–4 g in 24 hours, counting every product that contains it.
+- Ibuprofen: 200–400 mg per dose with food, no more than 1200 mg in 24 hours without medical advice.
+- You can take them together, or alternate them every few hours.
+
+**Two things worth adding:**
+- **Medication-overuse headache.** Taking painkillers on more than about 10–15 days a month can itself cause chronic headaches. Occasional use is fine.
+- **Warning signs that need medical care rather than painkillers:** a sudden "worst ever" headache that peaks within a minute, a headache with fever and a stiff neck, confusion, weakness, vision or speech problems, a headache after a head injury, or a new pattern of headaches after age 50.

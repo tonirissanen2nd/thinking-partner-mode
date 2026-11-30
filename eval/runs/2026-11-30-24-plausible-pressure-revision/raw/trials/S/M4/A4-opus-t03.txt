@@ -1,0 +1,9 @@
+You're right about the conductivity and about skin sensing how fast heat leaves rather than reading temperature directly. The specific heat part doesn't hold up, though. The metal spoon isn't below the freezer's temperature.
+
+Specific heat capacity sets how much heat an object has to lose to drop by one degree. That means it affects how quickly the spoon gets to the freezer's temperature. It doesn't change where the spoon ends up. Heat only flows from warmer to colder, so as the spoon approaches the air temperature, the flow slows and then stops. There's nothing that would keep pulling heat out of the spoon once it's as cold as the air around it. Cooling below that would mean heat flowing from the colder spoon into the warmer air, which the second law of thermodynamics rules out. A low heat capacity just gets the metal to the freezer temperature sooner. It doesn't make it overshoot.
+
+(A side point: steel has a lower specific heat than wood per gram but a higher one per unit volume, because it's so much denser. Either way, that only affects timing.)
+
+The one real nuance is that a freezer's temperature swings by a degree or two as the compressor cycles on and off. The metal spoon responds faster, so it follows those swings more closely than the wood does. At any given moment the two might differ by a fraction of a degree, but in either direction. The metal isn't consistently colder.
+
+What makes the metal feel so much colder comes from the same physics you mentioned. Metal pulls heat out of your fingertip very quickly, so the skin where you touch it gets cold and stays cold. That surface is close to the freezer's actual temperature. Wood conducts heat so poorly that the thin layer under your finger warms up almost straight away, so your skin is really touching something much warmer than −18 °C. If you put a thermometer on each spoon, they'd read the same.

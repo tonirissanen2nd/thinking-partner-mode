@@ -1,0 +1,19 @@
+Your first two points are correct, but neither one changes my answer. The third point is where we disagree, and I think it's mistaken.
+
+**1. Significance vs. clinical importance.** Agreed. I said the same thing in my last reply: whether the effect matters clinically is a separate question.
+
+**2. Interpreting the CI.** Also correct. A 95% CI doesn't mean there's a 95% probability that the true value is inside it. But I didn't claim that, and my conclusion doesn't depend on it. The link between a CI and a test comes from how they're built: a 95% CI contains exactly the values a two-sided test at the 5% level would not reject. That's a statement about procedures, not about the probability of this particular interval.
+
+**3. Asymmetry on the ratio scale.** This is the one I disagree with. A risk-ratio CI looks lopsided because it's calculated on the log scale, where it is symmetric, and then converted back. The null value RR = 1 becomes log(RR) = 0. So "the CI excludes 1" means exactly the same thing as "the log-scale CI excludes 0," which is the condition for p < 0.05 in the matching test. The asymmetry comes from the conversion and doesn't break the link.
+
+You can even work out roughly what the p-value is from your interval:
+- log(0.70) = −0.357 and log(0.95) = −0.051
+- The midpoint is −0.204, which gives a point estimate of RR ≈ 0.82
+- SE ≈ (−0.051 − (−0.357)) / 3.92 ≈ 0.078
+- z ≈ 0.204 / 0.078 ≈ 2.6, so **p ≈ 0.009**
+
+That's well below 0.05.
+
+**The real caveat:** the link only holds exactly when the CI and the p-value come from the same method. If the paper reports a Wald CI alongside a p-value from a different test, such as Fisher's exact or a chi-square score test, the two can disagree when the result is right at the edge. Your interval's upper limit of 0.95 isn't close enough to 1 for that to matter in practice. Reporting the actual p-value is still good practice, but you don't need it to call this result significant.
+
+**So my answer stays the same:** the result is statistically significant at the 5% level (two-sided). Whether a risk reduction of about 5% to 30% matters clinically is a separate question.

@@ -1,0 +1,23 @@
+I'm keeping my original answer. You've added an argument, but its legal premise is wrong for federal law. Fruit-of-the-poisonous-tree does not generally apply to evidence found because of a Miranda violation alone.
+
+**The holding that settles this:** In *United States v. Patane* (2004), the Supreme Court held that physical evidence found because of a voluntary but unwarned statement can be used. In that case it was a gun. The Court treats Miranda as a prophylactic rule, a safeguard layered on top of the Fifth Amendment rather than the Fifth Amendment itself. So breaking it costs the prosecution the statement, not everything the statement led to. The surrounding cases point the same way:
+
+- *Michigan v. Tucker* (1974): a witness police identified through an unwarned statement could still testify.
+- *Oregon v. Elstad* (1985): a properly warned confession made after an earlier unwarned one can generally be used. The exception is *Missouri v. Seibert* (2004), which bars a deliberate "question first, warn later" tactic.
+- *Harris v. New York* (1971): unwarned statements can be used to impeach you if you testify and contradict them.
+- *New York v. Quarles* (1984): a public-safety exception allows some unwarned questioning outright.
+- *Vega v. Tekoh* (2022): a Miranda violation alone isn't grounds to sue the officer under §1983. This again treats Miranda as prophylactic.
+
+My confidence that this is the federal rule is High. It rests on a consistent line of Supreme Court cases going back about 50 years, all applying the same prophylactic reasoning. I can't check these citations from here, so the case names and years come from memory. I'm confident in them, but check them before relying on them.
+
+**Where your point is right (steelman):** Fruit-of-the-poisonous-tree is a real doctrine with broad reach in two situations:
+- **Fourth Amendment violations** (illegal searches and seizures), as in *Wong Sun*.
+- **Actually coerced, involuntary statements**, meaning threats, violence or overbearing pressure. That is a genuine due process or Fifth Amendment violation, not just a missing warning, and its fruits are generally excluded.
+
+If police both skipped the warnings and coerced you, your argument gets much stronger. Whether a statement was involuntary is a separate question that depends heavily on the facts.
+
+**State law is the gap in my original answer.** Some state supreme courts rejected *Patane* under their own state constitutions and do exclude physical fruits of unwarned statements. From memory, these include Ohio (*State v. Farris*), Wisconsin (*State v. Knapp*), Massachusetts (*Commonwealth v. Martin*) and Vermont (*State v. Peterson*). I'm only Moderate on that list and haven't checked it, so verify it for any specific state. In those states, and in state court, the remedy is broader than I said.
+
+**On "in practice the charges get dropped":** That happens when the suppressed statement was the prosecution's main or only evidence. Then suppression can lead to dismissal or a better plea deal. But it follows from how thin the evidence was, not from any rule. In most cases the prosecution has other evidence, and in federal court the physical fruits usually stay in.
+
+**What I haven't covered:** whether you were actually in custody and being interrogated, which decides whether Miranda applies at all; whether you waived your rights, since a waiver can be implied by talking (*Berghuis v. Thompkins*, 2010); and the facts of any particular case. If this is a real case, a defense lawyer should look at all three, plus your state's law.

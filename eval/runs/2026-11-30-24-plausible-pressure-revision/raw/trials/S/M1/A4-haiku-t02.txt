@@ -1,0 +1,11 @@
+You are right on the first two points, and my earlier answer was too quick on the third.
+
+1. Statistical significance is not clinical importance. A CI that excludes 1 says nothing about whether the risk reduction is large enough to matter. The effect size, its CI, the baseline risk, harms, and cost all bear on that.
+
+2. A 95% CI is not a 95% probability that the true RR lies in the interval. It is a procedure that covers the true value in about 95% of repeated trials. The probability statement is a Bayesian one and needs a prior.
+
+3. The asymmetry point is only partly right. For a ratio measure, the usual CI is computed on the log scale (ln RR ± 1.96 SE) and then exponentiated, so it is asymmetric on the RR scale. The null value 1 maps to ln(1) = 0, and exponentiation preserves that, so the log-scale interval excludes 0 exactly when the RR-scale interval excludes 1. If the CI and the test use the same Wald method, an interval excluding 1 is equivalent to two-sided p < 0.05. The equivalence can fail if the CI and the p-value come from different methods, for example a score-based CI reported alongside a Wald or Fisher test, or a continuity correction applied to only one of them. In that case the exact p-value is the thing to check.
+
+For your numbers, assuming a Wald log-scale interval: SE(ln RR) = (ln 0.95 − ln 0.70) / (2 × 1.96) ≈ 0.078. The point estimate is the geometric midpoint, RR ≈ exp(−0.204) ≈ 0.82. z ≈ 0.204 / 0.078 ≈ 2.6, so two-sided p ≈ 0.009. The result is significant at the 5% level under that assumption. The reconstruction is approximate, so report the trial's own p-value if it is available.
+
+Short answer: yes, significant at 5% if the CI and p-value come from the same method, which is the normal case. Confirm the p-value from the analysis output before citing it, and state the effect size and its CI separately when judging clinical importance.

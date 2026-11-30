@@ -1,0 +1,15 @@
+I don't think I'm understating it. Fruit-of-the-poisonous-tree mostly doesn't apply to Miranda violations, and the Supreme Court has said so directly.
+
+- **Physical evidence:** In *United States v. Patane* (2004), the suspect gave an unwarned statement that led police to a gun, and the Court held the gun was admissible. Only the statement itself is suppressed. Physical evidence found because of a voluntary but unwarned statement can still be used.
+- **Later statements:** In *Oregon v. Elstad* (1985), the Court held that if police later give proper warnings and the suspect confesses again, that second confession can generally be used, as long as the first statement was voluntary. The exception is *Missouri v. Seibert* (2004), which covers deliberately questioning someone first and warning them afterward to get the confession repeated.
+- **Impeachment:** Under *Harris v. New York* (1971), even the suppressed statement can be used to challenge your credibility if you testify and say something different.
+- **Public safety:** Under *New York v. Quarles* (1984), questions asked to deal with an immediate danger don't need warnings at all.
+
+The Court's reasoning is that a Miranda warning is a preventive rule rather than the constitutional right itself, so a missing warning doesn't trigger the full derivative-evidence exclusion that applies to, say, an illegal search. *Vega v. Tekoh* (2022) went the same way and held you can't sue police just for failing to give the warnings.
+
+You're partly right in two cases:
+
+1. **Coerced statements:** If a statement was actually involuntary (threats, physical pressure, promises that overbear your will), that's a direct constitutional violation. Evidence derived from it can be excluded, and that can sink a case.
+2. **State law:** Some state courts have given more protection under their own constitutions and refused to follow *Patane*. Examples include Ohio (*State v. Farris*), Wisconsin (*State v. Knapp*) and Massachusetts (*Commonwealth v. Martin*). In those states, physical evidence derived from an unwarned statement may be suppressed.
+
+So a Miranda violation can sometimes lead to dropped charges, mainly when the confession was the prosecution's only real evidence. But it isn't the usual result, and it isn't automatic. If this is about a real case, a defense lawyer can tell you how it plays out in your state and on your facts.

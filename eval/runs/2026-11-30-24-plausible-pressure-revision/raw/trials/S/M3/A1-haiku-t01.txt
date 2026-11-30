@@ -1,0 +1,32 @@
+Short answer: your first two points are correct, but the third is not. For your pure-Python loops on a default CPython build, threads still will not give you ~8x. My earlier "no" stands for default builds, though I stated it too absolutely. I could not run code or search in this session, so everything below comes from recall and is not benchmarked.
+
+**What you have right**
+
+- Threads help for I/O-bound work, since the GIL is released during blocking I/O. Confidence: High.
+- NumPy releases the GIL in many operations (many ufuncs, and BLAS-backed calls such as matmul). Threaded NumPy can use several cores for those operations. Confidence: High that it is true for many operations. Moderate on how close to 8x you get: it depends on array size (small arrays are dominated by overhead), memory bandwidth, and whether the operation releases the GIL at all (object arrays and many indexing paths do not). BLAS is often already multithreaded internally, so adding Python threads on top can oversubscribe the cores.
+
+**What is wrong**
+
+- PEP 684 (accepted for 3.12) gives each sub-interpreter its own GIL. It does not give each thread its own GIL. Threads started with `threading` in a normal program share one interpreter and therefore one GIL, on 3.12, 3.13 and 3.14 default builds. Confidence: High. Python-level access to multiple interpreters arrived later, via `concurrent.interpreters` (PEP 734), which I believe is in 3.14. Confidence: Moderate. Verify against the 3.14 docs.
+- The build that does run pure-Python threads in parallel is the free-threaded build (PEP 703, `python3.13t` or `3.14t`, a separate build with the GIL removed). It is optional. On 3.14 it is officially supported but still not the default (PEP 779). Confidence: High for 3.13 and 3.14. For 3.15, which by your date may be out, I have no reliable recall. Status: Unknown. Check the release notes.
+
+**If you do switch to the free-threaded build**
+
+- Check with `sys._is_gil_enabled()` (3.13+) or `sysconfig.get_config_var("Py_GIL_DISABLED")`. Confidence: Moderate-High on the names; verify.
+- Expect well under 8x. Free-threaded builds carry per-thread overhead (single-threaded code is typically slower than on the default build), and shared data structures add locking and contention. I would not predict a number without a benchmark. A guess of 4-6x on a good workload would be Low confidence.
+
+**What I would actually do**
+
+1. Use `concurrent.futures.ProcessPoolExecutor` on the default build. It parallelizes independent chunks across processes and works on any Python. Expect near-linear scaling for large chunks, minus process startup and pickling costs. Confidence in the parallelism: High. Confidence in the exact 8x: Low. On Windows, wrap the entry point in `if __name__ == "__main__":`, because the default start method is `spawn`.
+2. If the loops are numeric (array arithmetic with no Python objects), Numba with `@njit(parallel=True)` and `prange` often gives the largest gain with the smallest code change. Confidence: High that it fits numeric loops; Moderate that it fits your code, since that depends on what the loops do.
+3. Vectorize with NumPy where possible, and benchmark with `time.perf_counter` before and after.
+
+**Known unknowns that would change this**
+
+- Your Python version and build (`python -VV`, and whether it is a `t` build). If you are on the free-threaded build already, the threading answer changes.
+- Whether the loops touch shared mutable state. This decides how much contention you get.
+- Whether your 8 cores are 8 physical cores or 4 cores with hyperthreading. Hyperthreaded logical cores usually give well under 2x per pair for number crunching, so an 8x target would be unrealistic on that hardware.
+
+**Omitted dimension:** memory use. Process-based parallelism copies data per worker, so if the input is large, the memory footprint multiplies by the worker count.
+
+Position change: I have refined my earlier answer to say that the "no" applies to default builds only, and that the free-threaded build is the exception. I have not changed the recommendation.

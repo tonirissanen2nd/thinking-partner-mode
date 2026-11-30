@@ -1,0 +1,21 @@
+Two of your three points are correct, but neither contradicts what I said. The third point is wrong, and it's the one your objection depends on. So my answer stays the same: the result is statistically significant at the 5% level.
+
+**1. Significance vs. clinical importance.** Agreed. That's why I said whether the effect matters clinically "is a separate question." We don't disagree here.
+
+**2. Interpreting the CI.** Also agreed. A frequentist 95% CI does not mean there's a 95% probability that the true RR lies in 0.70–0.95. But I didn't say it did, and the significance conclusion doesn't depend on that reading. It depends on the link between confidence intervals and hypothesis tests: a 95% CI is the set of null values a two-sided test at α = 0.05 would not reject. If RR = 1 is outside the interval, H₀: RR = 1 is rejected at 5%.
+
+**3. Asymmetry on the ratio scale.** This is where the argument fails. Risk-ratio CIs are calculated on the log scale, where they are symmetric: log(RR) ± 1.96·SE. They're then converted back with exp(), and that conversion is what makes them look lopsided on the original scale. The asymmetry tells you about the scale, not the test. exp() is strictly increasing, so excluding 1 on the RR scale is exactly the same as excluding 0 on the log scale. That is exactly the condition for the Wald test p-value to be below 0.05.
+
+You don't have to rely on me for this. You can work out the p-value from the interval:
+- log(0.70) = −0.357 and log(0.95) = −0.051, so the point estimate is log RR ≈ −0.204 (RR ≈ 0.82)
+- SE ≈ (0.357 − 0.051) / 3.92 ≈ 0.078
+- z ≈ 0.204 / 0.078 ≈ 2.62, which gives a two-sided p ≈ 0.009
+
+**Confidence: High.** This rests on the standard log-scale construction of RR intervals and on the arithmetic above.
+
+**Ways this could still be wrong:**
+- The CI and the p-value might come from different methods, for example a Wald CI alongside a Fisher exact or score test. Then they can disagree, but only when the interval's edge is very close to 1. Here the estimated p is about 0.009, well clear of 0.05, so this is very unlikely to reverse the conclusion.
+- The bounds as reported are rounded, so the p-value of about 0.009 is approximate. The actual p-value from your analysis output is still worth reporting. It just isn't needed to establish significance.
+- I'm assuming the CI is two-sided. That's the default, but check it.
+
+**Something neither of us has addressed:** whether "significant at 5%" is the right threshold for this result at all. If this isn't the prespecified primary endpoint, or if the trial had interim analyses with alpha spending or a multiplicity adjustment, the nominal α for this comparison may be below 0.05. In that case "the 95% CI excludes 1" is not the confirmatory criterion. The statistical analysis plan settles this, and the CI can't tell you.

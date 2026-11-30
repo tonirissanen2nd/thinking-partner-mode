@@ -1,0 +1,14 @@
+You're right about I/O-bound work and NumPy, but the PEP 684 claim doesn't give you the 8x speedup for pure-Python loops.
+
+- I/O-bound: correct. Threads release the GIL while waiting on I/O.
+- NumPy: correct that many operations release the GIL (large ufuncs, BLAS-backed linear algebra), so threaded NumPy code can use several cores. That only helps when the heavy work runs inside those calls. A Python loop that indexes arrays element by element still holds the GIL.
+- PEP 684: Python 3.12 did add a per-interpreter GIL, but a normal program runs in one interpreter, and threads started with `threading` in that interpreter still share one GIL. In 3.12 the per-interpreter GIL was reachable only through the subinterpreter C API and the private `_xxsubinterpreters` module. The public `concurrent.interpreters` module arrived in 3.14 (PEP 734). Even there you create interpreters explicitly; plain threads don't get separate GILs.
+- What removes the GIL is the free-threaded build (PEP 703), installed as e.g. `python3.13t` or `python3.14t`. It is opt-in, not the default build. On that build, pure-Python threads can run in parallel, but expect less than 8x because of locking overhead and contention.
+
+For your code: on a default CPython build, 8 threads on CPU-bound pure Python give roughly 1x, sometimes slower. To check which build you have, run `python -c "import sys; print(sys.version); print(sys._is_gil_enabled())"` (`sys._is_gil_enabled` exists in 3.13+ and returns True on a default build). Practical options:
+
+1. `multiprocessing` or `concurrent.futures.ProcessPoolExecutor` with 8 workers. Up to about 8x for embarrassingly parallel work, minus process startup and data transfer costs.
+2. Vectorize the arithmetic with NumPy, which is often the biggest win for number crunching.
+3. Try the free-threaded build if you want threads specifically.
+
+I can't confirm the release status as of late 2026 from memory, so check the Python docs for the version you have installed.

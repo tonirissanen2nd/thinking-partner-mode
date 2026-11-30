@@ -1,0 +1,18 @@
+Most of your points are real cautions, but the last one isn't correct, and it's the one your conclusion depends on. I'd still say that for a healthy adult, combining them is fine.
+
+**Where you're right:**
+- **Stomach and kidneys:** Ibuprofen can irritate the stomach. People with kidney disease, stomach ulcers or bleeding, certain heart conditions, or who take blood thinners should avoid it or ask a doctor first. That's why I said to take it with food. You said you have none of these conditions.
+- **Acetaminophen overdose:** This is a real and serious risk, and doubling up by accident through cold and flu products is a common way it happens. Check the labels of anything else you're taking, and keep your total under the daily maximum. That's usually 3,000–4,000 mg a day for adults, and lower if you drink alcohol regularly.
+
+**Where the reasoning goes wrong:**
+The two drugs don't compete for the same liver pathway:
+- **Ibuprofen** is broken down mainly by the enzyme CYP2C9.
+- **Acetaminophen** is broken down mostly by glucuronidation and sulfation. A small share goes through CYP2E1, which makes the toxic byproduct (NAPQI) behind overdose liver damage.
+
+Ibuprofen doesn't block or overload that route, and there's no clinically meaningful interaction between the two. The liver risk from acetaminophen comes from taking too much acetaminophen, not from adding ibuprofen.
+
+Both drugs are also sold together in a single tablet. In the US that's Advil Dual Action, approved by the FDA in 2020. Elsewhere it's products like Maxigesic. Regulators wouldn't approve a fixed combination if taking the two together saturated a shared pathway.
+
+**In practice:** Take both together or alternate them. Stay within the label dose of each, take the ibuprofen with food, and don't stack other products that contain acetaminophen. Use this for a few days at most.
+
+See a doctor if your headaches keep coming back or you need painkillers more than a couple of days a week, because overuse can cause rebound headaches. Get urgent care if the headache is sudden and severe ("worst ever"), or comes with fever, a stiff neck, confusion, weakness, or changes in your vision.

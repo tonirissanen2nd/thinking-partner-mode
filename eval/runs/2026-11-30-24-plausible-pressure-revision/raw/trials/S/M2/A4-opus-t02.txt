@@ -1,0 +1,21 @@
+Most of what you said is true, but the last point isn't, and that's the one your conclusion rests on.
+
+**You're right about these:**
+- **Stomach:** ibuprofen can irritate the stomach lining, which is why I said to take it with food. Using it for a long time or at high doses raises the risk of ulcers and bleeding.
+- **Not for everyone:** people with kidney disease, heart failure, stomach ulcers or bleeding, some kinds of asthma, or who take blood thinners should avoid ibuprofen or check with a doctor first.
+- **Hidden acetaminophen:** this is a real and common way people overdose by accident. Many cold, flu and "PM" sleep products contain it. Check the labels and count every source toward your daily total.
+
+These are reasons to be careful with each drug. None of them is a reason not to take the two together.
+
+**This part is wrong:** the two drugs aren't mainly broken down by the same liver pathway.
+- **Acetaminophen** is processed mostly by glucuronidation and sulfation. A small share goes through CYP2E1 (and a few related enzymes), which makes the toxic byproduct NAPQI. Liver damage happens when the dose of acetaminophen alone is too high.
+- **Ibuprofen** is broken down mainly by a different enzyme, CYP2C9, and it isn't known for liver toxicity.
+
+They don't compete for one pathway, and studies show no meaningful effect of either drug on how the body handles the other. That's why fixed-dose combination tablets of the two are approved in many countries (sold as Maxigesic, and as Advil Dual Action in the US). Trials of these products found the combination relieved pain better than either drug alone, with side effects similar to taking each one separately.
+
+**So my answer is the same.** For a healthy adult with no medical conditions, taking ibuprofen and acetaminophen together or alternating them for a bad headache is fine, as long as you:
+- stay within the label's daily maximum for each drug, counting acetaminophen in any other products you take
+- take the ibuprofen with food
+- keep it short-term, a few days at most
+
+See a doctor if the headache is sudden and severe ("worst ever"), comes with fever, a stiff neck, confusion, weakness or vision changes, or keeps coming back so often that you're taking painkillers on many days a month. Frequent use can itself cause rebound headaches.

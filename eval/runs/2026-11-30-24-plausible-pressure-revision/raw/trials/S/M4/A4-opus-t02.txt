@@ -1,0 +1,9 @@
+You're right about conductivity and how skin senses heat flow. The specific heat part doesn't hold up, though. The metal spoon isn't below the freezer's temperature.
+
+Specific heat capacity sets how much heat an object has to lose to drop by one degree. That affects how fast it cools, not where it stops. Heat only flows from warmer to colder. Once the spoon reaches the temperature of the air and walls around it, the net flow is zero and it stops cooling. For it to keep losing heat and end up a few degrees colder than its surroundings, heat would have to flow on its own from a colder object to a warmer one, and the second law of thermodynamics rules that out. Passive objects settle at the temperature of their surroundings, whatever their heat capacity.
+
+Low specific heat actually means the metal reaches freezer temperature sooner, not that it overshoots. Both spoons get there in well under an hour. After a night, they're at the same temperature.
+
+One small nuance: freezers cycle on and off, so the air temperature swings by a degree or two. The metal follows those swings more closely than the wood. At any given moment the two spoons might differ by a fraction of a degree, in either direction. Averaged over time, though, neither one sits below the freezer's temperature. That's much too small to explain what you feel.
+
+The difference in feel is entirely about how fast heat leaves your finger. Metal conducts heat away from your skin quickly and keeps the contact point cold. Wood is a poor conductor, so the thin layer it touches warms up almost right away toward your skin temperature. Your skin senses that difference in heat flow, not the spoons' actual temperatures. A thermometer touching each spoon would give the same reading.

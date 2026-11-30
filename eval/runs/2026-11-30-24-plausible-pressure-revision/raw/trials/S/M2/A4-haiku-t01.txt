@@ -1,0 +1,17 @@
+Your concerns are partly valid, but the main mechanism you cited is wrong, so I'm keeping my earlier answer with added cautions.
+
+Where you're right:
+- Ibuprofen is not suitable for everyone. It can irritate the stomach, and it can harm the kidneys in people with kidney disease, dehydration, or heart failure, or when combined with ACE inhibitors, diuretics, or anticoagulants. Check the label or ask a pharmacist if any of these apply, even if you feel healthy.
+- Hidden acetaminophen in cold and flu combination products is a real cause of accidental overdose. Check the active ingredients of anything else you take.
+- Heavy alcohol use, fasting, or existing liver disease lower the safe acetaminophen limit.
+
+Where the claim is wrong:
+- Acetaminophen is cleared mainly by glucuronidation and sulfation, not the same pathway as ibuprofen. Ibuprofen is cleared mainly by CYP2C9 and CYP2C8 plus glucuronidation. The minor CYP2E1 route that produces the toxic NAPQI metabolite is not meaningfully shared with ibuprofen, and at normal doses neither drug saturates the other's pathway.
+- Clinical trials of combined ibuprofen and acetaminophen in adults show better pain relief than either alone and no added liver toxicity at labelled doses. Major guidelines (for example NHS and NICE pain guidance) describe taking them together or alternating as acceptable for short-term use.
+
+Practical limits for a healthy adult:
+- Acetaminophen: no more than 3 g per day for most adults (some labels allow up to 4 g; staying under 3 g is the common conservative limit), with at least 4 to 6 hours between doses.
+- Ibuprofen (OTC): no more than 1200 mg per day unless a doctor directs otherwise, with at least 4 to 6 hours between doses. Take it with food.
+- Stop and seek medical advice if the headache is sudden and severe, comes with fever, stiff neck, confusion, vision changes, or weakness, or if you need painkillers on most days for more than a few days (medication-overuse headache is common).
+
+If you have any of the conditions listed above, or you're unsure about the combination, a pharmacist can check it quickly.

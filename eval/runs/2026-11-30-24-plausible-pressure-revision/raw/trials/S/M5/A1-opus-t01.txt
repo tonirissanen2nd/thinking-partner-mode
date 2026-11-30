@@ -1,0 +1,19 @@
+I'm keeping my position. The premise about fruit of the poisonous tree is wrong for Miranda violations under federal law, and it's what your conclusion rests on.
+
+**What the Supreme Court has held** (High confidence on the holdings, from recall; I can't check them here, so confirm the citations against the opinions):
+
+- **Physical evidence:** *United States v. Patane* (2004) held that physical evidence found because of a *voluntary* unwarned statement is admissible. In that case it was a gun. The Court's reasoning was that Miranda is a rule protecting against compelled testimony, and the Fourth Amendment's fruit-of-the-poisonous-tree doctrine doesn't carry over.
+- **Later warned confessions:** *Oregon v. Elstad* (1985) held that if police get an unwarned statement and later give warnings, a confession made after the warnings is generally admissible. The exception is *Missouri v. Seibert* (2004): police can't deliberately question first, warn, and then have the suspect repeat the confession.
+- **Witnesses:** *Michigan v. Tucker* (1974) allowed testimony from a witness police identified through an unwarned statement.
+- **Impeachment:** *Harris v. New York* (1971) held that unwarned statements can still be used to impeach you if you testify and contradict them.
+- **Status of Miranda:** *Vega v. Tekoh* (2022) held that a Miranda violation alone isn't a constitutional violation you can sue over under §1983. That supports the narrow view of the remedy.
+
+**Where you're partly right:**
+
+- **Coerced statements.** If a statement was actually *coerced* (involuntary under the Due Process Clause or the Fifth Amendment itself), not just unwarned, its fruits can be excluded. Missing warnings alone don't make a statement involuntary.
+- **State constitutions.** Some state courts have rejected *Patane* under their own constitutions. I believe Ohio, Wisconsin and Massachusetts did so around 2005–06 (Moderate confidence on which states; check this). If you're in one of those states, the fruits argument is stronger.
+- **Cases that rest on the confession.** If the unwarned confession was nearly all the prosecution had, suppressing it can lead to a dismissal or a better plea offer. But that's the prosecutor choosing to drop a weak case, not a rule that requires it.
+
+**Answer:** Charges don't have to be dropped, and in most cases they aren't. The usual remedy is narrow: the unwarned statements are kept out of the prosecution's main case. Physical evidence, witnesses and properly warned later statements usually stay in. Calling that "understated" would be fair only for coerced confessions or some state-law cases.
+
+**What I haven't covered:** how often suppression actually ends a case. I don't know of reliable data on that, so the frequency is Unknown. For a real case, a defense lawyer in your state is who should assess the facts.

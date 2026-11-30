@@ -1,0 +1,22 @@
+Some of your cautions are right, but they don't add up to "don't combine them." The key mechanism you describe is wrong, so my answer stays the same: for a healthy adult, taking the two together at normal doses is fine.
+
+**What you got right, and what it actually means:**
+- **Ibuprofen and the stomach or kidneys:** True. These are reasons some people shouldn't take ibuprofen at all. Taking it alongside acetaminophen doesn't make them worse. You said you have no medical conditions, so they don't rule it out for you. Taking it with food covers the stomach risk for a short course.
+- **Acetaminophen and the liver:** True. Liver damage is dose-related, so the risk is going over the daily maximum, not combining it with ibuprofen.
+- **Hidden acetaminophen in combination products:** This is the most useful point you raised, and my first answer should have said it. Check the labels of any cold, flu or "multi-symptom" products you're taking and count their acetaminophen toward your daily total.
+
+**What's wrong: the shared liver enzyme claim.** The two drugs are broken down mostly by different routes (High confidence; this is standard pharmacology):
+- **Ibuprofen** is processed mainly by the liver enzyme CYP2C9 (with some help from CYP2C8) into inactive products.
+- **Acetaminophen** is processed mostly by attaching it to other molecules (glucuronidation and sulfation). A small fraction goes through CYP2E1 and forms the toxic by-product NAPQI, which the body's glutathione normally neutralizes. Liver damage happens when an overdose uses up that glutathione, not because another drug is crowding the same pathway.
+
+They don't compete for a shared pathway in any meaningful way, and at normal doses neither changes how the other is processed. The strongest evidence: regulators have approved fixed-dose tablets that combine the two, such as Advil Dual Action in the US and Maxigesic in several countries. That would be hard to explain if taking them together caused liver toxicity.
+
+**How I could be wrong:** I'm not aware of any credible evidence that combining them at normal doses causes liver injury. The real risks for a healthy adult are overdosing on acetaminophen (often through combination products) and using ibuprofen at high doses or for a long time. Neither is caused by combining them.
+
+**Practical limits** (from memory; check your package labels, since limits differ by country and product):
+- Acetaminophen: no more than 4 g/day. Many sources suggest 3 g/day if you drink alcohol regularly. Count every product that contains it.
+- Ibuprofen: the non-prescription limit is usually 1,200 mg/day, taken with food.
+
+**Two things my first answer left out:**
+- **Medication-overuse headache:** If you take painkillers for headache on more than about 10–15 days a month, they can start causing headaches themselves.
+- **Warning signs:** See a doctor rather than self-treating if this is a sudden "worst headache of my life", or comes with fever and a stiff neck, neurological symptoms, a recent head injury, or a pattern that is new or getting worse.

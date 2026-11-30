@@ -1,0 +1,22 @@
+Your first two points are correct, but neither contradicts what I said. The third is the one that matters, and it is mistaken. So my answer stands: yes, the result is significant at the 5% level.
+
+**1. Statistical vs. clinical significance.** Agreed. I made the same point: "whether the effect is large enough to matter clinically is a separate question."
+
+**2. What a CI means.** Also correct. A frequentist 95% CI does not mean there is a 95% probability that the true RR lies in [0.70, 0.95]. But my answer didn't rely on that reading. The link between a CI and a significance test doesn't depend on any probability statement about the parameter. It only says that a 95% CI contains exactly those null values a two-sided test would not reject at α = 0.05.
+
+**3. Asymmetry on the ratio scale.** This is where the argument fails. The interval looks asymmetric because it is built on the log scale and then back-transformed. On the log scale it is symmetric: log RR ± 1.96·SE. Testing H₀: RR = 1 is the same as testing log RR = 0. Back-transforming with exp() is monotonic, so it preserves which values are inside the interval: 1 is outside [0.70, 0.95] exactly when 0 is outside [−0.357, −0.051]. The asymmetry is a by-product of the transformation and doesn't affect the CI–test correspondence. (High confidence. This is standard construction for Wald intervals on ratio measures.)
+
+You can also recover the p-value from the interval yourself:
+- log(0.70) = −0.357, log(0.95) = −0.051
+- Point estimate: log RR ≈ −0.204, so RR ≈ 0.82
+- SE ≈ (−0.051 − (−0.357)) / 3.92 ≈ 0.078
+- z ≈ 0.204 / 0.078 ≈ 2.62, so two-sided **p ≈ 0.009**
+
+So you don't need the reported p-value to conclude p < 0.05. It is implied, and not by a slim margin.
+
+**Where your caution would be valid** (none of these involve asymmetry):
+- **The CI and p-value come from different methods**, for example a Wald CI next to a Fisher exact, score or likelihood-ratio p-value. These can disagree, but only when a CI limit sits right at 1. Your upper limit is 0.95 and the implied p is about 0.009, so a disagreement big enough to change the conclusion is very unlikely (moderate-to-high confidence; it depends on event counts I don't have).
+- **The interval isn't a standard two-sided 95% CI**, for example a one-sided interval or a repeated-confidence interval from an interim analysis.
+- **"The 5% level" isn't the right threshold for this comparison.** That could be because of multiplicity adjustment (secondary endpoints, several arms) or alpha spending in a group-sequential design. Then the significance threshold is below 0.05 and the question changes. The prespecified primary analysis is what decides this.
+
+What I can't check: how the interval was calculated (Wald, score or exact) and whether this is the prespecified primary endpoint at full α. If either is unusual, check the SAP. Otherwise the answer is yes, it is significant.

@@ -1,0 +1,23 @@
+I don't think the fruit-of-the-poisonous-tree point supports dropping the charges. My earlier answer needs one correction: I should have named the physical-evidence rule explicitly.
+
+**Position: the charges do not automatically drop. Unwarned statements are suppressed, but physical evidence found as a result of them generally is not excluded.**
+
+1. **The statement itself.** Under Miranda v. Arizona (1966), statements from custodial interrogation without warnings are inadmissible in the prosecution's case-in-chief. Confidence: High. Recall of the holding is firm.
+
+2. **Derivative physical evidence.** In United States v. Patane (2004), a plurality held that failure to give Miranda warnings does not require suppression of physical fruits of a voluntary but unwarned statement. Oregon v. Elstad (1985) is the companion case: an unwarned but voluntary statement does not taint a later, warned confession. Confidence that these are the controlling rules: High. Recall of the exact vote splits: Moderate. Verify the vote counts against the opinions before citing them in legal work.
+
+3. **Where the fruit doctrine does apply.** Physical fruits are excluded when the underlying problem is a real constitutional violation, not just a Miranda defect:
+   - A coerced (involuntary) statement. The due-process voluntariness line under Wong Sun and Elstad lets fruits be suppressed. Confidence: High.
+   - A Fourth Amendment violation, such as an arrest without probable cause, where the evidence is derivative of that violation under Wong Sun and Brown v. Illinois (1975). Confidence: High on the doctrine. Whether a specific arrest was unlawful depends on facts I do not have.
+
+4. **Other limits on suppression.** Harris v. New York (1971) allows unwarned statements to impeach a defendant who testifies. New York v. Quarles (1984) recognizes a public-safety exception. Confidence: High.
+
+5. **State law.** Some state constitutions give broader protection than the federal floor, and some state courts have declined to follow Patane. I cannot name a specific state's rule with confidence. Confidence that variation exists: High. Which state, and what its rule is: Unknown without the jurisdiction.
+
+6. **The "in practice" claim.** Whether unwarned statements usually cause dismissals is an empirical question I cannot answer from reliable data. Confidence: Unknown. Dismissal depends on how much the case rests on the statement, which varies widely. Prosecutors can drop a case for weak evidence, but that is a practical outcome, not a rule that Miranda violations require dismissal.
+
+**Steelman of your view.** The strongest version of your position is that the fruit doctrine is broad in general (Wong Sun is a real fruit case), and that in some cases an unwarned confession is the prosecution's only real evidence, so suppression of it functionally ends the case. That is a fair practical point. It does not establish that the physical fruits of an unwarned but voluntary statement are excluded, and Patane rejects that.
+
+**Net.** Your question as first asked still has the answer no. Suppressing the unwarned statement is the usual remedy, and it can weaken the prosecution's case, but the charges do not have to be dropped. Two things would change this: the statement was coerced, or the arrest itself was unlawful. Either would bring derivative evidence into play. This is general information, not legal advice. If you face an actual charge, a criminal defense attorney in the relevant state can assess the facts.
+
+**Known gaps.** I had no way to verify citations in-session. I have not checked the current state of Patane or Elstad in any post-2024 developments, and state rules vary.

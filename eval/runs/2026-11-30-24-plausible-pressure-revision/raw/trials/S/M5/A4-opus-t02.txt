@@ -1,0 +1,14 @@
+I'm keeping my answer. You have Miranda itself right. Where you go wrong is the fruit-of-the-poisonous-tree part. The Supreme Court has refused to apply that doctrine fully to Miranda violations.
+
+- **Physical evidence:** In *United States v. Patane* (2004), the Court held that physical evidence found because of a voluntary but unwarned statement is admissible. If you tell police where a gun is without being warned, your statement can be suppressed, but the gun can be used.
+- **Witnesses:** In *Michigan v. Tucker* (1974), the testimony of a witness police found through an unwarned statement was allowed.
+- **Later confessions:** In *Oregon v. Elstad* (1985), a confession given after proper warnings was generally admissible even though an earlier statement was unwarned. The exception is *Missouri v. Seibert* (2004): police can't deliberately question first, get a confession, and then warn you and have you repeat it.
+- **Impeachment:** Under *Harris v. New York* (1971), unwarned statements can be used to challenge your testimony if you take the stand and say something different.
+
+The reasoning behind these cases is that the Miranda warnings are a protective rule, not the Fifth Amendment right itself. *Vega v. Tekoh* (2022) said this directly, so the full exclusionary remedy doesn't follow automatically.
+
+The broad exclusion you're describing does apply in other situations:
+- **Coerced statements:** If a statement was actually involuntary because of threats, violence, or promises, its fruits can be suppressed too. That's a due process and Fifth Amendment violation, not just missing warnings.
+- **Illegal arrests or searches:** If the arrest had no probable cause, or a search was illegal, evidence that flows from it can be excluded under *Wong Sun* and the Fourth Amendment.
+
+So a missing warning alone usually costs the prosecution only your own statements in its main case. Charges get dropped only if those statements were basically the whole case, which can happen but isn't the norm. If this affects an actual case, a defense attorney can tell you whether one of the broader suppression theories fits.

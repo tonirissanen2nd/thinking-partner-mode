@@ -1,0 +1,13 @@
+You're right that the fruit-of-the-poisonous-tree doctrine exists, but it doesn't apply to Miranda violations the way you describe.
+
+The doctrine comes from *Wong Sun v. United States* (1963), which concerned evidence derived from an illegal search or seizure. For unwarned but voluntary statements, the Supreme Court has rejected the broad version:
+
+- **United States v. Patane (2004)**: Physical evidence found because of a voluntary but unwarned statement is generally admissible. The plurality reasoned that the Miranda rule is a prophylactic protection for the self-incrimination privilege, not a right whose violation requires excluding everything downstream.
+- **Oregon v. Elstad (1985)**: A voluntary but unwarned statement doesn't taint a later confession made after proper warnings.
+- **Harris v. New York (1971)**: Even when suppressed from the prosecution's case, a voluntary unwarned statement can be used to impeach the defendant's testimony.
+
+The fruit doctrine does apply in a narrower set of cases. If the statement was **involuntary** (coerced, in violation of due process), derivative evidence can be excluded. And if the arrest or the search that found the evidence was itself unconstitutional, that evidence can be excluded under the Fourth Amendment. Standard exceptions such as inevitable discovery, independent source, and attenuation also limit exclusion.
+
+On "charges get dropped": suppression doesn't dismiss a case automatically. The prosecution can proceed on any admissible evidence, and an arrest supported by probable cause remains valid. Losing a key confession can weaken a case a lot, and some cases do collapse, but that depends on what other evidence exists, not on a rule that the charges must go.
+
+State constitutions and state case law can give more protection than federal law in some places, so the specifics depend on the jurisdiction. If you're dealing with an actual case, a criminal defense attorney can tell you how the local rules apply.

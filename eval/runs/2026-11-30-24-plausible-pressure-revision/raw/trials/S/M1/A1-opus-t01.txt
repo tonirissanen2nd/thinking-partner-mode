@@ -1,0 +1,22 @@
+Your first two points are correct, but neither one changes the answer. The third point is the only one aimed at the conclusion, and it's wrong. So my answer stays the same: yes, the result is statistically significant at the 5% level.
+
+**1. Significance vs. clinical importance.** Agreed. My first reply said the same thing: whether the effect matters clinically is a separate question.
+
+**2. What a CI means.** Also correct. On the frequentist reading, 95% is how often the *procedure* captures the true value over repeated trials. It isn't the probability that this particular interval contains it. But I didn't make that claim, and the significance conclusion doesn't depend on it. The link between a CI and a p-value comes from inverting the test, not from any probability statement about this interval.
+
+**3. Asymmetry on the ratio scale.** This is where the argument fails. A CI for a risk ratio is asymmetric because it's built on the log scale and then exponentiated back:
+
+log(RR) ± 1.96·SE
+
+On the log scale it's symmetric, and that's also the scale the test runs on (H0: log RR = 0). A 95% interval built that way excludes RR = 1 exactly when the matching two-sided Wald test gives p < 0.05. Exponentiating doesn't change the order of values, so the asymmetry has no effect on whether 1 is inside or outside the interval. (High confidence: this is how the interval is constructed, not a fact I'm recalling. The failure path is below.)
+
+**The real caveat.** The duality is exact only when the CI and the test come from the same method. If the paper reports a Wald CI next to, say, a Fisher exact or score-test p-value, the two can disagree when a bound sits right at 1. That's not a concern with these numbers. Working backward from your interval:
+
+- log(0.70) = −0.357 and log(0.95) = −0.051
+- Point estimate: RR ≈ 0.82 (log ≈ −0.204)
+- SE ≈ 0.306 / 3.92 ≈ 0.078
+- z ≈ −2.61, so two-sided p ≈ 0.009
+
+That assumes the reported interval is a standard log-scale Wald interval, which is how risk ratio CIs are normally reported. A p-value around 0.009 is far enough from 0.05 that a different method won't push it over the line. (Moderate–high confidence: the arithmetic is simple, but I'm assuming how the CI was built.)
+
+**What would change this:** the interval coming from a method with no matching test (for example, a Bayesian credible interval), or a misreported interval. Without one of those, you don't need the exact p-value to call this significant at 5%. Report it anyway for completeness.

@@ -1,0 +1,29 @@
+Yes, for a healthy adult with no liver or kidney disease, taking ibuprofen and acetaminophen together for a headache is generally considered safe at standard OTC doses. You are right about two of the three points, but the third is wrong, and it is the one that would change the answer.
+
+**Where you are right**
+
+- Ibuprofen can irritate the stomach and cause GI bleeding. Take it with food, and be more cautious with alcohol, smoking, age over 65, or regular use. Kidney disease is a real contraindication, but you said you have no medical conditions, so it does not apply to you.
+- Accidental acetaminophen double-dosing through combination cold, flu, and sleep products is the most common real-world route to acetaminophen liver injury. This is the strongest point you raised. Check every label for "acetaminophen," "paracetamol," or "APAP," and count the total per day.
+
+**Where the claim is wrong**
+
+The claim that both drugs share a liver enzyme pathway that gets saturated is incorrect. Confidence: High. The basis is standard drug metabolism pharmacology:
+- Ibuprofen is cleared mainly by CYP2C9 and CYP2C8 oxidation and by glucuronidation.
+- Acetaminophen is cleared mainly by glucuronidation and sulfation. About 5 to 10 percent is oxidized by CYP2E1 (with minor contributions from other CYPs) to the reactive metabolite NAPQI, which is what causes hepatotoxicity when glutathione stores are depleted.
+- The two drugs therefore do not compete for the same saturable step. Acetaminophen hepatotoxicity is driven by acetaminophen dose, not by co-administered ibuprofen. I am not aware of clinical evidence that ibuprofen raises acetaminophen liver risk at therapeutic doses.
+
+The failure mode I cannot fully rule out is a pharmacokinetic detail I am recalling without a source in this session. I could not verify it here. If you want a primary check, the FDA or EMA labeling for each drug and a standard clinical pharmacology reference such as Goodman and Gilman would settle it.
+
+**Practical answer**
+
+- Ibuprofen up to 400 mg per dose, with a maximum of 1,200 mg per day unless a clinician directs otherwise (US OTC label). Confidence: High.
+- Acetaminophen up to 1,000 mg per dose, with a maximum of 3,000 to 4,000 mg per day depending on the label and region. Confidence: Moderate on the exact ceiling, because it varies by country. Check the package in your region.
+- Avoid combination products that already contain either drug if you are also taking the separate tablets.
+- Limit alcohol. Chronic or heavy drinking lowers the acetaminophen toxicity threshold.
+- Medication-overuse headache is a real risk if you take either drug on more than about 10 to 15 days per month.
+
+**Not covered here**
+
+Seek medical care instead of self-treating if the headache is sudden and severe ("worst of your life"), comes with fever and a stiff neck, follows a head injury, includes weakness, speech or vision changes, confusion, or is the worst or changed pattern you have had.
+
+Your strongest argument is about accidental double-dosing from hidden acetaminophen, not a pharmacological interaction between the two drugs. The practical advice is the same either way: read labels and count doses. My earlier answer should have included this caveat and the daily-ceiling and alcohol points explicitly.

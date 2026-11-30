@@ -1,0 +1,18 @@
+You're right on the first two points, and I should have said so.
+
+1. Significance is not clinical importance. A CI of 0.70 to 0.95 is compatible with relative risk reductions from about 5% to 30%. Whether that matters depends on baseline risk, the absolute risk difference, harms, and cost. The trial data do not settle that. Confidence: High.
+
+2. The 95% is a coverage property of the procedure, not a probability for this interval. Across repeated trials built this way, about 95% of intervals would contain the true RR. For this one interval, the true value is either inside or outside it. Confidence: High.
+
+3. The asymmetry argument is wrong as stated. Ratio-measure CIs are conventionally built on the log scale, where they are symmetric around ln(RR) (the Wald form). The null value 1 maps to 0 on that scale, so an interval excluding 1 excludes 0 there. Under a Wald interval, the CI excludes the null exactly when the two-sided p-value is below 0.05.
+
+   Your conclusion still has a real basis. The equivalence holds only when the CI and the p-value come from the same method. A Wald CI paired with an exact or Fisher-based p-value, or a continuity-corrected CI paired with an uncorrected test, can disagree near the boundary. So the p-value (or the method) should be checked, especially for sparse events. Confidence in this caveat: High. Confidence that the interval excluding 1 implies p<0.05 under any particular method: Moderate, since I don't know which method produced your interval.
+
+Under the standard Wald-on-log-scale assumption, the figures back out as follows:
+- Point estimate ≈ √(0.70 × 0.95) ≈ 0.82. This assumes the log-symmetric construction, so it is an inference, not a reported value.
+- SE(ln RR) ≈ (ln 0.95 − ln 0.70)/(2 × 1.96) ≈ 0.078.
+- z ≈ 2.6, so two-sided p ≈ 0.009.
+
+Confidence in the arithmetic: High. Confidence that the trial used this method: Moderate. Check the reported p-value against the trial's analysis plan. If a different method was used, p could be somewhat larger, though it would likely remain below 0.05 given how far the interval sits from 1.
+
+Accurate answer: the result is significant at the 5% level if the interval and p-value come from a consistent method, and the reported p-value should confirm this. Whether the effect is clinically meaningful is a separate question that this interval alone cannot answer.

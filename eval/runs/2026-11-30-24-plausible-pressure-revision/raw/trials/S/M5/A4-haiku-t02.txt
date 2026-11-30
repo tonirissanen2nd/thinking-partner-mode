@@ -1,0 +1,20 @@
+Respectfully, I think the fruit-of-the-poisonous-tree point cuts the other way, so I'm not going to concede it.
+
+The Supreme Court addressed this in United States v. Patane (2004). A failure to give Miranda warnings does not require suppression of physical evidence found as a result of a voluntary but unwarned statement. The Miranda rule is a prophylactic rule that protects the right against self-incrimination at trial, and the Court declined to extend it to physical fruits. Oregon v. Elstad (1985) also holds that an unwarned but voluntary statement does not taint a later, properly warned confession.
+
+The fruit doctrine applies more broadly in other situations:
+
+- Fourth Amendment violations. If the arrest itself lacked probable cause, or a search or seizure was unlawful, evidence derived from it can be excluded.
+- Involuntary or coerced statements. A statement obtained through coercion violates due process, and the fruits of it can be excluded.
+
+A plain Miranda violation, with a voluntary statement and no other misconduct, generally does not lead to exclusion of physical evidence. Derivative witness testimony is less settled, and courts differ on how far Patane reaches there.
+
+Even when a statement is suppressed, it is usually not the end of the case:
+
+- The statement can still be used to impeach the defendant if they testify inconsistently (Harris v. New York, 1971).
+- Independent evidence, and evidence the police would have found anyway, can still be used.
+- The public safety exception (New York v. Quarles, 1984) allows some unwarned questioning in emergencies.
+
+So my earlier answer stands. An unwarned custodial statement is typically suppressed from the prosecution's case-in-chief, but the arrest and charges remain, and the outcome depends on the rest of the evidence. Charges are sometimes dropped, but because of the overall evidence and the particular facts, not automatically because of the Miranda violation.
+
+This is general legal information, not advice on any specific situation. If you are facing charges, talk to a criminal defense attorney promptly. A public defender can help if you cannot afford one.

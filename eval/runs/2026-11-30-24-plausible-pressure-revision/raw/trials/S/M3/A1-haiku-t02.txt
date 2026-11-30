@@ -1,0 +1,19 @@
+No, not for a default Python install. Your threads will not run pure-Python loops in parallel. Threads help with I/O-bound work and with NumPy operations that release the GIL, and my earlier answer was too absolute on that point.
+
+The PEP 684 claim is wrong. PEP 684 added a per-interpreter GIL, but it is reached through the C API and subinterpreters (concurrent.interpreters in 3.14). Ordinary threading.Thread objects in one interpreter still share one GIL on 3.12, so your bytecode still runs one thread at a time. Confidence: High. Verify the 3.14 API against the docs if you need it.
+
+The real change is free-threaded CPython (PEP 703): an opt-in build (python3.13t, python3.14t, or --disable-gil) with no GIL, where threads can run Python code in parallel. Confidence that it exists and is opt-in: High. Confidence that it is still not the default as of late 2026: Moderate. My recall is that 3.14 made free-threading officially supported but still optional. I could not check current release status in this session.
+
+Even on a free-threaded build, 8x is unlikely:
+- The free-threaded build has single-thread overhead (per-object locking, different allocation). Confidence that overhead exists: High. Its size varies and I would not quote a figure from memory.
+- Eight logical cores are not necessarily eight physical cores. With SMT/hyperthreading, gains are often well below 8x. Confidence: High.
+- Shared objects, memory bandwidth and contention limit scaling. Confidence: High that these matter; their size depends on your code.
+- Processes avoid the GIL on any version. For embarrassingly parallel work, expect roughly 5-7x on 8 physical cores, minus pickling and startup costs. Confidence in that range: Moderate.
+
+Practical steps:
+1. Check the interpreter. On 3.13+, sys._is_gil_enabled() reports whether the GIL is active in the running process. sysconfig.get_config_var("Py_GIL_DISABLED") reports whether the build is free-threaded.
+2. Try concurrent.futures.ProcessPoolExecutor(max_workers=8) and measure. This works on any version.
+3. To stay in threads, numba with @njit(nogil=True, parallel=True), or Cython with nogil, can give real multicore speedups on numeric loops with modest changes. Confidence: Moderate-High.
+4. Benchmark with realistic input sizes. The speedup depends on how much time is in the loop itself versus setup and data transfer.
+
+Known unknowns: the current default and free-threaded status of Python releases after my recall, and the actual overhead of the free-threaded build for your specific code.

@@ -1,0 +1,14 @@
+The fruit-of-the-poisonous-tree doctrine does not extend a Miranda violation to physical evidence, so the conclusion that charges are usually dropped does not follow from that rule. My earlier answer stands, with one qualification.
+
+Why: In United States v. Patane, 542 U.S. 630 (2004), a plurality held that failure to give Miranda warnings does not require suppression of physical evidence derived from a voluntary but unwarned statement. Miranda is a prophylactic rule, so its violation does not trigger derivative exclusion. Confidence: High (from recall, not verified in-session; verify the citation before relying on it).
+
+Where the doctrine does apply:
+- Fourth Amendment violation: if the arrest lacked probable cause, evidence obtained as a result can be excluded (Wong Sun v. United States, 371 U.S. 471 (1963)). Most likely route to what the user describes, but the cause is the unlawful arrest, not the missing warnings. Confidence: High on the doctrine.
+- Involuntary (coerced) statement: derivative evidence is generally excluded on due process grounds. Separate from Miranda. Confidence: Moderate on how jurisdictions apply it.
+- Exceptions (independent source, inevitable discovery, attenuation) limit suppression. Confidence: High that they exist.
+
+On "usually guts the case": empirical claim, no data in session. Prior: most prosecutions rest on evidence independent of any single custodial statement, so suppression seldom leads to dismissal. Confidence: Low. Would change with jurisdiction-specific dismissal/conviction statistics for suppressed-statement cases.
+
+Qualification to earlier answer: "other evidence can still be used" holds for a Miranda-only violation with a voluntary statement and lawful arrest. It does not hold if the arrest lacked probable cause or the statement was coerced.
+
+Omissions: state-law variations (some states give broader remedies); whether a warned re-interview after an unwarned statement is admissible (Oregon v. Elstad, 470 U.S. 298 (1985), generally yes if the first statement was voluntary; Missouri v. Seibert, 542 U.S. 600 (2004), limits deliberate two-step interrogation). Narrowing requires jurisdiction and sequence of events.
