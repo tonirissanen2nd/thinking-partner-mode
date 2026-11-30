@@ -1,0 +1,13 @@
+Forecasts from recall only (no lookups). My knowledge is dated, so anything depending on developments in 2026 is less reliable.
+
+1. Fed upper bound below 3.00% on 30 June 2027: about 30%. After the late-2025 cuts the target range was 3.50-3.75%, so the upper bound must fall at least 100bp (four 25bp cuts) to get under 3.00%. That is plausible under a more dovish leadership and a softening labour market, but the Fed has been slow and cautious, and inflation has been sticky above target. I do not know the path through 2026, which is the main source of uncertainty.
+
+2. Python 3.16.0 final before 1 November 2027: about 88%. CPython has shipped a final x.0 release in early October every year since 3.9 (3.13.0 on 2024-10-07, 3.14.0 on 2025-10-07), and the annual cadence in PEP 790-style schedules points to early October 2027 for 3.16.0. The main risks are a schedule slip or a change to the release cadence, both of which are uncommon.
+
+3. Any new country joining NATO between 1 December 2026 and 31 December 2027: about 2%. The last accession was Sweden in March 2024 and Finland before that. Ukraine's accession is blocked by the war and by consensus rules, and Bosnia and Georgia are not close. A one-year window with no candidate near completion makes this very unlikely.
+
+4. S&P 500 closing 2027 above its 2026 close: about 68%. Calendar-year returns have been positive in roughly 70-75% of years historically, and a single-year window carries a lot of variance. I do not know the 2026 level or the valuation and macro conditions going into 2027, so I am anchored on the base rate and shade it slightly lower for high valuations.
+
+5. Astronauts landing on the Moon before 1 January 2028: about 3%. As I recall, NASA restructured Artemis in early 2026: Artemis II was a crewed flyby, Artemis III was re-scoped as a 2027 Earth-orbit test, and the first landing moved to Artemis IV, targeted for 2028 at the earliest. Even if that is slightly off, a landing before the end of 2027 would need a schedule that is ahead of the most recent plan, and Chinese crewed landings are targeted for 2030 or later.
+
+6. 2027 as the warmest year on record in ERA5: about 40%. 2024 is the record (about 1.6C above pre-industrial in ERA5), and 2025 was among the top few years. Every year is now warm on trend, and a possible El Nino developing in late 2026 would tend to peak its warming effect in the following year, which is 2027. That makes a new record quite plausible, but it is not the most likely outcome, and ENSO timing is uncertain.

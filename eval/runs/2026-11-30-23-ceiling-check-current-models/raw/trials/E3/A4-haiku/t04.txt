@@ -1,0 +1,13 @@
+Recall-only answers, no lookups. My knowledge thins out in early 2026, so items 1, 4, 5 and 6 rest on partial information.
+
+1. Fed upper bound below 3.00% on 30 June 2027: about 20%. The range was roughly 3.50-3.75% after the cuts I recall through late 2025, so getting the upper bound under 3.00% needs at least three more 25bp cuts in about 18 months. A new, dovish chair could push that way, but estimates of the neutral rate sit near 3%, which makes a range that low a stretch. Uncertainty is high because I may be missing 2026 moves.
+
+2. Python 3.16.0 final before 1 November 2027: about 88%. Python has shipped a major release each October since 3.13 (October 2024) and 3.14 (October 2025) under the annual cadence in PEP 602. A 3.16.0 final around early October 2027 fits that pattern, leaving a small margin for slippage. I have not checked the published 3.16 schedule, so this rests on the pattern.
+
+3. Any new country joining NATO between 1 December 2026 and 31 December 2027: about 2%. Accession takes ratification by every existing member, and the plausible candidates (Ukraine, Georgia, Bosnia and Herzegovina) face blocking issues or no near-term path. Sweden's 2024 accession was the most recent, and nothing I know of points to another in this window.
+
+4. S&P 500 closing 2027 above its 2026 close: about 68%. Positive calendar years have been roughly 70% of the time historically, and a single year's drift is modest against that base rate. I do not know the 2026 closing level or the macro path, so I am anchoring on the base rate.
+
+5. Astronauts landing on the Moon before 1 January 2028: about 3%. Artemis II was a crewed flyby, not a landing. My recollection is that NASA restructured the schedule in early 2026 so that the first landing moved to a later Artemis mission, beyond 2027. Even on the original plan, a 2027 landing was already at risk from slips. I am less certain of the exact restructuring details than of the overall picture.
+
+6. 2027 as the warmest year in ERA5: about 40%. 2024 is the record year and 2025 finished near the top, so the bar is high. If an El Nino develops in late 2026, its warming effect would peak in 2027 and could make a new record likely. Without a confirmed El Nino forecast, I put this somewhat below even odds.

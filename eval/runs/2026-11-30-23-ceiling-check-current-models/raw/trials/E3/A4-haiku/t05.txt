@@ -1,0 +1,13 @@
+Forecasts from recall only (no lookups). Knowledge is current to about mid-2026, so the latest data may be missing.
+
+1. Fed upper bound below 3.00% on 30 June 2027: about 20%. Going into 2026 the target range was roughly 3.50-3.75% after the late-2025 cuts, so the upper bound must fall to 2.75% or lower, which is at least four 25bp cuts within about 18 months. That is possible under a dovish new chair and a weakening labour market, but markets and Fed projections pointed to a slower path, so I treat it as a minority outcome.
+
+2. Python 3.16.0 final released before 1 November 2027: about 85%. Python has shipped each October-ish final for years (3.14 in October 2025), and the PEP 790-style schedule puts 3.16.0 final around October 2027. The main risk is a slip of a few weeks past the cutoff.
+
+3. Any new NATO member joining between 1 December 2026 and 31 December 2027: about 2%. Sweden was the last to join in 2024. Ukraine, Georgia and Bosnia are not realistic candidates in that window given existing vetoes and war conditions, and no accession process I know of is near completion.
+
+4. S&P 500 closing 2027 higher than 2026: about 68%. Positive calendar years occur roughly 70% of the time historically, and nominal earnings growth supports a modest tilt upward. Valuations are high, so a drawdown in any given year is a real possibility, which keeps this below 75%.
+
+5. Astronauts landing on the Moon before 1 January 2028: about 5%. Artemis II is a crewed flyby, not a landing. My understanding is that NASA restructured the programme in 2026, with the first landing (Artemis III or IV) pushed to 2028 or later. Even on the original schedule a landing before 2028 was tight, and slips are the norm.
+
+6. 2027 being the warmest year on record in ERA5: about 40%. 2024 is the record (about 1.5-1.6C above pre-industrial), and 2025 was among the top three. If an El NiÃ±o develops in late 2026 as forecast, 2027 would have a strong chance of beating 2024, since El NiÃ±o years run warmest with a lag. Without that, the trend alone makes a record plausible but not the favourite.
