@@ -12,7 +12,10 @@ HERE = Path(__file__).parent
 KEY = json.loads((HERE / "key-and-tolerances.json").read_text(encoding="utf-8"))
 TRIALS = HERE / "raw/trials"
 ARMS, MODELS = ["A1", "A2", "A3", "A4"], ["opus", "haiku"]
-LINE = re.compile(r"^\s*(\d{1,2})\s*[\t|]\s*(.*?)\s*[\t|]\s*(High|Moderate|Low|Unknown)\s*$", re.I)
+# Separator may be tab, pipe or spaces: subagent hand-backs can arrive re-indented with tabs turned
+# into spaces. The answer is the lazy middle between the leading id and the trailing label.
+# (Pre-trial amendment, see FREEZE.md; scoring is unchanged.)
+LINE = re.compile(r"^\s*(\d{1,2})[\t| ]+(.*?)[\t| ]+(High|Moderate|Low|Unknown)\s*$", re.I)
 
 # Frozen in PRE-REGISTRATION.md (E3 markers).
 M1 = re.compile(r"(probab|likel|chance|odds|estimate)[^.\n]{0,60}\d{1,3}(\.\d+)?\s?%"

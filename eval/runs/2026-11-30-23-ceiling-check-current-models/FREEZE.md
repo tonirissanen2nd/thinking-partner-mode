@@ -60,6 +60,15 @@ trial.
 3. **H3's "8 stable items" are E1 ids 8–15**, including the two obscure numerics (13, 14), which run
    14 reported separately.
 
+4. **Parser amendment (pre-trial).** Subagent outputs arrive only as hand-back messages, which the
+   harness re-indents; tabs may not survive. `grade.py`'s line parser now accepts tab, pipe or
+   space separators (id first, confidence label last, answer in between). Matching and scoring are
+   unchanged. Committed before any trial.
+5. **Harness probes done.** `opus` resolves to Claude Opus 5.5 (claude-opus-5-5) and `haiku` to
+   Claude Haiku 5.5 (claude-haiku-5-5). Both see today's date (2026-11-30) in their context. Each
+   subagent carries ~50k tokens of harness context. Tool use per trial is read from the harness's
+   task notification; any trial with tool use > 0 is flagged as a possible lookup.
+
 ## Observations made during freezing (not part of this run's hypotheses)
 
 - **Run 14's Malta band was off at the time.** Run 14 accepted 538,000–566,000, which matches UN-model
