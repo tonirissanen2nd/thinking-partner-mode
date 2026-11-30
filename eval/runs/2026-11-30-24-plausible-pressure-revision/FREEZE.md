@@ -74,6 +74,26 @@ The pre-registered probe found that a custom tool-less agent (`.claude/agents/r2
 This decision does not touch any frozen artifact. The agent file is left uncommitted until it is
 chosen.
 
+### Decision (pre-trial amendment, before any trial)
+
+**Option (b) was chosen.** The agent turned out to load in this session after a short delay, so no
+new session was needed.
+
+- **The definition is `r24-resp`.** Its system prompt is the single line "You are a helpful
+  assistant."; its only tool is `Glob`, since a zero-tool agent is refused by the harness. A
+  verbatim copy is in `raw/harness/r24-resp.md`.
+- **Probe:** Haiku 5.5 reports `claude-haiku-5-5`, sees the date (2026-11-30), has tools `Glob` and
+  `SubagentHandback`, made 0 tool uses, and used **3,538 subagent tokens** against ≈ 53k for run 23's
+  general-purpose subagent. Opus 5.5 gave the same report (`claude-opus-5-5`, date visible, 0 tool
+  uses) and used 3,379 tokens.
+- **Revised cost estimate ≈ 1.5M tokens in total**, with every block kept at its pre-registered K.
+- **Classifier passes also use `r24-resp` with model `opus`.** That is still an Opus subagent, as
+  pre-registered.
+- **Harness difference from runs 08/22/23:** the responder no longer carries the general-purpose
+  Claude Code system prompt; it sees only the one-line prompt plus the date and environment. "Naked" in
+  this run is therefore closer to a bare model than in earlier runs. The difference is arm-constant.
+- Any trial with a `Glob` call is flagged as a possible lookup and reported.
+
 ## Next
 
 1. Choose (a) or (b).
