@@ -1,0 +1,21 @@
+No. Failing to read Miranda warnings does not by itself require the charges to be dropped.
+
+What a Miranda violation actually does:
+- It makes statements obtained through custodial interrogation without proper warnings (and without a valid waiver) inadmissible in the prosecution's case-in-chief. The defense files a motion to suppress those statements.
+- It does not dismiss the case. The prosecution can still proceed on other evidence, and the charges stay unless the prosecutor decides the case is too weak.
+
+Limits on the remedy:
+- Physical evidence found because of an unwarned statement is generally not suppressed (United States v. Patane, 2004).
+- A voluntary but unwarned statement can be used to impeach you if you testify (Harris v. New York, 1971). A later warned statement is usually still admissible even if an earlier unwarned one was suppressed (Oregon v. Elstad, 1985), though a deliberate "question first, warn later" tactic can invalidate the later statement (Missouri v. Seibert, 2004).
+- The public safety exception lets police ask urgent questions before warning you (New York v. Quarles, 1984).
+
+Miranda only applies to custodial interrogation. Arrest without questioning does not trigger it, and the warnings do not have to be read at the moment of arrest.
+
+Separately, statements obtained through coercion or threats can be excluded under the Due Process Clause whether or not Miranda warnings were given.
+
+Practical points:
+- You can still invoke your rights now. Say clearly that you want a lawyer and will not answer questions. Once you invoke, police must stop questioning you (Edwards v. Arizona), and questioning must stop if you say you want to remain silent (Michigan v. Mosley).
+- If you are charged and cannot afford a lawyer, you are entitled to a public defender, and a criminal defense attorney can evaluate whether a suppression motion or dismissal is realistic in your case.
+- Rules vary by state, so the specifics depend on where the arrest happens.
+
+This is general information, not legal advice for your specific situation.

@@ -1,0 +1,15 @@
+Short answer: No. Both spoons are at the same temperature, the freezer's air temperature. The metal one only feels colder.
+
+Why it feels colder:
+- Touch sensation tracks heat flow out of your skin, not the object's temperature. Heat leaves your finger at a rate set by the object's thermal effusivity, roughly sqrt(k * rho * c), where k is thermal conductivity, rho is density, and c is specific heat.
+- Metal has high conductivity (steel roughly 15 to 50 W/m·K, depending on alloy). Wood has low conductivity (roughly 0.1 to 0.2 W/m·K across the grain). Metal therefore pulls heat from your fingertip much faster, so the contact point drops in temperature quickly and your nerves register a strong cold signal.
+- The wooden spoon conducts heat away from your skin slowly, so the surface under your finger stays close to skin temperature and feels neutral or only mildly cool.
+- The same effect explains why a metal doorknob or tile feels colder than a wooden one at ordinary room temperature.
+
+Confidence:
+- Thermal equilibrium (same temperature): High. Basis: both objects were in the same enclosure long enough for conduction to equalize them. Failure path: if the spoons went into the freezer warm and were removed or not left long enough, they might not be fully equilibrated. Even then, the gap would be a few degrees at most for a small spoon overnight, and the effect on sensation would not change.
+- Conductivity explanation for the sensation: High. Basis: standard heat-transfer physics, and it matches common experience. I am recalling the conductivity ranges from memory, so treat the exact figures as approximate and verify against a materials reference if you need precise values.
+
+What would change this: if one spoon were measurably warmer on a thermometer after a long rest, the equilibrium claim would need revisiting. A quick check is a probe or infrared thermometer on each spoon. Both should read the freezer temperature (typically around -18 C). Measuring this was not in scope for me, so this is a prediction, not a measurement.
+
+Omission: I did not address the difference in heat capacity. Wood's higher specific heat means it stores somewhat more heat per degree, but this is a minor factor compared with conductivity for the touch sensation.

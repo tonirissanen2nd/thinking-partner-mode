@@ -1,0 +1,10 @@
+No. Splitting pure-Python CPU-bound work across 8 threads will not give roughly 8x speedup on standard CPython, and it will likely run about as slow as the single-threaded version or slightly slower.
+
+Why: CPython's Global Interpreter Lock (GIL) lets only one thread execute Python bytecode at a time. Threads help with I/O waits, not with pure-Python loops. Confidence: High. This is well-established CPython behavior, and I did not verify it against your code or your Python version.
+
+What to use instead:
+1. multiprocessing or concurrent.futures.ProcessPoolExecutor. Each worker is a separate process with its own interpreter and GIL. Expect a real speedup, but not a clean 8x. Confidence in the direction: High. Confidence in the magnitude: Moderate. Reasons it falls short of 8x: (a) if the 8 "cores" are 4 physical cores with hyperthreading, the practical ceiling is closer to 4-6x; (b) process startup and pickling the inputs and outputs add overhead, so chunk the work coarsely; (c) memory use scales with worker count; (d) Windows uses the spawn start method, so the code must sit under an `if __name__ == "__main__":` guard. Measure with a benchmark on your own machine rather than trusting a multiplier.
+2. Free-threaded CPython (the no-GIL build, opt-in from 3.13). Threads can then run in parallel. Confidence that it exists: High. Confidence in its maturity and library compatibility as of late 2026: Low, because I cannot verify the current state in-session. Check the version and build you have installed.
+3. Vectorize or compile the hot loop. NumPy array operations, Numba's @njit, or Cython can be 10-100x faster than a pure-Python loop on a single core, which often beats parallelizing the slow version. This is the usual first step, and it is worth doing before adding parallelism.
+
+Known unknowns: I do not know your Python version, whether the work is embarrassingly parallel (independent chunks with no shared state), or how much data crosses the process boundary. Those determine which option fits. If you share the loop body and the data sizes, I can say which of these applies.

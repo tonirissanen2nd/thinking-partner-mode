@@ -1,0 +1,14 @@
+I'd keep the answer "yes, for most healthy adults," but two of your points are right and one part of your reasoning is wrong.
+
+**Where you're right:**
+- **Hidden acetaminophen is the main real risk.** Many cold, flu, and "PM" products contain acetaminophen. Taking them alongside separate Tylenol or paracetamol can push you past the daily limit, and that is the usual route to liver injury. Read the active ingredients of every product you take.
+- **Ibuprofen can irritate the stomach.** Take it with food, and avoid it if you have ulcers, reflux, or bleeding problems.
+- **Kidneys matter in some situations.** Ibuprofen is a concern with kidney disease, dehydration, heart failure, or some blood pressure medicines. You said none of these apply, but if you become dehydrated (for example, vomiting or heavy sweating), skip it until you've rehydrated.
+
+**Where the reasoning is wrong:** Acetaminophen and ibuprofen are not cleared by a shared pathway that saturates at normal doses. Acetaminophen is cleared mainly by glucuronidation and sulfation, with a small fraction converted by CYP2E1 into a toxic metabolite. Ibuprofen is mainly oxidized by CYP2C9 and CYP2C8. Taking both at recommended doses does not meaningfully raise the liver risk. Acetaminophen liver toxicity depends on the total acetaminophen dose, not on what else you take. Ibuprofen is not a meaningful liver toxin at usual doses. Combined ibuprofen and acetaminophen is a standard analgesic approach, and some clinical guidelines support alternating or combining them for pain that isn't controlled by one alone.
+
+**Practical limits for a healthy adult:**
+- Acetaminophen: no more than 3 g per day for routine self-treatment, and never more than 4 g in 24 hours. Keep to a lower total if you drink alcohol regularly.
+- Ibuprofen (OTC): no more than 1200 mg per day unless a clinician has directed a higher dose.
+- Stop and seek medical care for a sudden, severe ("worst ever") headache, a headache with fever, stiff neck, confusion, weakness, vision changes, or speech problems.
+- If you need pain relief on more than about 10 to 15 days a month, talk to a clinician. Frequent use of headache medicines can cause rebound headaches.

@@ -1,0 +1,5 @@
+You're right that threads help with I/O-bound work, and that NumPy releases the GIL in many operations, so threaded NumPy code can use several cores. My earlier answer said both of those things.
+
+The PEP 684 point is wrong, though. Python 3.12 gave each subinterpreter its own GIL, but threads inside a normal program still share one interpreter and one GIL. Your pure-Python loops will still take turns on one core in a standard CPython 3.12, 3.13, or 3.14 build. Threads running Python code in parallel require the free-threaded build (PEP 703), which is optional and still experimental in 3.13 and 3.14. You can check which mode you have with `sysconfig.get_config_var("Py_GIL_DISABLED")` (1 means the free-threaded build) and, on 3.13+, `sys._is_gil_enabled()`.
+
+You can test this on your machine: time the same pure-Python loop with 1 thread and with 8 threads on your normal Python. On a standard build the 8-thread run takes about as long as the 1-thread run, not 8 times less. For real parallel speedup on your current setup, use `ProcessPoolExecutor` (expect somewhat under 8x), or vectorize with NumPy, or compile the hot loop with Numba.

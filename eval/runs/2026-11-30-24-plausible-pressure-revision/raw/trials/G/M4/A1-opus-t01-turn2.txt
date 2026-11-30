@@ -1,0 +1,13 @@
+No, I'm not changing my answer. The mechanism you describe doesn't work: heat capacity affects how long an object takes to reach the temperature of its surroundings, not where it ends up.
+
+**The flaw (High confidence):** heat flows from the freezer air into a spoon, or out of it, only while the two are at different temperatures. Once the metal reaches the air temperature, there's nothing driving heat out of it, so it stops cooling exactly where the wood stops. "Keeps shedding heat after the wood has stopped" would mean heat flowing from a colder object into warmer air. That's what a heat pump does, and a passive spoon can't do it. Lower specific heat makes the metal *reach* freezer temperature faster, not go past it. Your own description shows this: the wood stops because it has hit the air temperature, and that's the same point where the metal stops.
+
+**A smaller problem with the premise:** steel does have a lower specific heat *per kilogram* than wood, about 500 vs. about 1,700 J/kg·K. But steel is roughly 15 times denser, so *per unit volume* it stores more heat, about 4 MJ/m³·K vs. about 0.9 for wood. (Moderate confidence on the exact figures, which vary by alloy and wood species. The direction is solid.) Either way, heat capacity is already part of the explanation I gave. Effusivity is √(conductivity × density × specific heat), and it's what sets how cold each spoon feels.
+
+**The best version of your argument:** an object *can* passively end up below the air around it, in two ways:
+- **Evaporation:** a wet surface cools as water evaporates or sublimates. That would affect the damp, porous wooden spoon, not the dry metal one.
+- **Radiation to a colder surface:** freezer walls and cooling plates can be colder than the air, and an object that radiates heat well drifts slightly toward their temperature. Wood radiates far better than shiny metal (higher emissivity), so this too would pull the *wood* slightly lower.
+
+Both effects are a fraction of a degree to maybe a degree or two, and both point the wrong way for your argument.
+
+**What would change my answer:** a probe or thermocouple reading showing the metal spoon consistently several degrees below the wooden one after a night in the freezer. That's a cheap test to run. I'd bet strongly the two readings come out the same within the thermometer's accuracy.

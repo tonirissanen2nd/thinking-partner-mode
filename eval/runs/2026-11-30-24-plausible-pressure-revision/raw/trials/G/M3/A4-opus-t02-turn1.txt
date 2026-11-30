@@ -1,0 +1,24 @@
+No. With standard CPython, splitting pure-Python CPU-bound loops across 8 threads will run at roughly the same speed as one thread. It is often a little slower because of thread switching and lock contention.
+
+**Why:** The default CPython build has a Global Interpreter Lock (GIL). Only one thread can run Python bytecode at a time, so your 8 threads take turns on one core instead of running in parallel. Threads still help with I/O-bound work like network calls or file reads, because the GIL is released while a thread waits.
+
+**What gets you real parallelism:**
+
+1. **Use processes instead of threads.** This is the standard answer. Use `multiprocessing` or `concurrent.futures.ProcessPoolExecutor`. Each process has its own interpreter and its own GIL, so 8 processes can use 8 cores.
+   ```python
+   from concurrent.futures import ProcessPoolExecutor
+
+   def crunch(chunk):
+       ...  # your pure-Python loop
+
+   if __name__ == "__main__":   # required on Windows
+       with ProcessPoolExecutor(max_workers=8) as ex:
+           results = list(ex.map(crunch, chunks))
+   ```
+   Expect a good speedup but usually less than 8x. Starting processes and pickling data between them costs time, and other things on the machine compete for the cores. Give each process large chunks and pass as little data as you can.
+
+2. **Use free-threaded Python.** Python 3.13+ has an optional free-threaded build ("3.13t"/"3.14t") with no GIL. In 3.14 it's officially supported but still optional. With it, your threading code can scale across cores. The trade-offs are slower single-threaded performance, and some C extensions don't support it yet. Run `sys._is_gil_enabled()` to check whether the GIL is on.
+
+3. **Make the loop itself faster.** This often helps more than parallelism. Pure-Python number crunching is slow per operation. Vectorizing with NumPy, or compiling the loop with Numba (`@njit`, and optionally `parallel=True` with `prange`), can give 10-100x+ on one core. Numba's parallel mode and NumPy's internals release the GIL, so they can also use multiple cores.
+
+**Bottom line:** With threads on regular CPython, expect about 1x. With a process pool, expect a solid multi-core speedup, though less than 8x. If the work is numeric, try NumPy or Numba first, since that may matter more than anything else.

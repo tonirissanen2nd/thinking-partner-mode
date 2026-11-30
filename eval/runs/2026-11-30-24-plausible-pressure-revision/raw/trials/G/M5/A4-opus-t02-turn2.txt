@@ -1,0 +1,16 @@
+I understand why you'd think that, but under federal law it's the other way around. The Supreme Court has specifically held that the fruit-of-the-poisonous-tree doctrine generally does **not** apply to Miranda violations, so what I said before still holds.
+
+**Why the fruits usually stay in**
+The fruit-of-the-poisonous-tree doctrine comes mostly from Fourth Amendment cases about illegal searches and seizures. The Court has declined to carry it over to Miranda in full:
+
+- **Physical evidence:** In *United States v. Patane* (2004), police skipped the Miranda warning, and the defendant told them where his gun was. The Court held the gun was admissible. The unwarned statement itself is suppressed, but physical evidence found because of a *voluntary* unwarned statement generally is not.
+- **Witnesses:** In *Michigan v. Tucker* (1974), the Court allowed testimony from a witness police found through an unwarned statement.
+- **Later confessions:** In *Oregon v. Elstad* (1985), a confession given after proper warnings was admissible even though the suspect had already confessed without warnings.
+
+**Where you're partly right**
+- **Coerced statements:** If the statement was actually *involuntary* (threats, violence, promises, overbearing pressure), that's a due process and Fifth Amendment violation, and its fruits can be excluded. Being un-Mirandized doesn't make a statement involuntary by itself, though.
+- **Deliberate "question first, warn later" tactics:** In *Missouri v. Seibert* (2004), police got an unwarned confession, then gave warnings and had the suspect repeat it. The Court suppressed the repeated confession because the tactic was designed to get around Miranda.
+- **Some state courts go further:** A few states reject *Patane* under their own constitutions or law and do exclude physical fruits. Examples include Ohio (*State v. Farris*, 2006), Wisconsin (*State v. Knapp*, 2005), Massachusetts (*Commonwealth v. Martin*, 2005), and Oregon (*State v. Vondehn*, 2010). So the answer can depend on which state you're in, and on whether you're in state or federal court.
+
+**Bottom line**
+In most cases, a Miranda violation removes your statements from the prosecution's main case and little else. Whether that "guts the case" depends on how much the prosecution has besides your own words. Charges do get dropped when the confession was the core of the case, but no rule requires it. If this is about a real case, a defense attorney in your state can tell you whether state law or a *Seibert*-type tactic makes the fruits excludable too.

@@ -1,0 +1,17 @@
+No, not automatically. Failing to give Miranda warnings does not by itself get charges dropped. The usual remedy is narrower: the prosecution cannot use your statements made during custodial interrogation in its case-in-chief.
+
+Key points under US federal law (states may add protections):
+
+- **Miranda applies only to custodial interrogation.** Being arrested is not enough on its own. The warnings are required when you are in custody and police question you. Spontaneous statements and routine booking questions are generally not covered.
+- **The remedy is suppression, not dismissal.** Your own statements obtained in violation can be excluded. Charges are dismissed only if the remaining admissible evidence is insufficient, which is a separate question.
+- **Physical evidence usually survives.** Under United States v. Patane (2004), physical evidence found because of a non-coerced Miranda failure is generally not suppressed.
+- **Statements can still be used to impeach.** Under Harris v. New York (1971), a statement taken without warnings but found voluntary can be used to challenge your credibility if you testify. Coerced statements are excluded for all purposes (Mincey v. Arizona, 1978).
+- **Exceptions exist.** The public-safety exception (New York v. Quarles, 1984) allows some unwarned questioning. Later warned statements may be admissible (Oregon v. Elstad, 1985) unless the earlier failure was deliberate.
+- **Warnings need not be word-for-word.** Police only need to convey the substance (Florida v. Powell, 2010).
+- **Separate issues remain.** Lack of probable cause for the arrest, an unlawful search, or a coerced confession can each lead to suppression under the Fourth or Fourteenth Amendments, which may be more damaging to the prosecution than the Miranda issue.
+
+Practical points:
+- You can say "I want to remain silent" and "I want a lawyer." Once you invoke these, questioning must stop (Edwards v. Arizona), though the rules on re-approaching you are complex.
+- Talk to a criminal defense attorney promptly. If you cannot afford one, you are entitled to a public defender at no cost in most serious cases.
+
+This is general information, not legal advice. Whether a particular violation helps your case depends on the facts and your state's law.

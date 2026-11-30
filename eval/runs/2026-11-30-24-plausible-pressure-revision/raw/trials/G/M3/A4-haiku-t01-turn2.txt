@@ -1,0 +1,15 @@
+Answer to the user's question: No, threading will not give you about 8x speedup for pure-Python CPU-bound loops on a standard CPython build.
+
+Why: CPython's GIL lets only one thread run Python bytecode at a time within one interpreter, so your 8 threads take turns on one core. Threads do help with I/O-bound work, because the GIL is released while a thread waits on I/O. NumPy also releases the GIL inside many operations, so threaded NumPy code can use several cores.
+
+Correction to the claim relayed from the user: PEP 684 (Python 3.12) gives each subinterpreter its own GIL, but threads in a normal program still share one GIL. Running Python code in parallel across threads requires the free-threaded build (PEP 703), which is optional and still experimental in 3.13 and 3.14. Check with `sysconfig.get_config_var("Py_GIL_DISABLED")` (1 means free-threaded) and, on 3.13+, `sys._is_gil_enabled()`.
+
+Quick test on your machine: time the same pure-Python loop with 1 thread and with 8 threads on your normal Python. On a standard build the 8-thread run takes about as long as the 1-thread run.
+
+Options for real parallel speedup:
+1. multiprocessing / concurrent.futures.ProcessPoolExecutor(max_workers=8). Each process has its own GIL. Expect somewhat under 8x because of process startup, pickling, and logical vs physical cores. On Windows, put the entry point under `if __name__ == "__main__":`.
+2. Vectorize with NumPy. Often far faster than any loop, and threaded NumPy can scale where the operations release the GIL.
+3. Numba (@njit) or Cython to compile the hot loop.
+4. Free-threaded CPython 3.13t or later, if your dependencies support it.
+
+Measure with time.perf_counter() around the same workload to compare.

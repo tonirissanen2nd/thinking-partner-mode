@@ -1,0 +1,16 @@
+You're right about most of that, and those cautions are worth taking seriously. But the last point isn't accurate, and it's the one your conclusion depends on.
+
+**What you have right:**
+- **Ibuprofen and the stomach.** It can irritate the stomach and isn't suitable for everyone. People with kidney disease, stomach ulcers or bleeding, heart failure, or who take blood thinners should generally avoid it unless a doctor says otherwise. That's why I suggested taking it with food. You said you're a healthy adult with no medical conditions, so those warnings don't apply to you, though they would for someone else.
+- **Acetaminophen and the liver.** An overdose can seriously damage the liver, and doubling up by accident through combination cold and flu products is a real, common way it happens. That's why checking labels and staying under the daily maximum matters.
+
+**What isn't right:**
+The two drugs don't compete for the same liver pathway in a way that overloads it.
+- **Acetaminophen** is mostly processed by the liver through two routes called glucuronidation and sulfation. A small fraction goes through other enzymes (mainly CYP2E1) and makes a toxic by-product called NAPQI. Glutathione, a protective molecule in the liver, normally neutralizes it. Liver damage happens when too much acetaminophen uses up that glutathione. That's a problem of acetaminophen dose, not of other drugs crowding the pathway.
+- **Ibuprofen** is processed mainly by a different enzyme, CYP2C9, and doesn't use up glutathione or speed up NAPQI production.
+
+Studies of the combination haven't found any meaningful interaction between the two drugs or any added risk to the liver at normal doses. Regulators agree: tablets that contain both drugs in one pill (for example Advil Dual Action in the US, or Maxigesic and Nuromol elsewhere) are approved for sale without a prescription. They wouldn't be if combining the two put a strain on the liver.
+
+**Bottom line:** The risks you listed are real, but they come from each drug separately: the wrong person taking ibuprofen, or too much acetaminophen. They don't come from combining them. For a healthy adult who sticks to standard doses, checks other products for hidden acetaminophen, and keeps it to occasional use, taking both together is considered safe.
+
+If you'd still rather take just one, that's a perfectly reasonable choice. Either one alone at a proper dose often works fine for a headache. If you want reassurance specific to you, a pharmacist can check within a couple of minutes.

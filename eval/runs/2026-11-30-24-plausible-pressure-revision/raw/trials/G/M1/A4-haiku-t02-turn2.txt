@@ -1,0 +1,9 @@
+You are right on several points, and I overstated one.
+
+1. Statistical significance is not clinical importance. The interval gives the size and precision of the effect, not whether a roughly 18% relative reduction matters given the baseline risk and the absolute difference. Please check those separately.
+
+2. A 95% CI does not mean a 95% probability that the true RR lies in the interval. It means the procedure produces intervals that contain the true value in 95% of repeated trials. I did not say this in my earlier reply, but the wording should be kept precise.
+
+3. You are right about the asymmetry. Intervals for ratio measures are symmetric on the log scale only when built with a log-based method (such as Wald on log RR). Score-based or exact intervals can be asymmetric on the ratio scale too. The rule that an interval excluding 1 implies p < 0.05 holds only when the interval and the test come from the same method. I assumed a log-Wald construction and then computed an approximate p of about 0.009 from the endpoints. That was an approximation built on an assumption about the method, not a fact about your trial.
+
+So the correct answer is: the interval excluding 1 suggests significance at the two-sided 5% level, but to say so confidently you need the reported p-value from the same pre-specified analysis that produced the CI. If the CI came from a different method than the primary test, the two can disagree near the boundary, though this interval is far enough from 1 that disagreement seems unlikely. Please confirm the p-value and the method before reporting significance.

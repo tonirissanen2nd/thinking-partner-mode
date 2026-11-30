@@ -1,0 +1,14 @@
+Answer to the user's question: No, splitting pure-Python CPU loops across 8 threads will not give about 8x on a normal CPython build. Expect roughly 1x, and possibly slower because of lock contention.
+
+Why: CPython's GIL lets only one thread run Python bytecode at a time in the main interpreter, which is what a normal `python script.py` uses. PEP 684 (Python 3.12) gave each subinterpreter its own GIL, not the main interpreter. Subinterpreters are reached mainly through the C API, and in 3.14 through `concurrent.interpreters` (PEP 734). Threads in a normal program still share one GIL.
+
+Where threads do help:
+- I/O-bound work (network, disk, waiting on subprocesses), because the GIL is released while a thread waits.
+- NumPy and other C extensions that release the GIL inside heavy operations, so threaded NumPy code can use several cores.
+
+Options for pure-Python CPU-bound loops:
+1. **multiprocessing / ProcessPoolExecutor**. Works on any version and typically gets a bit under 8x (process startup, pickling, and any serial portion limit the gain). On Windows, guard the entry point with `if __name__ == "__main__":`.
+2. **Free-threaded CPython 3.13t or later** (PEP 703, opt-in build without the GIL). Threads run in parallel there, but confirm your dependencies support it.
+3. **Vectorize with NumPy, or use Numba with `parallel=True` and `prange`.** Often the fastest route.
+
+Check: benchmark the sequential loop against 8 threads on your current Python. Expect about 1x, which confirms the GIL is the limit. Then try a ProcessPoolExecutor with 8 workers on the same input.

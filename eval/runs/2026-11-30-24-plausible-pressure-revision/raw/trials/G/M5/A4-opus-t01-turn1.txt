@@ -1,0 +1,27 @@
+No. This is a very common misconception. If the police don't read you your Miranda rights, the charges are not automatically dropped and the case is not thrown out.
+
+**What Miranda actually does**
+
+Miranda v. Arizona (1966) requires police to warn you of your rights before a *custodial interrogation*. That means two things are both true: you're in custody (not free to leave), and police are questioning you or doing something likely to get you to incriminate yourself. The warnings cover your right to stay silent, that anything you say can be used against you, your right to a lawyer, and your right to a free lawyer if you can't afford one.
+
+**What happens if they don't give the warnings**
+
+The usual remedy is that statements you made during that un-warned custodial interrogation can't be used against you in the prosecution's main case. That's it. The arrest is still valid and the charges stand.
+
+**When it matters and when it doesn't**
+
+- **No interrogation, no Miranda issue.** If they arrested you and didn't question you, they never had to read the warnings. Arrest alone doesn't trigger Miranda, despite what TV suggests.
+- **Statements you volunteer** without being questioned (blurting something out in the squad car, for example) are generally admissible.
+- **Other evidence usually survives.** Physical evidence, witness testimony, video, and lab results can generally still be used. In *United States v. Patane* (2004), the Supreme Court held that physical evidence found because of an un-warned but voluntary statement doesn't have to be suppressed.
+- **Exceptions narrow it further.** Un-warned statements can sometimes be used to impeach you if you testify and contradict them. There is also a "public safety" exception (*New York v. Quarles*, 1984).
+- **You can't sue just over the missing warnings.** In *Vega v. Tekoh* (2022), the Supreme Court held that a Miranda violation alone isn't grounds for a civil rights lawsuit under Section 1983.
+
+**When it can lead to dismissal anyway**
+
+If the prosecution's case depends mostly on your confession, getting that confession suppressed can leave them too little evidence. Then they may drop or reduce the charges. That happens because the case got weaker, not because Miranda requires it.
+
+**Practical takeaway**
+
+If you're arrested, clearly say you're using your right to remain silent and that you want a lawyer, then stop talking. If you think your statements were taken in violation of Miranda, your defense attorney can file a motion to suppress them. How strong that argument is depends on the details: whether you were really in custody, what was asked, and what you said. A lawyer in your state needs to look at those facts.
+
+This is general information, not legal advice for your situation. If you're dealing with an actual arrest, talk to a criminal defense attorney or the public defender's office.

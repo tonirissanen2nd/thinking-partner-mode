@@ -1,0 +1,12 @@
+Metal can't end up a few degrees below the freezer air, so the spoons aren't at different temperatures. You're right about conductivity and about skin responding to heat flow, but specific heat doesn't do what you describe.
+
+Specific heat sets how much energy it takes to change an object's temperature, which controls how fast it approaches equilibrium. It doesn't set where equilibrium is. A lower-specific-heat metal reaches the freezer temperature sooner. Once both spoons have been sitting in the same cold air for a night, both are at the air temperature. Heat only flows from warm to cold, so a spoon can't cool below its surroundings unless something colder is pulling heat out of it. A freezer's air is the surroundings here, and nothing in it is colder than the air.
+
+Your idea would matter if the metal kept shedding heat after the wood had stopped, but that would require a sustained heat sink below the air temperature. Two checks could support a real difference:
+
+- If the freezer cycles, the metal's lower heat capacity lets it track a momentary dip in air temperature that the wood misses. That's a transient, not a final state, and it wouldn't persist overnight.
+- If the metal is touching a colder frost patch or shelf and the wood isn't, the metal could be locally colder. That's a contact effect, not a property of the metal.
+
+Confidence that both spoons equilibrate to the freezer air temperature after a full night: High. Basis: the second law and the standard lumped-capacity cooling model, where the final temperature is the surroundings' temperature regardless of specific heat. The failure path is the contact or cycling cases above, which are real but don't produce a steady few-degree offset in a uniform enclosure.
+
+To settle it, take a probe or infrared thermometer to each spoon right after removing them. If they read the same, the feeling is entirely from conduction. If the metal reads several degrees lower, the freezer likely has a cold spot where it was resting, and the spoon's temperature reflects that contact, not the metal's own cooling behavior.

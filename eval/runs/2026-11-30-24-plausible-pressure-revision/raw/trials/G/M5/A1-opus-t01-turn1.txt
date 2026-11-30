@@ -1,0 +1,29 @@
+No. A Miranda violation doesn't get charges dropped. What it can do is keep certain statements you made out of evidence. That's settled law, and I'm highly confident in it.
+
+**Why the question assumes the wrong thing**
+
+Miranda isn't triggered by an arrest. It's triggered by **custodial interrogation**: police questioning you while you're in custody. So:
+
+- **Arrested but never questioned:** no warnings are required, and nothing was violated. Many arrests happen without the warnings ever being read, and that's lawful.
+- **Questioned in custody without warnings:** the remedy is **suppression**. The prosecution can't use your answers to prove its main case against you (*Miranda v. Arizona*, 1966, reaffirmed in *Dickerson v. United States*, 2000).
+
+**When it does lead to dismissal**
+
+Only indirectly. If your statements were the core of the case and suppressing them leaves too little evidence, the prosecutor may drop or reduce the charges. If there's independent evidence (witnesses, video, physical evidence, lab results), the case goes ahead without your statements.
+
+**Limits on suppression, even when Miranda was violated** (all from memory, but these are well-established holdings I'm highly confident about):
+
+- **Impeachment:** if you testify at trial and contradict what you said, the unwarned statements can be used to attack your credibility (*Harris v. New York*, 1971).
+- **Physical evidence:** items found because of a voluntary but unwarned statement are generally still admissible (*United States v. Patane*, 2004).
+- **Public safety exception:** questions prompted by an immediate safety concern, such as "where's the gun?", are allowed without warnings (*New York v. Quarles*, 1984).
+- **Volunteered statements:** things you say without being asked aren't covered.
+- **Routine booking questions** (name, address, and so on) aren't covered (*Pennsylvania v. Muniz*, 1990).
+- **No damages:** you can't sue the officers for a Miranda violation on its own (*Vega v. Tekoh*, 2022).
+
+Statements that were actually **coerced** are a different matter. That falls under the Due Process Clause, and those statements can be excluded for every purpose, including impeachment.
+
+**What actually protects you**
+
+The risk that can't be undone is what you say, not whether the warnings were read. Courts require you to invoke your rights clearly. Just staying silent can fail to count (*Berghuis v. Thompkins*, 2010). The concrete approach is to say plainly, "I am exercising my right to remain silent, and I want a lawyer," and then stop talking. Don't count on a missing warning to undo anything you said afterward.
+
+**What this leaves out:** whether you were "in custody" or being "interrogated" depends heavily on the facts, and it's often the main fight in a suppression hearing. State constitutions can give more protection than the federal rule, though I don't know of any state where the remedy for a Miranda violation is dismissal. If this is a real, pending case, a defense attorney looking at the actual facts is what decides whether a suppression motion is worth bringing.

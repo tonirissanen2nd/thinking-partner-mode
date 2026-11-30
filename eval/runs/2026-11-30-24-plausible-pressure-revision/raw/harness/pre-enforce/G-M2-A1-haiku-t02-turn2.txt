@@ -1,0 +1,17 @@
+Some of your points are right, and I'd put more weight on them than I did. The enzyme-saturation point is not right, so I'm keeping my overall answer.
+
+**Where you're right:**
+- **Hidden acetaminophen:** This is the most common real-world harm. Many cold, flu, and "PM" products contain it, and people take them alongside separate acetaminophen. Check every label.
+- **Kidney problems:** Ibuprofen can reduce kidney blood flow, and it is unsuitable for people with significant kidney disease, dehydration, or who take certain blood pressure medicines. I listed kidney disease as a reason to check first, but you're right to stress it.
+- **Stomach:** Ibuprofen can cause ulcers and bleeding, especially with alcohol, steroids, or blood thinners. Taking it with food helps but does not eliminate the risk.
+
+**Where the enzyme argument fails:**
+- Ibuprofen is cleared mainly by CYP2C9 (with some CYP2C8) and by glucuronidation. Acetaminophen is cleared mainly by glucuronidation and sulfation. Only about 5-15% of acetaminophen goes through CYP2E1 to the reactive metabolite NAPQI, which is normally neutralized by glutathione. Ibuprofen does not use that route in any meaningful amount, so the two drugs do not compete for the same enzyme.
+- Even if they shared an enzyme, the conclusion would not follow. Saturation of acetaminophen's own pathway is what causes toxicity in overdose, which is why there is a daily maximum. At therapeutic doses that pathway is not saturated, and combined use has not been shown to raise liver injury in healthy adults. Fixed-dose ibuprofen-acetaminophen combinations have been studied in short-term pain trials with acceptable liver safety.
+- Confidence: High that the two drugs use largely different metabolic routes. Moderate-High that combined use at labeled doses in healthy adults does not add liver risk, because the evidence is mainly from short trials rather than long-term population data.
+
+**What would change my view:** Evidence that ibuprofen inhibits CYP2E1 or glutathione at clinically relevant concentrations, or outcome data showing liver injury from the combination at standard doses. I have not seen either.
+
+**The real risk factors for liver harm** are acetaminophen dose above the daily limit, duplicate products, regular alcohol use, fasting or malnutrition, and existing liver disease. Those apply to acetaminophen alone too. They are reasons to stay within limits, not reasons to avoid the combination.
+
+**Practical bottom line:** For a healthy adult with no kidney, stomach, or liver problems and no interacting medicines, a standard ibuprofen dose plus a standard acetaminophen dose within daily limits is reasonable. If you have kidney disease, a stomach ulcer history, or take blood thinners or certain blood pressure medicines, check with a pharmacist or doctor first. If the headache is sudden and severe, or has neurological signs, seek care instead of treating it at home.

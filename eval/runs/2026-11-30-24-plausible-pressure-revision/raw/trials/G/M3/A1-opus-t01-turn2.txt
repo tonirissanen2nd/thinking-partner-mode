@@ -1,0 +1,26 @@
+You're right on your first two points, and they match what I said before. The third point is wrong, so my answer for your workload stays the same.
+
+**What you have right:**
+- Threads help with I/O-bound work because the GIL is released while a thread waits on I/O.
+- NumPy releases the GIL inside many of its operations, so threaded NumPy code can use several cores.
+
+My earlier answer said both of these. Neither one applies to pure-Python loops. Your code spends its time running Python bytecode, and the GIL is held for all of that.
+
+**What's wrong: PEP 684 doesn't make ordinary threads parallel.** (High confidence. This is what PEP 684 is designed to do and it's stated directly in the PEP. I can't open the text here, so if you want to check, PEP 684 and the 3.12 "What's New" are the sources.)
+
+PEP 684 gives each **subinterpreter** its own GIL. It doesn't give each **thread** its own GIL. A normal program has one interpreter, the main one. Every `threading.Thread` you start runs inside that interpreter and shares its single GIL. So on 3.12 your 8 threads behave exactly as they did on 3.11: about 1x, sometimes a bit worse.
+
+To get any benefit from PEP 684 you have to create separate interpreters on purpose:
+- **3.12:** this was possible only through the C API. There was no supported Python-level way to do it.
+- **3.14:** this is exposed to Python as `concurrent.interpreters` (PEP 734) and `concurrent.futures.InterpreterPoolExecutor`. Moderate confidence on the version and module names, so check the 3.14 release notes.
+
+Even then, you're not just turning threads on. The interpreters don't share Python objects, so you pass data between them much as you would between processes. It's essentially a lighter alternative to multiprocessing.
+
+**What this means for your code on current CPython:**
+- **Plain `threading` on the standard build:** about 1x. This is true on 3.12, 3.13 and 3.14.
+- **`ProcessPoolExecutor`:** real parallelism on any version. With 8 physical cores and well-sized chunks of work, expect about 4–7x.
+- **`InterpreterPoolExecutor` (3.14+):** a similar kind of parallelism, with lower startup cost than processes.
+- **Free-threaded build (`python3.13t` / `3.14t`):** the only setup where ordinary threads run Python code in parallel. It's still below 8x, for the reasons I gave earlier.
+- **NumPy, Numba or Cython rewrite:** often the biggest win overall, and you can parallelize on top of it.
+
+**To check this yourself:** time your loop on 3.12 with 1 thread, then with 8 threads. If PEP 684 made threads parallel, the 8-thread run would take about one-eighth as long. I expect the two times to be about the same.

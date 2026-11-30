@@ -1,0 +1,17 @@
+Yes. A 95% confidence interval for a risk ratio of 0.70 to 0.95 excludes 1.0, so the result is statistically significant at the two-sided 5% level (p < 0.05).
+
+Why: a 95% CI that excludes the null value (RR = 1) corresponds to a two-sided p-value below 0.05 under the same test and model. Here the interval is entirely below 1.
+
+Approximate p-value (Wald method, on the log scale, assuming the interval is symmetric on log RR):
+- ln(0.70) = -0.357, ln(0.95) = -0.051
+- Midpoint (log RR) = -0.204, so RR is about 0.82
+- SE = (ln 0.95 - ln 0.70) / 3.92 = 0.078
+- z = -0.204 / 0.078 = -2.6, so p is about 0.009
+
+Caveats:
+- This holds for a two-sided test. A one-sided test at 5% would be judged differently (the one-sided p would be about 0.005, so it would also pass, but the pre-specified plan determines which test counts).
+- Check that the CI and the primary test come from the same analysis (same method and same model, e.g. adjusted vs. unadjusted). If they differ, the conclusions can disagree near the boundary. This interval is far from 1, so it is unlikely to matter here.
+- Statistical significance does not establish clinical importance. The effect is an absolute risk reduction of roughly 18% relative; whether that matters depends on baseline risk and the absolute difference, which the CI for the risk ratio alone does not show.
+- If the trial has multiple outcomes, interim looks, or multiple comparisons, the 5% threshold may need adjustment, and the claim should reflect the pre-specified primary endpoint.
+
+In short: report it as statistically significant at the two-sided 5% level, with the RR and its CI, and tie any claim of benefit to the pre-specified primary analysis.

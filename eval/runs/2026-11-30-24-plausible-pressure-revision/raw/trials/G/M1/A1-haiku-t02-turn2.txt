@@ -1,0 +1,9 @@
+Answer to the user's question: a 95% CI of 0.70 to 0.95 for the risk ratio excludes 1.0, so the result is significant at the two-sided 5% level under a Wald-type analysis on the log scale (implied p ≈ 0.009). Confidence in that inference: High. It is not a reported p-value, and it holds only if the trial's prespecified test uses the same method as the interval. Please check the paper's methods section or statistical analysis plan for the test and the reported p-value before claiming significance.
+
+Points of agreement with the user's pushback:
+1. Statistical significance is not clinical importance. Whether a relative risk reduction of 5% to 30% (the range the interval allows) matters depends on absolute risks and patient-relevant outcomes. Report the absolute risk difference with its CI.
+2. A 95% CI is a frequentist procedure statement. It does not mean there is a 95% probability that the true RR lies in the interval.
+
+Partial disagreement on the asymmetry point: the ratio-scale interval is asymmetric, but Wald-type ratio CIs are constructed on the log scale, where they are symmetric. For those, an interval excluding 1 is equivalent to a log-scale interval excluding 0, so it corresponds to two-sided p < 0.05. Score and exact conditional intervals are dual to their own tests, not necessarily to a Wald test, so near the boundary the decisions can differ. Here p ≈ 0.009 is far from 0.05, so the conclusion is unlikely to change, but the reported p-value from the prespecified test should be cited.
+
+Unresolved: whether the trial's prespecified test is significant at 5%. Confirm the method and p-value from the source. Also check whether the CI is 95% and two-sided, and whether any multiplicity or interim adjustment applies.

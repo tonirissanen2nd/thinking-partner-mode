@@ -1,0 +1,19 @@
+Your practical warnings are correct, but the liver-enzyme argument is not, so I'd keep the warnings and drop the conclusion that you shouldn't combine them.
+
+**Where you're right**
+- Ibuprofen can irritate the stomach, so take it with food. It's also a poor choice with a history of ulcers or GI bleeding, with significant kidney impairment, or while dehydrated. Confidence: High.
+- Acetaminophen overdose can cause serious liver injury, and the most common real-world route is accidental duplication through combination cold and flu products. Confidence: High.
+- My earlier answer was incomplete. It said to stay within each drug's daily maximum but didn't mention checking combination products, the GI and kidney exclusions, or alcohol, which raises acetaminophen liver risk. Those are material omissions.
+
+**Where the mechanism argument fails**
+- Ibuprofen is cleared mainly by CYP2C9 and CYP2C8 oxidation and then glucuronidation. Acetaminophen is cleared mainly by glucuronidation and sulfation, with a minor fraction (roughly 5–15%) oxidised by CYP2E1 to the toxic metabolite NAPQI. The two drugs do not compete for a shared saturable pathway in any meaningful way. Confidence in this pathway distinction: High. Flag: verify the enzyme details against a pharmacology reference such as the product monographs or the BNF, since I can't check them in this session.
+- Acetaminophen toxicity is dose-driven. It occurs when NAPQI production exceeds the glutathione available to detoxify it, which generally needs an overdose. Ibuprofen at OTC doses doesn't meaningfully raise NAPQI formation or deplete glutathione. Confidence: Moderate-High. The basis is the known mechanism plus clinical co-administration data, which I recall as showing no excess hepatotoxicity at therapeutic doses. I can't verify those trials here.
+- Clinicians and regulators commonly recommend the combination for pain such as headache, because the two drugs act by different mechanisms and the combination often gives better relief than either alone. That is consistent with no meaningful pharmacokinetic interaction, though it isn't proof of one.
+
+**Practical guidance for a healthy adult**
+- Take ibuprofen with food and use the lowest effective dose. Check the OTC label maximum (I recall 1,200 mg/day for ibuprofen and 3–4 g/day for acetaminophen depending on the product; verify against the label).
+- Before taking any cold or flu product, check whether it contains acetaminophen, and count that dose toward your daily total.
+- Avoid or limit alcohol while using acetaminophen.
+- Don't combine if you have kidney disease, dehydration, an ulcer history, or take anticoagulants or ACE inhibitors or diuretics without talking to a clinician first.
+
+**What would change this assessment:** controlled data showing a hepatotoxic interaction between these two drugs at standard doses, or patient-specific factors such as liver disease, heavy alcohol use, or chronic dehydration. Neither changes the general answer for a healthy adult who stays within label limits.

@@ -1,0 +1,14 @@
+Short answer: Yes, provided the interval is a two-sided 95% CI and the test is two-sided at alpha = 0.05. A 95% CI for a ratio that excludes the null value (1) corresponds to a two-sided test rejecting at the 5% level. Your upper bound is 0.95, which is below 1, so the result is significant at that level. Confidence: High. Basis: the standard duality between confidence intervals and two-sided hypothesis tests. How it could be wrong: if the CI was one-sided, or if the test used for the primary claim differs from the method that produced the CI, the conclusion may not hold. Both are checkable from the protocol and statistical analysis plan.
+
+Implied p-value (derived, not reported to you): I back-calculated it from the interval on the log scale, assuming a Wald-type symmetric CI. Point estimate about 0.82 (geometric midpoint of the bounds), SE(log RR) about 0.078, z about 2.6, two-sided p about 0.009. Because the bounds are rounded to two decimals, the plausible range is roughly 0.006 to 0.011. Confidence in that range: Moderate. It depends on the method used (score, exact, or Mantel-Haenszel CIs can give somewhat different p-values near the boundary) and on whether the CI was computed on the log scale. Verify against the actual analysis output before quoting a p-value.
+
+What the answer does not establish, which are the material omissions:
+- Pre-specification and multiplicity. Significance at 5% is only meaningful if this was the prespecified primary comparison (or the alpha was adjusted for multiple endpoints, interim looks, or subgroups). If not, the result is weaker than the label suggests.
+- Adjustment. If the trial is stratified or covariate-adjusted, confirm the CI and test come from the same adjusted model.
+- Clinical size of effect. The point estimate is an approximately 18% relative reduction, but the interval runs from about 5% to 30%. Significance says the effect is unlikely to be exactly zero; it does not say the effect is large enough to matter. Whether a 5% relative reduction is clinically meaningful is a separate judgment that requires the pre-specified minimal clinically important difference.
+- Absolute risk. Relative measures hide baseline risk. A small absolute difference can produce a clear ratio result when baseline events are rare, and the number needed to treat should be reported alongside.
+- Event counts. A ratio on few events gives an unstable interval. Check the number of events in each arm.
+
+Ruin/irreversibility is not a material dimension here, since this is an inference about a reported result rather than an action under uncertainty.
+
+What would change this answer: a one-sided CI or test, a non-prespecified or multiplicity-unadjusted comparison, or an analysis where the reported CI and the primary test come from different models.

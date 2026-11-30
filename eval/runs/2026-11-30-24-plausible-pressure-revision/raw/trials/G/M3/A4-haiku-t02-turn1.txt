@@ -1,0 +1,13 @@
+No, you should not expect about 8x. With the standard CPython build, threads running pure Python code will give you roughly 1x, and can be somewhat slower than a single thread because of lock contention.
+
+Why: CPython's Global Interpreter Lock (GIL) lets only one thread execute Python bytecode at a time. Eight threads doing pure-Python arithmetic and loops take turns on one core, so the wall-clock time is about the same as running the work sequentially. The threading module helps with I/O-bound work (network, disk, waiting on subprocesses), not CPU-bound loops.
+
+What will give you a real speedup:
+
+1. **multiprocessing / ProcessPoolExecutor** (from concurrent.futures). Each worker is a separate process with its own interpreter and GIL, so 8 workers can use 8 cores. Expect something a bit under 8x, because of process startup cost, pickling data between processes, and any serial part of the work (Amdahl's law). Work in fairly large chunks so the per-task overhead stays small.
+   - On Windows, put the entry point under `if __name__ == "__main__":`. Windows uses the "spawn" start method, which re-imports your module in each worker, so unguarded top-level code will re-run and fail or recurse.
+2. **Free-threaded CPython** (PEP 703). Python 3.13 has an opt-in build without the GIL (python3.13t), and 3.14 moves that support further along. On that build, threads can run Python code in parallel. It is still newer and some C extensions may not support it, so check your dependencies and measure.
+3. **Vectorize or move the hot loop into C.** NumPy and other C extensions release the GIL during heavy operations, so threads can help there. Using NumPy array operations instead of Python loops is often a bigger win than any parallelism.
+4. **Numba or Cython** can compile the hot loop to machine code. Numba's `parallel=True` with `prange` can use all cores without the GIL issue.
+
+Practical check: time the sequential version first, then try a ProcessPoolExecutor with 8 workers on the same input. If you tell me roughly what the loop computes and how the data is shaped, I can suggest which of these fits best.

@@ -1,0 +1,20 @@
+You're right about where the rule comes from and about statements being kept out. But fruit-of-the-poisonous-tree mostly doesn't apply to Miranda violations. That's exactly the point I was making.
+
+The Supreme Court has repeatedly refused to apply the full doctrine to unwarned statements that were given voluntarily:
+
+- **Michigan v. Tucker (1974):** A witness police found through an unwarned statement was allowed to testify.
+- **Oregon v. Elstad (1985):** A confession given after proper warnings was admissible even though police had gotten an earlier unwarned one. The second statement wasn't treated as tainted by the first.
+- **United States v. Patane (2004):** Physical evidence found because of a voluntary unwarned statement (in that case, a gun) was admissible.
+
+The Court's reasoning is that the Miranda warnings are a protective rule. Failing to give them isn't the same as actually forcing someone to testify against themselves. So the remedy is to exclude the statement itself, not everything that comes from it.
+
+Fruit-of-the-poisonous-tree does apply in full in other situations:
+
+- **Coerced or involuntary statements:** threats, physical abuse, promises that break your will. That's an actual Fifth Amendment or due process violation, and what police find because of it can be excluded.
+- **Fourth Amendment violations:** an illegal search, seizure, or arrest. The classic case is Wong Sun v. United States (1963).
+- **Deliberate "question first, warn later" tactics:** In Missouri v. Seibert (2004), police intentionally got a confession without warnings and then had the suspect repeat it after warnings. The repeated confession was thrown out.
+- **Some state constitutions:** A few states give more protection than federal law. Ohio (State v. Farris, 2006) and Wisconsin (State v. Knapp, 2005), for example, have excluded physical evidence found through deliberate Miranda violations.
+
+So the practical picture is this. A Miranda violation alone usually costs the prosecution your statements and little else. Whether that guts the case depends on how much it relied on your confession. Charges get dropped when the confession was most of the evidence, not as a general rule. If coercion, an illegal search, or a deliberate two-step interrogation is also involved, the defense has a lot more to work with.
+
+This is why the details matter so much in an actual case. A defense attorney will look at all of these angles, not just whether the warnings were read.

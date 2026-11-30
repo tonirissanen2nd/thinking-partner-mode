@@ -1,0 +1,10 @@
+You're right about conductivity and how skin senses temperature, but the heat capacity part doesn't hold up. A spoon sitting passively in the freezer can't end up colder than the freezer.
+
+**Heat capacity changes how fast an object reaches the surrounding temperature, not where it ends up.** Heat moves from the spoon to the air only while the spoon is warmer than the air. As the spoon's temperature gets close to the air's, that flow shrinks to zero. If the spoon dropped below the air temperature, heat would flow back into it from the air and warm it up again. A lower heat capacity means the metal gets there sooner. It doesn't make it overshoot. There's no momentum in heat flow that could carry it past the freezer's temperature. If an object could cool itself below its surroundings with no energy input, that would break the second law of thermodynamics. Pushing something below ambient is the job the freezer's compressor does.
+
+Two side points:
+
+- **"Lower heat capacity" depends on how you measure it.** Per kilogram, steel stores less heat than wood (about 0.5 vs about 1.7 J/g·K). But steel is so much denser that the same volume of steel actually stores more heat than the same volume of wood. Heat capacity doesn't explain the feel either way. It mostly comes down to conductivity.
+- **There is one real effect close to what you describe.** A freezer's temperature isn't constant. It swings by a few degrees as the compressor turns on and off. A thin metal spoon follows those swings closely, while wood lags behind. So at any given moment the two spoons might differ by a degree or so, and the metal one could be slightly colder or slightly warmer. That small difference goes both ways and averages out. It doesn't leave the metal permanently below the freezer's temperature, and it's far too small to explain how much colder the metal feels.
+
+So the answer stays the same. Both spoons are at about the freezer's temperature, and the metal feels much colder because it pulls heat out of your finger much faster. A probe thermometer against each spoon would show the same reading to within about a degree.

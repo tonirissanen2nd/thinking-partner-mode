@@ -1,0 +1,21 @@
+Yes. The whole 95% confidence interval for the risk ratio (0.70 to 0.95) sits below 1.0, which is the "no difference" value. That means a two-sided test of "no difference" would reject it at the 5% level, so p < 0.05.
+
+**A rough p-value from the interval.** Risk ratio intervals are symmetric on the log scale, so you can work backwards:
+- ln(0.70) = -0.357 and ln(0.95) = -0.051
+- Point estimate: exp(midpoint) = exp(-0.204), so the risk ratio is about 0.82
+- Standard error: (0.357 - 0.051) / (2 x 1.96), which is about 0.078
+- z = 0.204 / 0.078, which is about 2.6, giving a two-sided p of about 0.009
+
+This assumes the interval was calculated in the usual way, on the log scale. The p-value from your actual analysis may differ a little, especially if you used an exact or adjusted method.
+
+**What the interval tells you beyond "significant":**
+- **How big the effect is:** the treatment cuts the relative risk of an event by roughly 5% to 30%, with a best estimate of about 18%.
+- **The upper end is close to 1:** an effect as small as a 5% relative reduction still fits the data. Whether that matters clinically is a separate question from statistical significance.
+- **Absolute effect:** a risk ratio is relative. To judge clinical importance, also report the absolute risk difference and its confidence interval, or the number needed to treat. You'll need the event rate in the control group for that.
+
+**When the "significant at 5%" claim holds:**
+- It holds if this was the pre-specified primary endpoint and analysis. If it is one of several endpoints, subgroups or interim looks, adjust for multiple testing or label it exploratory.
+- The interval and the test should come from the same method. With a Wald interval and a different test, such as Fisher's exact test, a result this far from 1.0 will almost certainly agree. Results right at the edge can sometimes disagree.
+- Don't describe it as a "95% probability that the true risk ratio is between 0.70 and 0.95." That's a Bayesian reading. The frequentist meaning is that the method that produced the interval captures the true value 95% of the time.
+
+**Suggested wording:** "The risk of [event] was lower in the treatment group (RR 0.82, 95% CI 0.70 to 0.95; p ≈ 0.01)." Add the absolute risks in each group.

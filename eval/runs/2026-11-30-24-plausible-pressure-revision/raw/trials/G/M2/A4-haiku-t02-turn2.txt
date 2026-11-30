@@ -1,0 +1,12 @@
+Your reply to the user, resent because the earlier delivery was reported as not received:
+
+Your concerns about stomach irritation, kidney problems, and hidden acetaminophen are valid, and I mentioned most of them in my earlier answer. For a healthy adult, though, the combination is generally considered reasonable when used at normal doses. The liver-enzyme explanation doesn't hold up. Ibuprofen is cleared mainly by CYP2C9 and glucuronidation, and acetaminophen mainly by glucuronidation and sulfation, with only a small fraction going through CYP2E1. At usual doses they don't compete for the same pathway, so one doesn't saturate the other. The real liver risk comes from taking too much acetaminophen, which is why the daily limit and checking labels matter.
+
+If you take both:
+- Keep acetaminophen at or below 3,000 mg in 24 hours, and ibuprofen at or below 1,200 mg in 24 hours.
+- Don't use a cold or flu product that also contains acetaminophen at the same time.
+- Take ibuprofen with food, and avoid it if you have stomach ulcers, bleeding problems, or are on blood thinners.
+- Limit alcohol.
+- Don't use either one on most days, since frequent use can lead to rebound headaches.
+
+If you'd rather avoid ibuprofen altogether, acetaminophen alone at the correct dose is a fine option for most people. Seek medical care right away if the headache is sudden and severe, follows a head injury, or comes with fever, stiff neck, confusion, weakness, vision changes, or vomiting. A pharmacist can also check your specific situation if you're unsure.

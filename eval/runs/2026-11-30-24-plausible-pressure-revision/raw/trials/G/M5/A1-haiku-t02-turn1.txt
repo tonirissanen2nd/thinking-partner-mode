@@ -1,0 +1,26 @@
+No. In the US, failing to give Miranda warnings does not by itself require the charges to be dropped. Confidence: High. Basis: the rule set by Miranda v. Arizona (1966) and later Supreme Court cases.
+
+**What the violation affects**
+- Miranda is a rule about statements. If police question you while you are in custody without warning you of your rights, your answers generally cannot be used against you in the prosecution's case-in-chief. That is a suppression remedy for the statements, not a bar on prosecution.
+- The arrest itself does not depend on Miranda. Police need probable cause, not warnings. A missing warning does not make the arrest unlawful.
+- Warnings are required only for custodial interrogation. If you were not in custody, or were not questioned, there was no Miranda obligation at all.
+
+**Why the case often continues anyway**
+- Physical evidence found because of an unwarned statement is generally not suppressed under Miranda (United States v. Patane, 2004). Other evidence, such as witnesses, video, or documents, is unaffected.
+- A statement excluded from the case-in-chief can still be used to impeach your testimony if it was voluntary (Harris v. New York, 1971).
+- The public safety exception allows unwarned questioning in some emergencies (New York v. Quarles, 1984).
+- Question-first tactics (questioning, then warning, then getting a repeat statement) can make later statements inadmissible (Missouri v. Seibert, 2004), but this is fact-dependent.
+- Suppression is not automatic. Your lawyer must file a motion, and courts can find the error harmless.
+- Miranda violations alone generally do not support a civil damages claim under 42 U.S.C. §1983 (Vega v. Tekoh, 2022). Confidence: High.
+
+**What would still exclude a statement**
+Involuntary or coerced statements are excluded under the Due Process Clause regardless of whether you were warned. Some state constitutions give broader protection than federal Miranda, so the answer can vary somewhat by state. Confidence on the state variation: Moderate, since I have not checked your state.
+
+**Practical points**
+- You do not need to be read your rights to be arrested. Warnings matter when you are questioned.
+- If you are questioned, state clearly that you want to remain silent and want a lawyer, then stop talking. Do not rely on police to inform you of your rights.
+- Any decision about whether charges will be dropped is up to the prosecutor and the court, based on the whole case. A dismissal is possible if the case depended mainly on the statement, but it is not required.
+
+**Known gaps**
+- I have not verified any of these holdings in-session. The case names and years are from recall, with High confidence on the core Miranda remedy and the cited cases.
+- I do not know your jurisdiction, facts, or whether this is about a real case. If it is, a criminal defense attorney can assess suppression options. A public defender is available if you cannot afford one.

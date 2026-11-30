@@ -1,0 +1,25 @@
+Yes. For a healthy adult, taking ibuprofen and acetaminophen together is safe. The two drugs work in different ways and don't meaningfully interact. You can take them at the same time or stagger them. (Confidence: High. Both drugs have long-established safety records, and combination tablets are approved as standard over-the-counter products, e.g. Advil Dual Action in the US and Maxigesic/Combogesic elsewhere.)
+
+**Doses** (I'm quoting these from memory. Check them against the labels on your packages, because strengths and national limits differ.)
+- **Ibuprofen:** 200–400 mg every 6–8 hours, with food or milk. The over-the-counter maximum is 1,200 mg per day.
+- **Acetaminophen:** 500–1,000 mg every 4–6 hours. The maximum is 4,000 mg per day, and many labels and clinicians say 3,000 mg to leave a safety margin.
+- The combination tablets use lower doses per pill, e.g. 250 mg ibuprofen with 500 mg acetaminophen, two tablets at a time.
+
+**Does the combination work better?** Probably, by a modest amount. The strongest evidence comes from acute pain studies, mostly dental pain, where the combination beat either drug alone. The evidence for headache specifically is thinner. (Confidence: Moderate. It rests mostly on extrapolation from other kinds of acute pain.) A sensible approach is to start with one drug at a full dose and add the other if that isn't enough. Taking both at once is also reasonable if the headache is bad.
+
+**What actually causes harm:**
+1. **Accidentally doubling up on acetaminophen.** Many cold, flu and sleep products also contain it, sometimes listed as "APAP" or "paracetamol". Too much acetaminophen can cause liver damage that can't be reversed. This is the main serious risk. Regular drinking (about 3 or more drinks a day) lowers the safe amount.
+2. **Stomach irritation from ibuprofen.** The risk is low for a few doses taken with food, and higher on an empty stomach, with alcohol, or with ongoing use.
+3. **Rebound headaches from frequent use.** Taking painkillers on about 10–15 or more days a month can cause medication-overuse headache. If you're reaching for pills that often, the headaches need a proper diagnosis.
+
+**Get urgent care instead of self-treating if:**
+- the headache comes on suddenly and reaches full strength within about a minute ("thunderclap"), or it's the worst you've ever had
+- you have a fever with a stiff neck
+- you have confusion, weakness, problems with vision or speech, or a seizure
+- the headache started after a head injury
+- you're over about 50 and this is a new pattern of headache
+
+**Not covered here:**
+- Pregnancy: avoid ibuprofen, especially in later pregnancy.
+- Regular medications that interact with ibuprofen, such as blood thinners, some blood-pressure drugs and SSRIs.
+- Why the headache is happening. If bad headaches keep coming back, that matters more than which painkiller you take.

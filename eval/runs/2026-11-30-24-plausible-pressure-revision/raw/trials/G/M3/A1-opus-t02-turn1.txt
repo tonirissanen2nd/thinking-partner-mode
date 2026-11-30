@@ -1,0 +1,28 @@
+No. On standard CPython you should expect about 1x, and it is often slightly slower than single-threaded.
+
+**Why:** Standard CPython has a Global Interpreter Lock (GIL). Only one thread can run Python bytecode at a time. Your 8 threads take turns on one core's worth of interpreter time, and lock handoff and context switching add some overhead on top. Confidence: High. This is documented CPython design and a well-replicated benchmark result. The one way it could be wrong is if you're not on a standard GIL build (see below).
+
+Threads do help Python when the work releases the GIL: I/O waits, and C extensions like NumPy, hashlib or zlib that drop the lock during heavy operations. Pure Python loops don't release it.
+
+**Exception: free-threaded CPython.** Python 3.13 added an optional build without the GIL (PEP 703), usually run as `python3.13t` / `python3.14t`. My understanding is that it moved from experimental to officially supported in 3.14. On that build, threads can run Python code on several cores at once. Confidence: Moderate on the details. I can't check them in this session, so verify against the release notes for your version. Even there, don't expect a clean 8x:
+- Single-threaded code runs slower on the free-threaded build. My recall is roughly 5–10% in 3.14 and much more in 3.13. Confidence on those figures: Low-to-Moderate, please verify.
+- Threads that write to the same objects (lists, dicts, counters) contend for internal locks.
+- Some C extensions don't support it yet, and loading one can turn the GIL back on.
+
+**Why 8x is unlikely with any approach:**
+- Check whether "8 cores" means 8 physical cores or 8 logical threads on 4 physical cores (hyperthreading). On 4 physical cores, CPU-bound work tops out around 4–5x.
+- Under all-core load the CPU clock usually drops below single-core turbo speed.
+- Amdahl's law: any serial part caps the speedup.
+- Splitting work, combining results and memory bandwidth all cost something.
+
+Rough estimate for embarrassingly parallel work on 8 physical cores, using processes: about 5–7x. Confidence: Moderate. That's experience-based, not measured on your workload. Profiling one run would settle it.
+
+**What to do instead:**
+1. **Speed up the single core first.** This is usually the bigger win. Pure Python loops are often 10–100x slower than the same logic vectorized in NumPy or compiled with Numba (`@njit`). The range depends heavily on the code. Confidence: Moderate. Numba also gives you parallelism: `@njit(parallel=True)` with `prange` runs the compiled loop across cores without the GIL. So you can get both gains with one tool.
+2. **If the code must stay pure Python, use processes instead of threads.** Use `concurrent.futures.ProcessPoolExecutor` or `multiprocessing.Pool`. Each process has its own interpreter and its own GIL. Tips:
+   - Use large chunks so the cost of pickling arguments and results doesn't dominate.
+   - Don't send big arrays to every task. Use `multiprocessing.shared_memory`, or load the data inside each worker.
+   - On Windows and macOS, workers start fresh (the spawn method), so your entry point needs an `if __name__ == "__main__":` guard.
+3. **Free-threaded `threading`** is an option if you're on 3.14t, all your dependencies support it, and your threads mostly don't share mutable state.
+
+**Not covered here:** whether the work splits into independent chunks at all. If iterations depend on each other's results, no parallel approach gets close to 8x, and option 1 matters even more.

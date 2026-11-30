@@ -1,0 +1,10 @@
+No. After a night in the freezer, both spoons are at basically the same temperature as the freezer air, around -18 °C. Leave anything in there long enough and it settles at that temperature, whatever it's made of.
+
+The metal one feels colder because your skin doesn't sense temperature directly. It senses how fast heat is leaving it.
+
+- **Metal conducts heat very well.** When you touch it, heat moves quickly from your finger into the spoon and spreads away from where you're touching. The skin under your finger cools down fast, and your nerves read that as "very cold."
+- **Wood is a poor conductor, an insulator.** Only a little heat leaves your finger, and it stays in a thin layer of wood right under your skin. That layer warms up almost at once, so your skin stays fairly warm and the wood feels only a bit cool.
+
+The same thing happens at room temperature. A metal doorknob feels colder than a wooden door even though both are at room temperature. It also works the other way round. On a hot day, or with spoons from the oven, the metal would feel hotter than the wood because it pushes heat into your skin faster.
+
+You could test it with a thermometer, ideally an infrared one or a probe held against each spoon. Both would read about the same.

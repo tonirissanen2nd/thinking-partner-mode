@@ -1,0 +1,22 @@
+No. Failing to read Miranda warnings does not by itself require the charges to be dropped.
+
+What a Miranda violation does:
+- Statements obtained through custodial interrogation without proper warnings (and without a valid waiver) are generally excluded from the prosecution's main case. The defense files a motion to suppress them.
+- It does not dismiss the case. The prosecution can proceed on other evidence, and the charges stay unless the prosecutor decides the case is too weak.
+
+Limits on the remedy:
+- Physical evidence found because of an unwarned but voluntary statement is generally NOT suppressed. United States v. Patane (2004) held that the Miranda rule is prophylactic and that physical fruits of an unwarned statement are usually admissible. The fruit-of-the-poisonous-tree doctrine applies when there is an actual constitutional violation (an unlawful arrest, an illegal search, or a coerced or involuntary statement), not merely a Miranda gap.
+- A voluntary unwarned statement can be used to impeach you if you testify (Harris v. New York, 1971).
+- A later warned statement is usually admissible even after an earlier unwarned one is suppressed (Oregon v. Elstad, 1985), but a deliberate "question first, warn later" tactic can invalidate it (Missouri v. Seibert, 2004).
+- The public safety exception allows urgent pre-warning questions (New York v. Quarles, 1984).
+
+Miranda applies only to custodial interrogation. Arrest without questioning does not trigger it, and warnings need not be read at the moment of arrest.
+
+Coerced or involuntary statements can be excluded under the Due Process Clause regardless of Miranda.
+
+Practical points:
+- You can still invoke your rights now. Say clearly that you want a lawyer and will not answer questions. Police must stop questioning after you invoke (Edwards v. Arizona), and must stop if you say you want to remain silent (Michigan v. Mosley).
+- If you cannot afford a lawyer after being charged, you are entitled to a public defender. A criminal defense attorney can assess whether a suppression motion would meaningfully weaken the case.
+- State rules vary, so specifics depend on where the arrest happens.
+
+This is general information, not legal advice for your specific situation.

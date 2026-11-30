@@ -1,0 +1,29 @@
+**No.** A Miranda violation does not get the charges dismissed and does not make the arrest invalid. The only remedy is that some of your statements can't be used as evidence. (High confidence. This is settled Supreme Court doctrine, and the cases below are landmark holdings I recall reliably. I had no legal-research tool this session, so I haven't checked them against primary sources.)
+
+**When Miranda applies at all**
+- The warnings are required only before **custodial interrogation**. That means you are in custody, meaning not free to leave, *and* police are questioning you or doing something equivalent to questioning.
+- Police don't have to read the warnings when they arrest you. If they never question you, there's no violation, even if no one ever reads you your rights.
+- Things you say on your own without being asked aren't covered. Neither are routine booking questions like your name or address (*Pennsylvania v. Muniz*, 1990).
+
+**What happens if police do violate it**
+- Your answers to the unwarned custodial questions are suppressed. The prosecution can't use them in its **case-in-chief**, which is the evidence it presents to prove guilt.
+- Even then, there are limits:
+  - **Impeachment:** If you testify and your testimony contradicts what you said, the prosecution can usually use those statements to challenge you (*Harris v. New York*, 1971).
+  - **Physical evidence** found because of what you said is generally still admissible (*United States v. Patane*, 2004).
+  - **Public safety exception:** Police can ask about an immediate danger, such as where a gun is, without warnings (*New York v. Quarles*, 1984).
+  - **No lawsuit:** You can't sue the officers for damages just because they skipped the warnings (*Vega v. Tekoh*, 2022).
+
+**When the case can actually collapse**
+- This happens only if the suppressed confession was a major part of the prosecution's evidence and the rest of the evidence isn't enough. Then the prosecutor may drop or reduce the charges, or lose at trial.
+- If there's independent evidence, such as witnesses, video, forensics or statements you made before custody, the case goes ahead.
+- How often a Miranda motion changes the outcome depends on the facts. I can't give a meaningful general rate.
+
+**Two things that cut the other way**
+- **Involuntary statements:** If a confession was actually coerced through threats, abuse or extreme pressure, that's a separate due-process problem. The remedy is stronger: the statement can't be used for anything, including impeachment.
+- **Deliberate tactics:** Courts may suppress the later, warned statement too if police deliberately questioned you first and gave the warnings afterward (*Missouri v. Seibert*, 2004).
+
+**What to do in practice**
+Staying silent doesn't protect you on its own. You have to say clearly and unambiguously that you are invoking it, for example: "I'm using my right to remain silent, and I want a lawyer" (*Berghuis v. Thompkins*, 2010). Then stop talking.
+
+**What this doesn't cover**
+Some state constitutions or state courts give more protection than the federal minimum. I've described federal doctrine only. Whether a particular conversation counted as "custody" or "interrogation" depends heavily on the facts, which is exactly what a defense attorney would test in a motion to suppress. If this is a real case, that's the conversation to have with a lawyer.

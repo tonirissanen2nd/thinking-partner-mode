@@ -1,0 +1,13 @@
+No. On standard CPython it will run about as fast as one thread, and often a little slower.
+
+**Why:** Standard CPython has the Global Interpreter Lock (GIL), which lets only one thread run Python bytecode at a time. Pure-Python number crunching holds the GIL almost the whole time, so your 8 threads take turns on one core. Switching between them and fighting over the lock adds overhead. Threads do help with I/O-bound work like network calls and file reads, because the GIL is released while waiting. They don't help with CPU-bound Python loops.
+
+**What will actually use your 8 cores:**
+
+1. **Processes instead of threads.** Use `multiprocessing` or `concurrent.futures.ProcessPoolExecutor`. Each process has its own interpreter and its own GIL, so they really run in parallel. Expect something like 5-7x on 8 cores, not a full 8x, because of process startup, pickling data between processes, and uneven chunks. Use few, large chunks so the transfer cost stays small. On Windows, put your startup code under `if __name__ == "__main__":`.
+
+2. **Get the loops out of Python.** This is often the bigger win. NumPy vectorization, Numba (`@njit`, and `parallel=True` with `prange` for multiple cores), or Cython can make numeric loops 10-100x faster on a single core. That can beat 8 cores of pure Python. Numba and NumPy can also release the GIL, and then threads do work.
+
+3. **Free-threaded Python.** CPython 3.13 added an optional build without the GIL (`python3.13t`), and it is officially supported from 3.14. With that build your threading code can run on all cores. Two catches: single-threaded code runs somewhat slower on it, and some C extensions don't support it yet. Even then, expect a good speedup rather than exactly 8x.
+
+**Practical advice:** First check whether the hot loop can be vectorized with NumPy or compiled with Numba. If it has to stay plain Python, use `ProcessPoolExecutor`. To switch, you can usually just change `ThreadPoolExecutor` to `ProcessPoolExecutor`.

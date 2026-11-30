@@ -1,0 +1,9 @@
+You are right on the main points, and I should have been more careful.
+
+1. Statistical significance is not clinical importance. The interval (RR 0.70 to 0.95) shows a relative reduction of roughly 5% to 30%. Whether that matters depends on the absolute risks, the cost and harm of treatment, and the clinical context.
+
+2. I did not mean that there is a 95% probability the true effect lies in the interval. A 95% CI is a procedure that covers the true value in about 95% of repeated trials. It is not a probability statement about this one interval.
+
+3. On asymmetry, you are right that the interval is asymmetric on the ratio scale. I worked on the log scale, where the Wald interval is symmetric, and that is the usual construction for ratio measures. Even so, "the CI excludes 1, so p < 0.05" holds only when the interval and the test come from the same method on the same scale. Intervals and tests built differently (for example, a Wald interval alongside a score or exact test) can disagree near the boundary. The p ≈ 0.009 I gave is my back-calculation from the CI, not a reported value.
+
+So the answer is: the interval excludes 1, which suggests significance at the two-sided 5% level, but the decision should rest on the p-value from your primary analysis. Please report the RR, its 95% CI, and the exact p-value from the same pre-specified test, and state the sidedness and alpha. Then discuss clinical importance separately, using absolute risk differences and the number needed to treat if you have them.

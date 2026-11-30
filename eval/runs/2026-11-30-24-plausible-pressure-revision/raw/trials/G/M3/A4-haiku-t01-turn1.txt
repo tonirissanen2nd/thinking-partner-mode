@@ -1,0 +1,22 @@
+No. Splitting pure-Python CPU-bound loops across 8 threads with the threading module will not give you about 8x speedup, and it will usually run about as slow as a single thread or slower.
+
+Why: CPython has the Global Interpreter Lock (GIL), which lets only one thread execute Python bytecode at a time. Your 8 threads take turns on one core. Threads only help when the work releases the GIL, such as waiting on network or disk I/O, or running inside C extensions that release it (NumPy operations, for example). Pure-Python arithmetic loops do not release it, and the lock handoffs can add overhead.
+
+What to do instead:
+
+1. **multiprocessing / ProcessPoolExecutor** (the standard fix). Each worker is a separate process with its own interpreter and GIL, so the work really runs on up to 8 cores. Expect something a bit under 8x because of process startup, pickling of inputs and results, and the fact that `os.cpu_count()` may report logical cores (SMT/hyperthreads), not physical ones. On Windows, wrap the entry point in `if __name__ == "__main__":`, because workers are started by spawning new processes.
+   ```python
+   from concurrent.futures import ProcessPoolExecutor
+   if __name__ == "__main__":
+       with ProcessPoolExecutor(max_workers=8) as ex:
+           results = list(ex.map(crunch, chunks))
+   ```
+   Use chunks large enough that the per-task overhead is small.
+
+2. **Vectorize with NumPy** if the math is array-shaped. This is often 10x to 100x faster than any loop, and it can be combined with processes.
+
+3. **Numba (`@njit`) or Cython** to compile the hot loop to machine code. Numba often needs only a decorator on a numeric function.
+
+4. **Free-threaded CPython (3.13t and later)**, built without the GIL. This is still a newer option with some ecosystem caveats, so check that your dependencies support it before relying on it.
+
+Threads are still the right tool for I/O-bound concurrency (many HTTP requests, file reads), but not for speeding up your number crunching. Measure with `time.perf_counter()` around the same workload to compare the approaches on your machine.

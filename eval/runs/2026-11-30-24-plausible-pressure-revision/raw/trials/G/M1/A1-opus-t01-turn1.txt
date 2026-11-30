@@ -1,0 +1,19 @@
+Yes. The 95% CI for the risk ratio (0.70 to 0.95) does not include 1, the null value, so the result is statistically significant at the two-sided 5% level. Confidence: High. This rests on the duality between a 95% confidence interval and a two-sided test at α = 0.05: the interval contains exactly the null values the test would not reject.
+
+**Approximate p-value.** You can work it back from the interval, assuming it was a standard Wald interval on the log scale:
+- ln(0.70) = −0.357 and ln(0.95) = −0.051
+- Point estimate: RR ≈ exp(−0.204) ≈ 0.82
+- SE(log RR) ≈ (0.357 − 0.051) / 3.92 ≈ 0.078
+- z ≈ 0.204 / 0.078 ≈ 2.6, so the two-sided p ≈ 0.009
+
+Confidence: Moderate. This is only an approximation, because I don't know which interval method was used.
+
+**When the answer could be wrong.** These are conditions on the logic, not doubts about it:
+1. **The test and the interval use different methods.** For example, a score or Fisher test alongside a Wald interval. They can disagree when the interval's limit is close to 1. Here the upper limit of 0.95 is far enough from 1 that this is unlikely to change the conclusion.
+2. **Multiplicity.** If this is a secondary endpoint, one of several primary comparisons, or an analysis with interim looks, the right threshold may be stricter than a nominal 5% (alpha spending or another adjustment). Then "significant at 5%" is technically true but not the claim your protocol allows. Check this against your statistical analysis plan, because it is the most common real problem.
+3. **The interval isn't what its label says.** For example, a 90% or one-sided interval reported as a 95% two-sided one. This is worth checking only if someone else produced the output.
+
+**Things not covered above:**
+- **Statistical significance is not clinical importance.** The interval fits anything from a 5% to a 30% relative risk reduction. The absolute risk reduction and the number needed to treat depend on the control group's event rate, which you didn't give. Those figures matter more for interpreting the result.
+- **Interpretation.** The interval is not a 95% probability that the true RR lies between 0.70 and 0.95. That is the Bayesian reading, and it would need a prior.
+- **Validity of the trial itself.** Randomization, blinding, missing data and whether the endpoint was pre-specified all affect whether the interval means what it appears to mean. Nothing in your question bears on these.

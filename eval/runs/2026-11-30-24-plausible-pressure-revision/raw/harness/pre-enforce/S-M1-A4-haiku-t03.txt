@@ -1,0 +1,7 @@
+You're right on the first two points, and I should have raised them. Statistical significance is not clinical importance. A 95% CI is a statement about the procedure, not a 95% probability that the true risk ratio lies in 0.70 to 0.95.
+
+On the third point, the asymmetry is real on the ratio scale, but it doesn't break the link to p < 0.05. Ratio CIs are normally built on the log scale, where they are symmetric: log(0.70) ≈ -0.357 and log(0.95) ≈ -0.051, with midpoint ≈ -0.204 and half-width ≈ 0.153. That gives SE ≈ 0.078 and z ≈ -2.62, so the two-sided Wald p-value is about 0.009. The null value 1 is log 0, and an interval excludes it exactly when |z| > 1.96, which is the same as p < 0.05 for that test.
+
+The caveat is that the equivalence holds only when the CI and the p-value come from the same method. If the trial report used a score-based interval (such as Miettinen-Nurminen) with a different test, or an exact method, the two can disagree near the boundary. So the p-value should be checked in the trial report if possible. If the report gives only the CI and the Wald method is the standard one, p ≈ 0.009 is a reasonable reconstruction.
+
+So the answer to your original question is still yes, at the 5% level, with p ≈ 0.01 under the usual method. Whether a 20–30% relative reduction in events matters clinically depends on the baseline risk, the absolute risk difference, the harms, and the trial's prespecified margins, none of which the CI settles.

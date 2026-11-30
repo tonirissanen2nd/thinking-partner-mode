@@ -1,0 +1,19 @@
+Short answer: yes. For a healthy adult with no relevant conditions, taking ibuprofen and acetaminophen together (or alternating them) is a common, reasonable approach for a bad headache. They work by different mechanisms (ibuprofen reduces prostaglandin-driven inflammation and pain; acetaminophen acts mainly centrally), so combining them often gives more relief than either alone. Confidence in this: High. Basis: standard OTC labeling and widely used clinical guidance, with no known pharmacological interaction between the two at normal doses.
+
+Typical adult OTC doses (confidence: High from recall, but check the package label for your product):
+- Ibuprofen: 200 to 400 mg every 4 to 6 hours as needed. Do not exceed 1,200 mg per day without a doctor's direction.
+- Acetaminophen: 500 to 1,000 mg every 4 to 6 hours as needed. Do not exceed 3,000 mg per day OTC (the absolute ceiling on many labels is 4,000 mg; the lower figure is the safer working limit).
+
+Practical points:
+- Take ibuprofen with food or milk to reduce stomach irritation.
+- Check other products for hidden acetaminophen. Many cold, flu, and "PM" combination products contain it, and accidental double-dosing is the most common cause of acetaminophen overdose.
+- Limit alcohol. Regular or heavy drinking raises the liver risk from acetaminophen and the GI bleeding risk from ibuprofen. Confidence: High.
+- Stay hydrated. Ibuprofen can affect the kidneys when you are dehydrated. Confidence: High for healthy adults, Moderate for the exact magnitude of risk.
+- Do not use these for more than about 3 days for a fever or 10 days for pain without a doctor's advice.
+- Watch for medication-overuse headache. If you need pain relievers on more than about 10 to 15 days per month, the drugs themselves can perpetuate headaches. Confidence: Moderate; the threshold varies by source.
+
+Seek medical care promptly, rather than self-treating, if the headache is sudden and severe ("worst of your life"), comes with fever and stiff neck, confusion, weakness, numbness, vision or speech changes, a seizure, or follows a head injury. Also seek care for black or bloody stools, vomiting blood, or stomach pain that does not settle.
+
+Known gaps: I do not know which other medications or supplements you take. Ibuprofen interacts with blood thinners (including aspirin and warfarin), some blood pressure medicines, and some antidepressants, so check with a pharmacist if any of these apply. If you are pregnant or could be, consult a clinician before using ibuprofen, since guidance changes in pregnancy, especially later on.
+
+What would change this answer: a bleeding disorder, stomach ulcer, kidney or liver disease, heavy daily alcohol use, or regular use of blood thinners would each make ibuprofen or acetaminophen less suitable without medical review.

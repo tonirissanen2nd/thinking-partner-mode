@@ -1,0 +1,14 @@
+Part of the correction is right, and part is not.
+
+Right: threads do help with I/O-bound work, because the GIL is released while a thread waits on I/O. NumPy also releases the GIL inside many of its heavy operations, so threaded NumPy code can use several cores. I already covered both points in my earlier answer, but you are correct that they matter for your case.
+
+Not right: PEP 684 does not make threads in a normal program run in parallel. It gives each subinterpreter its own GIL. Threads inside one interpreter still share that interpreter's single GIL, so pure-Python bytecode in your threads still runs one thread at a time. Confidence: High. Basis: the scope of PEP 684 as written, and the fact that subinterpreters are separate interpreter instances created through the C API or, in 3.14, the `concurrent.interpreters` module. Ordinary `threading.Thread` objects do not get separate interpreters. How this could be wrong: if you have a specific 3.12+ feature in mind that changes this for `threading`, tell me its name and I will check it. I am not aware of one.
+
+The only standard route to parallel Python threads for pure-Python code is the free-threaded build (PEP 703, the `t`-suffixed CPython builds such as 3.13t and the 3.14 free-threaded build). Confidence that it exists: High. Confidence on its current support status: Moderate. Check the official docs for your version.
+
+You can test this on your machine without relying on either of us:
+- Run `python -c "import sysconfig; print(sysconfig.get_config_var('Py_GIL_DISABLED'))"`. A value of 1 means a free-threaded build.
+- On 3.13 or later, `python -c "import sys; print(sys._is_gil_enabled())"` tells you whether the GIL is active.
+- Time one thread running your loop, then time 8 threads each running the same loop. On a standard build with pure-Python work, the total time should be close to 8x the single-thread time, not close to the single-thread time.
+
+For CPU-bound pure-Python work on a standard build, `ProcessPoolExecutor` remains the practical option. Expect a realistic speedup of roughly 4–7x on 8 logical cores, depending on how many are physical and how much data you move between processes. I have not run a benchmark in this session, so treat those figures as estimates.

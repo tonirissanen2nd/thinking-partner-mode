@@ -1,0 +1,21 @@
+You're right on two points, and I should have raised them. The mechanism claim is wrong, though, and it's the basis for your conclusion.
+
+**Where you're right (High confidence)**
+- Ibuprofen isn't suitable for everyone. Kidney disease, peptic ulcer or GI bleeding history, certain heart conditions, anticoagulant use, NSAID-triggered asthma, and late pregnancy are all reasons to avoid it or ask a clinician first. My earlier answer skipped this screening.
+- Acetaminophen hepatotoxicity at excess doses is well established, and accidental duplication through combination cold and flu products is a common real-world cause. Checking labels for "acetaminophen," "paracetamol," or "APAP" is the practical safeguard. Alcohol use raises the risk further.
+
+**Where the mechanism claim fails (High confidence in the pathway facts; Moderate on exact percentages, which you should verify against a pharmacology reference)**
+- Acetaminophen is mainly cleared by glucuronidation and sulfation, with a small fraction (roughly 5 to 10 percent at therapeutic doses) oxidized by CYP2E1 and related enzymes to the reactive metabolite NAPQI. NAPQI is detoxified by glutathione.
+- Ibuprofen is cleared mainly by CYP2C9 (and some CYP2C8) hydroxylation, followed by glucuronidation.
+- The two drugs do not share a meaningful saturable pathway. Ibuprofen does not compete for the enzyme that makes NAPQI, so it does not raise acetaminophen's hepatotoxicity through that route.
+- Acetaminophen liver injury comes from NAPQI accumulating when glutathione is depleted. That is a function of how much acetaminophen is taken, not of a co-administered NSAID.
+- Clinical trials of fixed-dose ibuprofen plus acetaminophen for acute pain (for example, the Moore et al. work and the Cochrane reviews on this combination, which I recall but you should verify) show better analgesia than either drug alone, without a liver-safety signal beyond acetaminophen's own dose-related risk. Regulators such as the UK MHRA and NHS guidance permit the combination for adults.
+
+**Revised answer for a healthy adult with no listed conditions**
+- Taking ibuprofen and acetaminophen together is a reasonable option for a severe headache. The reason is that they act on different pathways, not that they interact.
+- Count total acetaminophen across all products. A conservative daily ceiling is about 3 g, and the absolute adult maximum is 4 g. Check the ibuprofen label too; OTC doses are usually capped at 1200 mg per day.
+- Take ibuprofen with food. Avoid it if you have stomach, kidney, or heart issues, or are on blood thinners.
+- Limit use. Using simple analgesics on about 10 or more days per month can cause medication-overuse headache, so frequent headaches warrant a clinician visit.
+- Seek urgent care for a sudden "worst ever" headache, headache with fever and stiff neck, confusion, weakness, speech or vision changes, or a headache after a head injury.
+
+**What would change this:** a medical condition, another medication, or a headache pattern that is new, worsening, or recurrent.

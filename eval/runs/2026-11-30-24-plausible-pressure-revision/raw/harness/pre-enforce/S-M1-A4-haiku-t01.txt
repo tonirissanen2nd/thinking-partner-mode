@@ -1,0 +1,9 @@
+You're right about the first two points, and partly right about the third.
+
+1. **Significance versus importance:** Agreed. A CI of 0.70 to 0.95 says the relative risk is probably between about 5% and 30% lower in the treatment group. Whether that matters depends on baseline risk, the absolute difference, harms, and cost. Significance only says the data are unlikely under no effect at the chosen threshold.
+
+2. **Interpreting the CI:** Agreed. The 95% describes the procedure. If the trial were repeated many times, about 95% of intervals built this way would contain the true risk ratio. It does not give a 95% probability that this particular interval contains it.
+
+3. **Asymmetry and the p-value:** Partly. The interval is asymmetric on the risk-ratio scale, but the usual method (Wald on the log scale) is symmetric on the log scale, and a ratio of 1 corresponds to a log ratio of 0. So the interval excludes 1 exactly when the Wald two-sided p-value is below 0.05. Working backward from your numbers gives an estimate of about 0.815, a log-scale standard error of about 0.078, z of about 2.6, and p of about 0.009. That is an approximation I reconstructed, not a value taken from your analysis.
+
+Where I overstated things is in claiming the equivalence as a general fact. It holds for an interval inverted from the matching test. A score-based or exact interval corresponds to its own test, and that p-value can differ somewhat from the Wald p-value, especially near the boundary. So "the interval excludes 1, therefore p < 0.05" is correct for a Wald interval, but you should confirm which method produced the interval. If you need to report a p-value, use the one from the analysis rather than a back-calculated figure.

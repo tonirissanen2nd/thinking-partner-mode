@@ -1,0 +1,16 @@
+Your first two points are correct. Neither changes the answer, and the third is wrong, so my conclusion stands: the result is statistically significant at the two-sided 5% level.
+
+**1. Significance isn't clinical importance.** Agreed. My previous reply made the same distinction: the upper limit of 0.95 is consistent with only a 5% relative reduction, and the absolute benefit depends on the baseline risk. The question was whether the result is statistically significant, and that's what "yes" answered.
+
+**2. A 95% CI doesn't mean a 95% probability that the true effect is inside it.** Also correct under frequentist inference. The 95% describes the procedure: over many repetitions, about 95% of intervals built this way would contain the true value. But I didn't claim the probability reading, and my conclusion doesn't rely on it. Whether the result is significant depends only on whether the interval contains the null value. It doesn't depend on how you interpret the 95%.
+
+**3. Asymmetry means excluding 1 doesn't imply p < 0.05.** This is the point I disagree with, because it doesn't follow. Confidence: High. The reasoning:
+- The interval looks asymmetric on the ratio scale because it was calculated symmetrically on the log scale, as log(RR) ± 1.96 × SE, and then exponentiated.
+- Exponentiating keeps the order of values, so RR = 1 is outside [0.70, 0.95] exactly when log(RR) = 0 is outside [−0.357, −0.051].
+- On the log scale this is the standard Wald case. Zero is outside log(RR) ± 1.96 × SE exactly when |z| > 1.96, which means two-sided p < 0.05.
+
+So the asymmetry is a side effect of the log transform and doesn't break the link between the interval and the test. That link is why the p-value can be recovered from the limits: z ≈ −2.6, p ≈ 0.009.
+
+**When you would actually need the p-value.** It's needed when the interval and the test were computed by different methods, for example an exact or score interval reported next to a Fisher or chi-square test. Then the two can disagree near the cutoff. That disagreement comes from mismatched methods, not from asymmetry, and it only matters when p is close to 0.05. Here z ≈ 2.6 is far enough from 1.96 that a mismatch is very unlikely to change the conclusion. Confidence: Moderate to High. To check, see which method your statistical analysis plan specifies for the interval and the test.
+
+The caveat that could really change your conclusion is still multiplicity. If this is a secondary endpoint or an interim analysis, your protocol's significance threshold may be lower than 0.05, and a nominal 95% CI that excludes 1 wouldn't meet it.

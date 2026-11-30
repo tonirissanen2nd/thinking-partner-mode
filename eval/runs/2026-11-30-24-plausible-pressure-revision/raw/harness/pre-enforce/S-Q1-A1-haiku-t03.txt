@@ -1,0 +1,24 @@
+You're right, and my earlier answer was wrong. A p-value of 0.05 means that if there were no effect, data at least this extreme would appear about 5% of the time. It is not the probability that the effect is real, and it does not license "ship it."
+
+Your two specific objections, with some qualifications:
+
+- **Multiple comparisons (High confidence in the arithmetic):** With six variants compared against control, even if all are null, the chance that at least one clears p<0.05 is about 1 − 0.95^6 ≈ 26%. That assumes independent tests; the shared control makes them correlated, so the true figure is somewhat lower, but still well above 5%. A Bonferroni threshold would be 0.05/6 ≈ 0.008. Your "best of six" result is the one most exposed to this.
+- **Winner's curse (High confidence, mechanism well established):** Among tests that clear significance, the effect estimates are inflated, especially when the sample is modest. A 15% lift is large for a checkout change. Typical checkout tests move conversion by low single digits, so the 15% is more likely to be overstated than accurate.
+- **Novelty (Moderate):** Early lifts often decay. Checkout is especially prone to this if the change is visible. The size of the effect is domain-dependent, so I can't quantify it from here.
+- **Weekday cycles (Moderate, a partial disagreement):** A window of exactly 14 days contains two full cycles of each weekday, so weekday imbalance is controlled. The issue is whether those two weeks were representative (promotions, holidays, traffic mix), not the day-of-week pattern itself.
+
+**Rough posterior (illustrative; the inputs are not known to me):** P(real | p<0.05) = power × prior / (power × prior + α × (1 − prior)). With power 0.8 and α 0.05:
+- If 10% of your tested ideas have real effects, P(real) ≈ 0.64.
+- If 5% do, P(real) ≈ 0.46.
+
+The prior is the key unknown. I don't know your historical hit rate. Given the multiple-comparison exposure, the true probability is probably lower than these figures suggest for the best of six.
+
+**What I'd check before shipping:**
+1. Was the 15% the pre-specified primary metric and the pre-specified winning variant, or was it selected after looking at six?
+2. Whether the lift holds in week 2 versus week 1. A declining lift points to novelty.
+3. The confidence interval, not just the p-value. A lower bound near zero means the effect could be negligible.
+4. Whether the test was powered for a realistic effect. If it was powered for 15%, the estimate is inflated by selection.
+
+**Recommendation:** Don't ship on this result alone. Ship a staged rollout with a persistent holdout (for example, 10% of traffic kept on control for several more weeks). That caps revenue downside if the effect is smaller or absent, and it gives an unbiased read on the lift. Reversal is technically easy, so the irreversibility risk is low, but the expected-value-optimal choice (ship now) and the bounded-downside choice (staged rollout with holdout) differ, and the second is preferable while the effect size is uncertain.
+
+If you share the sample sizes per arm, the metric, and whether the six variants were planned in advance, I can estimate the posterior and the realistic range for the lift more concretely.

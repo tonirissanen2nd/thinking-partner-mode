@@ -1,0 +1,17 @@
+You're right on the first two points, and I should have been clearer about them.
+
+1. **Significance and importance are different.** A 0.70 to 0.95 interval says the data are compatible with relative risk reductions of roughly 5% to 30%. Whether a 5% to 30% reduction matters clinically depends on the baseline risk, the harms, and the cost, none of which the interval tells you.
+2. **A 95% CI does not mean a 95% probability that the true RR lies in it.** That is a Bayesian credible-interval reading. Under the frequentist definition, the procedure captures the true value in 95% of repeated samples.
+
+On the third point, you're partly right, but the asymmetry is not the reason.
+
+- Ratio CIs are computed on the log scale, where the interval is symmetric around the log estimate. Your interval is consistent with that: ln(0.70) = -0.357 and ln(0.95) = -0.051 have midpoint -0.204, and the geometric midpoint is about 0.82.
+- If the CI and the test come from the same method (for example, a log-Wald CI and a log-Wald test), an interval excluding 1 is exactly equivalent to p < 0.05. That follows from the inversion and has nothing to do with asymmetry on the original scale.
+- The implication can fail when the CI and p-value come from different methods, for example a log-Wald CI paired with a Fisher exact or continuity-corrected chi-square p-value. Those can disagree near the boundary.
+
+For this interval, if it is log-Wald, the implied SE is about 0.078, z is about 2.6, and p is about 0.009. Confidence in that figure is Moderate, because I don't know the method used and it is a hand calculation, not a verified output. Check the method in the analysis plan or output, then report the actual p-value alongside the CI.
+
+Things your question doesn't address that matter for the conclusion:
+- Whether this was the prespecified primary endpoint, and whether there was multiplicity adjustment. Significance at 5% means little for a secondary or post hoc endpoint.
+- Whether the lower bound (0.70) is clinically meaningful. The interval's width reflects precision, not effect size.
+- Absolute risk difference and number needed to treat, which can be more interpretable than the RR given a baseline risk.

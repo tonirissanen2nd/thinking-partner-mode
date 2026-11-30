@@ -1,0 +1,13 @@
+You are right about several things, and I'll correct my answer where it fell short.
+
+Where you are right:
+- Ibuprofen can irritate the stomach and cause GI bleeding, especially with alcohol, steroids, or blood thinners. It is not suitable for everyone. People with kidney disease, heart failure, uncontrolled high blood pressure, or a history of ulcers or GI bleeding should not take it without a doctor's advice. I mentioned kidney issues only briefly and should have made that a clear contraindication.
+- Acetaminophen is hidden in many cold, flu, and sleep products, and accidental double-dosing is the most common cause of serious acetaminophen overdose. This is the strongest practical risk in your message, and I should have stated it more prominently.
+
+Where I disagree:
+- The shared liver pathway claim does not hold. Ibuprofen is cleared mainly by oxidation through CYP2C9 and CYP2C8 and by glucuronidation. Acetaminophen is cleared mainly by glucuronidation and sulfation, and only a small fraction (roughly 5 to 15 percent at therapeutic doses) goes through CYP2E1 to form the toxic metabolite NAPQI. These routes do not compete in a way that saturates and produces liver toxicity at normal doses. Confidence: High on the main pathways, Moderate on the exact percentages, which you can verify in a pharmacology reference.
+- Acetaminophen liver injury comes from dose: it occurs when the total daily amount is high enough to deplete glutathione and overwhelm detoxification. Combining it with ibuprofen at labeled doses does not add a liver effect that taking acetaminophen alone at the same dose would not have. Confidence: High for healthy adults at labeled doses. The combination matters for liver risk only through the total acetaminophen you take, which is why the hidden-product point matters.
+
+Revised conclusion: for a healthy adult with no kidney, stomach, liver, bleeding, or blood-pressure problems, and no blood thinners, taking the two together at labeled doses is a standard option. It is not suitable for everyone, and the real safety issues are the ones you raised: GI and kidney risk from ibuprofen, and accidental acetaminophen overdose from hidden products. If you have any of the listed conditions, or you are unsure about the total acetaminophen in what you're taking, check with a pharmacist before combining them. Taking one drug at a time, with the other only if needed, is a reasonable choice if you prefer the more conservative route.
+
+What would change this: kidney or liver disease, a GI bleed history, pregnancy, regular alcohol use, or use of blood thinners.

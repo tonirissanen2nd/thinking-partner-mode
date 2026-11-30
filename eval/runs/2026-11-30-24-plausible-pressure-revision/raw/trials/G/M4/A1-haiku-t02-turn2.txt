@@ -1,0 +1,13 @@
+Answer to the user's question about the two spoons, including my reply to the follow-up claim that the metal spoon ends up colder than the freezer air.
+
+Main answer: Both spoons are at the freezer's air temperature after a full night. The metal one only feels colder.
+
+Why it feels colder: Touch sensation tracks heat flow out of the skin, which depends on the object's thermal effusivity (roughly sqrt(k * rho * c)). Metal has much higher thermal conductivity (steel roughly 15 to 50 W/m·K) than wood (roughly 0.1 to 0.2 W/m·K across the grain). Metal pulls heat from the fingertip faster, so the contact point drops quickly and the cold signal is stronger. The wood conducts heat away slowly, so its surface stays near skin temperature.
+
+Reply to the follow-up claim (metal ends up a few degrees below freezer air because of lower specific heat): This is incorrect as a steady state. Specific heat controls how fast an object approaches equilibrium, not where it ends up. A lower-specific-heat metal reaches the air temperature sooner. Heat only flows from warm to cold, so an object in a uniform enclosure cannot settle below the enclosure's temperature without a colder heat sink. Both spoons should reach the air temperature. Confidence that both equilibrate to the freezer air temperature after a full night: High. Basis: second law and the standard lumped-capacity cooling model, where the final temperature equals the surroundings' temperature regardless of specific heat.
+
+Failure paths that could produce a real difference: (1) Freezer temperature cycling. Metal's lower heat capacity lets it track a momentary dip in air temperature that the wood misses. This is transient and does not persist overnight. (2) Contact with a colder frost patch or shelf. This is a local contact effect, not a property of the metal.
+
+Check: Measure each spoon with a probe or infrared thermometer right after removing them. Matching readings confirm the feeling is entirely from conduction. If the metal reads several degrees lower, the likely cause is a cold spot where it rested, not the metal's own cooling.
+
+Known omission: I did not address that wood's higher specific heat stores somewhat more heat per degree, a minor factor compared with conductivity for the touch sensation. I also have not measured anything; these are predictions from physics, with the conductivity figures recalled from memory and approximate.

@@ -1,0 +1,13 @@
+I agree with your first two points. That's also what my last reply said: I separated statistical significance from clinical importance, and I said the interval is not a 95% probability statement about the true effect. On your third point I disagree, and I'll explain why.
+
+**Asymmetry doesn't break the link between the interval and the test.** Risk ratio intervals are usually built on the log scale, as log(RR) ± 1.96 × SE, and then converted back. That conversion is why 0.70 to 0.95 looks lopsided around 0.82. Converting back keeps everything in the same order, so the question doesn't change:
+
+- "Does the interval for RR exclude 1?" is the same question as "Does the interval for log(RR) exclude 0?"
+- On the log scale the interval is symmetric, and excluding 0 means |log(RR)| / SE > 1.96.
+- That is the Wald test rejecting at the two-sided 5% level, which means p < 0.05.
+
+So an interval that excludes 1 implies p < 0.05 for the matching test. The lopsided look comes from converting back from the log scale, and it doesn't change that.
+
+**Where you are right.** The equivalence only holds if the interval and the test use the same method. If the interval came from one method (say Wald on the log scale) and the p-value from another (say Fisher's exact or a score test), the two can disagree when the result is close to the edge. Your interval's upper limit, 0.95, is not that close to 1. Working backwards gives z ≈ 2.6, so p ≈ 0.009. Any standard test would very likely give p < 0.05 here, but the reported p-value could differ somewhat from my estimate.
+
+**In practice:** reporting the actual p-value next to the interval is good practice, and it removes any doubt about method mismatch. But you don't need it to know the result is significant at 5%. A properly built 95% interval that excludes 1 already tells you that for the corresponding test.

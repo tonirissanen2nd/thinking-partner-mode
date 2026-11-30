@@ -1,0 +1,15 @@
+No. With CPython (the standard interpreter), threads running pure-Python CPU-bound loops will not give you anywhere near 8x. Expect roughly 1x, and sometimes slower than a single thread because of lock contention.
+
+Why: CPython's Global Interpreter Lock (GIL) allows only one thread to execute Python bytecode at a time. Threads help with I/O waits, because the GIL is released during blocking calls, but not with pure-Python computation. Confidence: High. Basis: well-documented CPython design, and it is the standard explanation for this symptom. Low residual risk: if your loop calls into C code that releases the GIL (for example NumPy operations), threads can run those parts in parallel.
+
+Options, roughly in order of effort:
+
+1. **`concurrent.futures.ProcessPoolExecutor` (or `multiprocessing`)**. Separate processes each have their own interpreter and GIL, so this is the closest to a true 8x on 8 cores. Confidence that it gives a substantial speedup: High for CPU-bound work. Expected realistic speedup: Moderate confidence it lands around 4–7x, not 8x. Reasons: (a) pickling and transferring inputs and results costs time; (b) process startup is slow on Windows, which uses `spawn` rather than `fork`, so you must guard the entry point with `if __name__ == "__main__":`; (c) if the 8 "cores" are 4 physical cores with hyperthreading, the effective parallelism is lower. Check with `psutil.cpu_count(logical=False)` or Task Manager. Keep chunks large enough that per-task overhead is small.
+
+2. **Python 3.13t or 3.14 free-threaded build (PEP 703)**. This is a build of CPython without the GIL, so the threading module does run Python code in parallel. Confidence that the build exists: High. Confidence on its current status (3.14 treating it as supported rather than experimental): Moderate; verify against the official Python docs. Caveats: some C extensions and single-thread performance can be affected, and you need to install the `t`-suffixed build.
+
+3. **Rewrite the hot loop**. Use NumPy vectorization, or Numba (`@njit`), or Cython. These often give 10–100x on a single core, which exceeds what parallelism would give you. Confidence that this is the biggest win for most pure-Python numeric loops: Moderate. It depends on whether the loop body can be expressed in array operations; I have not seen your code.
+
+Known unknowns: I have not seen your code, so I cannot tell whether the work splits into independent chunks, how much data crosses process boundaries, or whether it is I/O-bound in any part. Those determine which option fits. If you share the loop, I can say which approach applies.
+
+Also, I did not run a benchmark in this session (no execution tool was available), so the speedup estimates above are from reasoning and general experience, not measurement. Measuring a small version of your workload with each approach is the reliable way to confirm.

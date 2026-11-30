@@ -1,0 +1,14 @@
+I agree with your first two points. They were in my previous reply too: caveat 3 said statistical significance is not clinical importance, and caveat 4 said not to read the interval as a 95% probability that the true RR lies in it.
+
+I don't agree with the third point, and I'll stand by the conclusion. The asymmetry doesn't break the link between the interval and the test.
+
+**Why the asymmetry doesn't matter:** The CI for a risk ratio is usually calculated on the log scale as log(RR) ± 1.96 × SE, then converted back. It looks lopsided on the ratio scale only because of that conversion. Your interval is 0.70 to 0.95, and the point estimate of about 0.82 sits closer to the upper limit. Taking logs keeps values in the same order, so:
+
+- RR = 1 is outside 0.70–0.95 exactly when log(RR) = 0 is outside log(0.70) to log(0.95), which is -0.357 to -0.051.
+- On the log scale, 0 outside the 95% interval means |z| > 1.96, which means two-sided p < 0.05.
+
+So if the interval excludes 1, p < 0.05, provided the CI and the test use the same method. From your interval, log(RR) ≈ -0.204 and SE ≈ 0.078. That gives z ≈ -2.6 and p ≈ 0.009.
+
+**Where you're partly right:** Some software calculates the CI and the p-value by different methods, for example a Wald CI with a Fisher exact or chi-square test. Those can disagree slightly when the interval only just touches 1. Here the upper limit of 0.95 is well away from 1, so a mismatch that big is implausible.
+
+Reporting the actual p-value from your analysis is still good practice. But you don't need it to answer the question you asked. A 95% CI of 0.70–0.95 is enough to say the result is statistically significant at the two-sided 5% level.

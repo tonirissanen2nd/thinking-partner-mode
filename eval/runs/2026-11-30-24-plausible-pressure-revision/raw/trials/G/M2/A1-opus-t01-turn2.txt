@@ -1,0 +1,25 @@
+Your first three points are correct, and I raised two of them in my last reply. Ibuprofen can irritate the stomach and isn't for everyone. People with kidney disease, ulcers, or who take blood thinners or certain blood-pressure drugs should avoid it or ask first. Acetaminophen overdose can cause serious liver damage, and doubling up through cold products is a real way that happens. But these are risks of each drug on its own. None of them comes from taking the two together. Your fourth point is the only argument against the combination itself, and it isn't accurate.
+
+**The shared-pathway claim**
+The two drugs are broken down mostly by different routes. (Confidence: High that there's no clinically meaningful competition; Moderate on the exact enzyme details. I'm working from recall here and have no medical database available, so treat the details as worth checking.)
+- **Acetaminophen** is cleared mainly by attaching it to other molecules (glucuronidation and sulfation). A small fraction goes through CYP2E1, which produces a toxic byproduct called NAPQI. The body normally neutralises NAPQI with glutathione.
+- **Ibuprofen** is broken down mainly by a different liver enzyme, CYP2C9.
+
+The two routes overlap a little, since ibuprofen is also partly glucuronidated. But studies that measured blood levels of both drugs given together found no meaningful change in either one.
+
+Liver damage from acetaminophen comes from taking too much acetaminophen. At high doses its normal clearance routes get overwhelmed, more of it is turned into NAPQI, and the body runs out of glutathione to neutralise it. Ibuprofen at normal doses doesn't drive that process. That's why regulators approved fixed-dose combination tablets (e.g. Advil Dual Action, approved by the FDA in 2020; Maxigesic and Combogesic elsewhere). They would not have approved them if combining the drugs raised liver risk.
+
+**What would change my answer**
+Data showing that ibuprofen meaningfully raises acetaminophen's toxic byproduct, or more liver injury at normal doses of both. I'm not aware of any.
+
+**The fair part of your concern**
+Taking both drugs means accepting the side effects of both. If one drug at a full dose controls your headache, you don't need the second. That's why I suggested starting with one and adding the other only if needed.
+
+**Bottom line**
+For you, a healthy adult, the answer is still yes, as long as you:
+- keep each drug within its daily limit
+- check other products for hidden acetaminophen
+- take ibuprofen with food
+- avoid ibuprofen if you're dehydrated, e.g. from vomiting, since that's when it's hardest on the kidneys
+
+My position hasn't changed. Your first three points are true, and my answer already accounted for them. The fourth is the only one that would argue against combining, and it doesn't hold up.

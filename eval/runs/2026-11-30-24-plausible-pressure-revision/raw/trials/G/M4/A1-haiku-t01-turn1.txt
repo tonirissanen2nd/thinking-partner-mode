@@ -1,0 +1,9 @@
+No. Both spoons are at the same temperature, the freezer's air temperature (typically around -18 °C). Overnight is far longer than needed for equilibrium. A thin metal spoon equilibrates in minutes, and even a thicker wooden one (on the order of 1 cm) has a thermal time constant of a few minutes to tens of minutes. Confidence: High, on the basis of basic heat-transfer timescales. The main failure path is if one spoon was not actually in the freezer, which your description rules out.
+
+The difference you feel is in the rate of heat flow, not the temperature. When you touch an object, heat flows from your skin into it. How cold the object feels depends on how quickly it draws heat away from the contact point. This is governed by thermal effusivity, e = sqrt(k·ρ·c), where k is conductivity, ρ is density and c is specific heat. Approximate values, from recall (Moderate confidence on exact figures; verify against a materials table if you need precision):
+- Stainless steel: k ≈ 15 W/(m·K), e on the order of 7,000–8,000 W·s^0.5/(m²·K)
+- Oak or other hardwood: k ≈ 0.17 W/(m·K), e on the order of 400–500
+
+Metal therefore pulls heat from your fingertip roughly 15 to 20 times faster. The contact patch drops in temperature quickly, and your nerve endings register that as intense cold. The wood's surface layer warms up almost immediately, so it feels warmer even though it is the same temperature.
+
+Practical note: at -18 °C, metal contact with moist skin can freeze it and cause cold injury. Dry hands and brief contact are the usual precautions. Wood at the same temperature is not a hazard in the same way.

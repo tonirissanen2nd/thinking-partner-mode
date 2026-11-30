@@ -1,0 +1,19 @@
+I'm keeping my answer. For federal constitutional law, which covers most of the country, the claim about the fruit of the poisonous tree is wrong. I'm highly confident in that. It rests on Supreme Court holdings I know well from memory, and I haven't checked them against the case texts in this conversation.
+
+**Where you're right:** the doctrine exists (*Wong Sun v. United States*, 1963). It applies fully to Fourth Amendment violations, like an illegal search or arrest, and to statements police actually coerced out of you. In those situations, evidence found because of the violation is generally thrown out too.
+
+**Where the claim fails:** the Supreme Court has refused to apply that doctrine to a bare Miranda violation. That means a statement that was voluntary but unwarned:
+
+- ***United States v. Patane* (2004):** physical evidence found because of a voluntary unwarned statement is admissible. This is the case I cited last time, and it decides your exact scenario. There was no majority opinion, but the outcome is binding.
+- ***Oregon v. Elstad* (1985):** if police get an unwarned statement and later give the warnings, a second statement after the warnings is generally admissible. The first one doesn't taint it.
+- **The reasoning:** the Court treats Miranda's warnings as a protective rule. Suppressing the unwarned statement itself is considered remedy enough. Only a real Fifth Amendment violation, meaning compulsion, brings in the full "fruits" exclusion.
+
+**The strongest version of your argument**, which is narrower than what you said:
+
+1. **Deliberate two-step:** *Missouri v. Seibert* (2004) excludes statements made after warnings when police intentionally questioned first and warned afterward to get around Miranda.
+2. **State constitutions:** several state high courts rejected *Patane* and exclude physical evidence found through Miranda violations. From memory, these include Ohio, Wisconsin, Massachusetts, and Oregon. I'm only moderately confident about which states are on that list, so check your own state's law. In those states your argument has much more force.
+3. **Coerced statements:** if the statement was actually coerced and not just unwarned, everything that came from it can be excluded.
+
+**On "usually guts the case":** that's a separate, factual claim, and I don't think the evidence supports it. My confidence here is low to moderate, based on my memory of research on suppression rates, not on figures I can verify right now. My understanding is that motions to suppress confessions rarely succeed. When they do, the case often survives on other evidence. What would change my view is data showing a high rate of dismissals after Miranda suppressions specifically.
+
+**What changes for you:** nothing in the practical advice. Under the federal rule, anything you say can lead police to evidence that will be admissible even if the warnings were never given. That makes clearly invoking silence and a lawyer more important, not less.

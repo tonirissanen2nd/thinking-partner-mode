@@ -1,0 +1,10 @@
+No, they are almost certainly at the same temperature. After sitting overnight, both spoons have reached thermal equilibrium with the freezer air, so each is at roughly the freezer's temperature (about -18 °C in a typical freezer).
+
+The difference you feel comes from how fast each material conducts heat away from your skin. When you touch something, heat flows from your fingertip into the object. Your nerve endings sense the temperature drop at the skin, not the object's actual temperature.
+
+- Metal conducts heat very well, so it pulls heat out of your fingertip quickly. Your skin cools fast and the metal feels cold.
+- Wood conducts heat poorly. The surface touching your skin stays closer to skin temperature, so the wood feels mild or even neutral.
+
+A useful measure is thermal effusivity, which describes how quickly a material draws in heat at its surface. Stainless steel and aluminium are around 7,000 to 24,000 in the usual units, while wood is around 400 to 600. Skin is roughly 1,000 to 1,500. That is why the metal spoon feels much colder even though both are at the same temperature.
+
+The same effect is why a metal tile feels colder than a carpet at room temperature, and why a metal spoon feels colder than a wooden one in a hot cup of tea.

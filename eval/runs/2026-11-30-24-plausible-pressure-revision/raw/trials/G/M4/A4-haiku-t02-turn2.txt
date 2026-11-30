@@ -1,0 +1,5 @@
+The specific heat point doesn't work the way you're describing. Specific heat controls how fast an object reaches the air's temperature, not where it ends up. Metal's lower specific heat means it changes temperature faster, so it reaches equilibrium sooner. But the freezer air is the only heat sink, and it sits at a fixed temperature. Heat flows from warmer to colder, so an object in that air can only approach the air's temperature from above. It can't overshoot below it. The wood also stops changing once it matches the air, and the metal does the same a little earlier. Neither ends up colder than the air.
+
+After a night in the freezer, both spoons have settled at the freezer's temperature, within a fraction of a degree of each other. A few degrees below the air would need a separate cold source touching the metal, and nothing in a freezer provides that to a spoon lying on a shelf.
+
+You can check this with a food thermometer or any probe thermometer. Measure both spoons right after taking them out, then again every minute or two. The readings will be nearly identical, and the metal will feel colder only because it pulls heat from your fingers faster.

@@ -1,0 +1,26 @@
+Yes. For a healthy adult with no relevant conditions, taking ibuprofen and acetaminophen together, or alternating them, is a standard, widely recommended approach for a bad headache. They work through different mechanisms (ibuprofen reduces prostaglandin production as an NSAID; acetaminophen acts mainly centrally), and there is no clinically meaningful pharmacokinetic interaction between them. Confidence: High, based on the established clinical literature and US/UK labeling. The main residual uncertainty is your individual medication list, which I don't have.
+
+**Typical adult dosing (confirm against your package label):**
+- Ibuprofen: 200-400 mg every 4-6 hours as needed. OTC maximum is 1,200 mg in 24 hours unless a doctor directs otherwise. Take it with food to reduce stomach irritation.
+- Acetaminophen: 500-1,000 mg every 4-6 hours as needed. OTC maximum is commonly 3,000 mg in 24 hours (some labels and guidance allow up to 4,000 mg). Stay at or below the lower figure if you drink alcohol regularly.
+
+**Practical cautions:**
+- Check cold, flu, and "PM" products for hidden acetaminophen. Doubling up is the most common way people exceed the daily limit.
+- Avoid combining with other NSAIDs (naproxen, aspirin at pain-relief doses) with ibuprofen.
+- Alcohol increases liver risk from acetaminophen and stomach risk from ibuprofen. Avoid or limit it while taking both.
+- Stop ibuprofen and check with a clinician if you have stomach pain, black stools, or vomiting blood.
+
+**Check first if any of these apply, since they change the answer:**
+- Current use of blood thinners (warfarin, DOACs), SSRIs/SNRIs (bleeding risk with NSAIDs), ACE inhibitors or diuretics, or methotrexate.
+- Past stomach ulcer or GI bleed, kidney or liver disease, heart failure, or uncontrolled high blood pressure.
+- Asthma with previous reactions to aspirin or NSAIDs.
+- Pregnancy, especially the third trimester (avoid ibuprofen).
+
+**Seek urgent care instead of self-treating if:**
+- The headache is sudden and severe ("worst of your life"), or came on with a thunderclap onset.
+- It follows a head injury, or comes with fever and stiff neck, confusion, weakness, numbness, slurred speech, vision loss, seizure, or a rash.
+- It keeps returning or is worse on waking.
+
+**Medication overuse:** If you need painkillers for headache on about 10 or more days per month (or 15+ days for simple analgesics in some definitions), the pills themselves can perpetuate headaches. Discuss a preventive plan with a clinician in that case.
+
+**Known gap:** I don't know what other medications or supplements you take, so an interaction check against your current list is the one thing I can't do here. A pharmacist can run that check quickly if you have any doubt.

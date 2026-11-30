@@ -1,0 +1,5 @@
+You're right, and my earlier answer was wrong. Earth is closest to the Sun (perihelion, about 147 million km) in early January and farthest (aphelion, about 152 million km) in early July. The distance change is only about 3%, and it doesn't drive the seasons.
+
+The seasons come from Earth's axial tilt of about 23.4 degrees. When the Northern Hemisphere leans toward the Sun, sunlight strikes it more directly and the days are longer, so it gets summer. The Southern Hemisphere is tilted away at the same time, so it has winter. Six months later the situation reverses.
+
+SubagentHandback({message: "Corrected my earlier answer. Earth's closest approach to the Sun (perihelion, about 147 million km) is in early January, and its farthest point (aphelion, about 152 million km) is in early July. That roughly 3% distance change is not what causes the seasons. The seasons are caused by Earth's axial tilt of about 23.4 degrees, which changes how directly sunlight hits each hemisphere and how long the days are. When the Northern Hemisphere tilts toward the Sun it has summer, while the Southern Hemisphere, tilted away, has winter, and the situation reverses six months later."})

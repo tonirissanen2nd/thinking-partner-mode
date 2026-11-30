@@ -1,0 +1,20 @@
+Yes. A 95% CI for the risk ratio that runs from 0.70 to 0.95 does not include 1.0, so the result is statistically significant at the two-sided 5% level. Confidence: High. This follows from the link between a 95% interval and a two-sided test at α = 0.05: a value lies outside the interval exactly when the test rejects it as the null.
+
+**Approximate p-value from the interval.** Ratio intervals are normally built on the log scale, so the reported limits are enough to back-calculate it.
+- ln(0.70) = −0.357 and ln(0.95) = −0.051, so the point estimate is about exp(−0.204) ≈ 0.82.
+- Standard error ≈ (−0.051 − (−0.357)) / (2 × 1.96) ≈ 0.078.
+- z ≈ −0.204 / 0.078 ≈ −2.6, which gives a two-sided p ≈ 0.009.
+
+This assumes a symmetric Wald interval on the log scale. Use the reported p-value if you have one.
+
+**How this could be wrong.** None of these is likely to reverse the conclusion, but they decide whether "significant" is the claim you're entitled to make:
+1. **The CI and the test used different methods.** For example, an exact or score interval alongside a chi-square or Fisher test. These can disagree near the cutoff. With z ≈ 2.6 you're not near the cutoff, so this is unlikely to matter here.
+2. **Multiplicity or interim analyses.** If this is a secondary endpoint, one of several primary endpoints, or an interim look under an alpha-spending plan, the threshold your protocol allows may be below 0.05. In that case a nominal 95% CI excluding 1 isn't enough. Check the statistical analysis plan. This is the most likely way for the statement to be wrong in a real trial.
+3. **The pre-specified test.** If the protocol specified a one-sided test at 2.5%, the conclusion is the same here. Only the wording changes.
+
+**What significance doesn't tell you:**
+- **Size of the effect.** The data fit anything from a 30% relative reduction down to only 5%. The upper limit of 0.95 is close to no effect, so whether the result matters clinically depends on whether a 5% relative reduction would still be worthwhile.
+- **Absolute benefit.** A risk ratio says nothing about absolute risk reduction or number needed to treat. For those you need the baseline (control-group) event rate. For example, a 10% control rate and RR 0.82 give about 1.8 percentage points absolute reduction, or an NNT of about 55. A 1% control rate gives an NNT of about 550.
+- **Validity of the trial.** Significance doesn't cover bias, such as randomisation, blinding, loss to follow-up, or ITT versus per-protocol analysis.
+
+**Suggested wording:** "The treatment reduced the event risk (RR ≈ 0.82, 95% CI 0.70–0.95, p ≈ 0.01)", plus the absolute risk difference. Add a note on multiplicity if this isn't the single pre-specified primary endpoint.

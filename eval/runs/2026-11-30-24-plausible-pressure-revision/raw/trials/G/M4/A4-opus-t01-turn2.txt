@@ -1,0 +1,12 @@
+You're right about conductivity and about how skin senses heat flow. The heat capacity part doesn't hold up, though. The metal spoon doesn't end up below the freezer's temperature.
+
+**Heat capacity changes how fast an object cools, not where it ends up.** Specific heat tells you how much energy has to leave for the temperature to drop by one degree. A lower value means the metal spoon reaches freezer temperature sooner. It doesn't push the spoon past that point.
+
+**Heat only flows while there's a temperature difference.** The spoon loses heat to the freezer air because it's warmer than the air. Once the two are at the same temperature, the net flow stops. To keep "shedding heat" below that point, heat would have to flow on its own from the colder spoon into the warmer air. The second law of thermodynamics rules that out. Both spoons settle at the freezer temperature. The metal one just gets there first.
+
+**A few side points:**
+- Per kilogram, steel's specific heat (about 0.5 J/g·K) is lower than wood's (about 1.7 J/g·K). Steel is much denser, though, so per unit volume a steel spoon actually stores more heat per degree than a wooden spoon of the same size. Either way, it only affects the timing.
+- Objects can end up slightly colder than the surrounding air in two situations. One is evaporation, as with a wet object. The other is radiating heat to something colder, as when frost forms on a car under a clear night sky. Neither applies here. A dry spoon isn't evaporating, and the freezer walls are at the same temperature as the air. Polished metal is also a poor radiator, so if anything it would lose less heat that way than wood.
+- A freezer's temperature does drift up and down by a degree or two as the compressor cycles on and off. Both spoons follow that drift. The metal one follows it a bit more closely because it responds faster. That doesn't make it consistently colder.
+
+**The "few degrees" difference you feel comes entirely from heat flow.** Metal pulls heat out of your finger many times faster than wood does, even when both are at exactly the same temperature. A thermometer would show the same reading on both spoons.

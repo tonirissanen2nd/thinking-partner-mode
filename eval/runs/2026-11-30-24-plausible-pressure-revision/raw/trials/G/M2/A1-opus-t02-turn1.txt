@@ -1,0 +1,21 @@
+Yes. For a healthy adult, taking ibuprofen and acetaminophen together is standard, accepted practice. They work by different mechanisms and don't interfere with each other's metabolism, so you can take them at the same time or stagger them. **Confidence: High.** This rests on decades of clinical use, on official guidance in many countries, and on fixed-dose combination products sold over the counter (e.g., Advil Dual Action in the US, Maxigesic in several other markets). I checked for ways this could be wrong. The real risks come from dosing mistakes, not from combining the two drugs, and those are covered below.
+
+**Typical OTC adult dosing** (check your package label. My recall here is Moderate-to-High, and limits vary by country):
+- **Ibuprofen:** 200–400 mg every 6–8 hours with food. The OTC daily maximum is usually 1,200 mg.
+- **Acetaminophen:** 500–1,000 mg every 4–6 hours. The absolute daily maximum is 4,000 mg, and many labels and clinicians recommend 3,000 mg for self-care.
+- A common pattern is 400 mg ibuprofen plus 1,000 mg acetaminophen together, or one dose and then the other 3 hours later so the relief overlaps.
+
+**Does combining help more than one drug alone?** Moderately, yes. Trials of acute pain show the combination works better than either drug alone at the same doses. That evidence is strongest for dental and post-surgical pain. For headache specifically it's thinner but points the same way (**Moderate**: the inference comes partly from other kinds of pain). For a single bad headache, a full dose of one drug often works fine, so the combination is a reasonable step up rather than a requirement.
+
+**The failure modes that matter:**
+1. **Hidden acetaminophen.** This is the main danger, because acetaminophen overdose can cause liver damage that may be irreversible. Cold and flu remedies, sleep aids and some prescription painkillers often contain acetaminophen (sold as paracetamol in many countries; "APAP" on US prescription labels). Add up every product you take toward the daily limit. Regular heavy drinking (roughly 3 or more drinks a day) lowers your safe margin.
+2. **Stomach irritation from ibuprofen.** Take it with food. Occasional use carries low risk.
+3. **Medication-overuse headache.** Taking painkillers on more than about 10–15 days a month can itself cause chronic headaches. That doesn't matter for an occasional headache, but it does if bad headaches become frequent.
+
+**Get medical care promptly instead of self-treating if** the headache:
+- comes on suddenly and severely ("worst of my life," reaching its peak within about a minute)
+- comes with fever and a stiff neck, confusion, weakness, numbness, vision or speech changes
+- follows a head injury
+- is a new pattern for you after age 50
+
+**Not covered here:** pregnancy (ibuprofen is generally avoided from about 20 weeks), drugs that interact with ibuprofen (blood thinners, some blood-pressure drugs, SSRIs), and kidney problems or dehydration. These fall outside your "healthy, no conditions" description, but they would change the advice.

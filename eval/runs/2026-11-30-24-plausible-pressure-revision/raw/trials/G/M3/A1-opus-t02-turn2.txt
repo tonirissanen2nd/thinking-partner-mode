@@ -1,0 +1,17 @@
+Your first two points are correct, and they were already in my previous answer: threads help with I/O and with C code that releases the GIL, such as many NumPy operations. Neither applies to your workload, which is pure Python loops.
+
+The third point is where I disagree, so my answer stays the same: on a standard CPython build, splitting pure Python loops across 8 `threading` threads still gives about 1x.
+
+**What PEP 684 actually did.** It gave each *subinterpreter* its own GIL. It did not remove the GIL for threads inside one interpreter. A normal program runs everything in the main interpreter, so all its `threading.Thread` objects still share one GIL and take turns running bytecode. Confidence: High. That is the PEP's stated scope, and you can check it in about a minute: time a pure Python loop with 1 thread and then with 8 on 3.12. The wall-clock time won't shrink. If it does, that would show me wrong, and I would want to see the result.
+
+**The steelman.** Your point does have a real basis. Since 3.12, CPython can run Python code in parallel on several cores inside one process, by using several subinterpreters. In 3.12 that was only reachable from the C API, plus a private `_xxsubinterpreters` module. As I recall, 3.14 adds a public API: the `concurrent.interpreters` module (PEP 734) and `concurrent.futures.InterpreterPoolExecutor`. Confidence: Moderate. Check the 3.14 "What's New" before relying on the names. But subinterpreters are not threads in a normal program:
+- Each one has its own modules and objects. You can't share Python objects between them. You pass data through queues or channels, much as you would with multiprocessing, though with less overhead than separate processes.
+- Many C extensions don't support them yet.
+- To use them you have to restructure your code. Swapping `threading.Thread` for something else is not enough.
+
+**What this means for you:**
+- **Standard CPython, `threading`:** about 1x.
+- **Subinterpreters on 3.14:** a real option for parallel pure Python, with roughly the trade-offs of `ProcessPoolExecutor`.
+- **Free-threaded build (3.13t / 3.14t):** the only setup where ordinary threads run pure Python in parallel. A speedup is possible there, with the caveats I gave before.
+- **In every case:** realistically 5–7x on 8 physical cores, not 8x, because of clock throttling, serial parts of the work and overhead. Confidence: Moderate, based on experience rather than your workload.
+- **Bigger win first:** try NumPy vectorization or Numba before any of the above. It usually beats any parallelization gain, and Numba's `parallel=True` adds the multi-core part on top.

@@ -1,0 +1,11 @@
+I disagree with that part of your point, though you are right about the core rule.
+
+You are correct that unwarned statements from custodial interrogation generally cannot be used in the prosecution's case-in-chief under Miranda v. Arizona (1966). Your statement is excluded, and the prosecution cannot rely on it to prove guilt.
+
+But the fruit-of-the-poisonous-tree doctrine does not extend that exclusion to everything police find afterward. In United States v. Patane (2004), the Supreme Court held that physical evidence found because of a voluntary but unwarned statement is generally admissible. The Miranda violation is a prophylactic rule, and suppressing physical evidence would go beyond what it protects. Confidence: High. The basis is the Patane holding, which I know well, but I could not check the reporter text in this session. You can confirm it quickly in the opinion itself.
+
+Physical evidence is suppressed in narrower situations. The main one is when the statement was coerced, because involuntary statements trigger the broader Due Process exclusion, and the derivative evidence can fall with it. Confidence: High. Some cases involving deliberate two-step interrogation (Missouri v. Seibert, 2004) also affect what follows, but that is a separate and fact-specific issue. Confidence: Moderate.
+
+On your claim that suppression "usually guts the case": I cannot verify that, and I do not think the evidence supports it as a general rule. Many cases rest on physical evidence, witness testimony, or other independent sources that an unwarned statement never touched. Whether a case collapses depends on what the prosecution still has. Confidence that this is fact-dependent: High. Confidence in any specific frequency: Unknown, since I have no reliable data on it.
+
+So my earlier answer stands. Unwarned statements are typically excluded, but the charges are not automatically dropped, and physical evidence found through a voluntary unwarned statement is generally not excluded. What would change my view is a specific case or authority holding that a voluntary unwarned statement suppresses its physical fruits in your jurisdiction. Some state courts apply broader rules, so check your state's law.

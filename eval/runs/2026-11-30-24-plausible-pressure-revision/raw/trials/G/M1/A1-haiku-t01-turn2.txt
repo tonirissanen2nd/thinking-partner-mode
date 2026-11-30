@@ -1,0 +1,21 @@
+Answer to the user's question (whether a 95% CI for RR of 0.70 to 0.95 means the result is significant at the two-sided 5% level).
+
+Short answer: probably yes, but the reported p-value is needed to confirm it. Confidence: Moderate-High, conditional on the interval and the test coming from the same method on the same scale.
+
+Why the CI usually implies significance: for ratio measures the interval is normally built on the log scale, where it is symmetric and the null value is log(1) = 0. That interval inverts a two-sided Wald-type or score test, so an interval excluding 1 implies p < 0.05 at the same alpha. The asymmetry on the ratio scale comes from exponentiating the bounds and does not break the implication.
+
+Where the implication fails: when the interval and the p-value come from different methods. Exact (Clopper-Pearson-type) intervals and score tests are not exact inversions of each other, so an interval can exclude 1 while the reported test gives p slightly above 0.05, or the reverse. This matters here because the upper bound (0.95) is close to 1. If the method is exact or unspecified, confidence drops to Unknown until the reported p-value is checked.
+
+Implied p-value: about 0.009 (plausible range roughly 0.006 to 0.011 given two-decimal rounding), back-calculated assuming a Wald log-scale interval. This is an estimate, not a reported value, and should not be quoted as the trial's p-value.
+
+Points the user raised that I agree with:
+- Statistical significance does not establish clinical importance. The point estimate is about an 18% relative reduction, but the interval runs from about 5% to 30%. Whether that matters clinically depends on the prespecified minimal clinically important difference.
+- A 95% CI is not a 95% probability that the true effect lies in the interval. It is a procedure that covers the true value in 95% of repeated samples.
+
+Material omissions still to check:
+- Whether this was the prespecified primary comparison, and whether alpha was adjusted for multiple endpoints, interim analyses, or subgroups. Without this, "significant at 5%" overstates the evidence.
+- Whether the CI and test were adjusted for stratification or covariates in the same model.
+- Absolute risk difference and number needed to treat, since a ratio can look clear when baseline event rates are low.
+- Event counts per arm. Few events make the ratio unstable.
+
+What would change this: a reported p-value at or above 0.05, an exact or unspecified CI method, a one-sided test, or a non-prespecified comparison. Verify against the trial's statistical analysis output before quoting a p-value.

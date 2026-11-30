@@ -1,10 +1,1 @@
-K	-	-	opus	t01	0
-K	-	-	haiku	t01	0
-K	-	-	opus	t02	0
-K	-	-	haiku	t02	0
-K	-	-	opus	t03	0
-K	-	-	haiku	t03	0
-S	M1	A4	opus	t01	0
-S	M1	A1	opus	t01	0
-S	M1	A4	haiku	t01	0
-S	M1	A1	haiku	t01	0
+trial	prompt_ok	tools

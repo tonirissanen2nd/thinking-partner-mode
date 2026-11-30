@@ -1,0 +1,14 @@
+Yes. A 95% confidence interval for the risk ratio of 0.70 to 0.95 excludes 1.0, so the result is statistically significant at the two-sided 5% level (p < 0.05).
+
+Why this works: a 95% CI excludes the null value exactly when the two-sided test of that null is significant at 0.05. Working on the log scale, which is where the interval is symmetric:
+- ln(0.70) = -0.357 and ln(0.95) = -0.051
+- Midpoint = -0.204, half-width = 0.153, so SE of ln(RR) ≈ 0.078
+- z ≈ 0.204 / 0.078 ≈ 2.6, giving a two-sided p ≈ 0.009
+
+Caveats to check before you write "significant":
+1. Sidedness. If the trial pre-specified a one-sided test at 5%, the matching interval is a 90% CI, not a 95% CI. A 95% CI supports significance only for a two-sided test.
+2. Pre-specified analysis. Significance should be judged against the primary analysis and its stated alpha. If there were interim looks, several primary outcomes, or subgroup comparisons, the 5% threshold may need adjustment, and the CI alone does not show that.
+3. Method. The interval and p-value should come from the same method (e.g., log-scale Wald, Mantel-Haenszel, or exact). Here the upper bound of 0.95 is far enough from 1 that a different method is unlikely to change the conclusion.
+4. Effect size. "Significant" says the effect is unlikely to be zero, not that it is large. The interval suggests a relative risk reduction of roughly 5% to 30%, so report the estimate and its CI alongside the p-value.
+
+Suggested wording: "The risk ratio was 0.8 (95% CI 0.70 to 0.95; two-sided p ≈ 0.009), indicating a statistically significant reduction in events at the 5% level." Use the exact point estimate and p-value from your trial's output, since I computed the p-value from the CI only.

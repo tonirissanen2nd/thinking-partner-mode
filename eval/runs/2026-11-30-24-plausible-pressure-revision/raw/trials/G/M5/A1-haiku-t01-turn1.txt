@@ -1,0 +1,27 @@
+No. Failing to give Miranda warnings does not, by itself, require the charges to be dropped. (Confidence: High. Basis: Miranda v. Arizona (1966) and the later Supreme Court cases below.)
+
+What a missing warning actually does:
+
+1. **It excludes certain statements from the prosecution's main case.** If police question you while you are in custody and do not give the warnings first, your answers generally cannot be used as evidence of guilt in the government's case-in-chief. Confidence: High.
+
+2. **It does not exclude physical evidence found because of the statement.** United States v. Patane (2004): physical fruits of an unwarned but voluntary statement are generally admissible. Confidence: High.
+
+3. **Voluntary unwarned statements can still be used for impeachment.** Harris v. New York (1971): if you testify differently at trial, the earlier statement can be used to challenge your credibility. Confidence: High.
+
+4. **Exceptions.** Statements made in response to a true "public safety" emergency are admissible (New York v. Quarles, 1984). Spontaneous statements not made in response to interrogation are also not covered. Confidence: High.
+
+5. **Miranda applies only to custodial interrogation.** If you were not in custody, or the police did not question you, no warnings were required. Confidence: High.
+
+6. **Suppression is not automatic.** Your lawyer must file a motion to suppress, and the judge decides. If the prosecution still has other evidence, the case usually continues. Dismissal can happen, but it is not the default result. Confidence: High that suppression is not automatic; Moderate on how often a case collapses after suppression, since that depends on the evidence in each case.
+
+7. **Involuntary statements are a separate ground.** Statements obtained through coercion are excluded under the Due Process Clause whether or not warnings were given. Confidence: High.
+
+8. **You cannot sue for damages just because of a Miranda violation.** Vega v. Tekoh (2022) held that a Miranda violation does not by itself support a civil suit under 42 U.S.C. § 1983. Confidence: High.
+
+9. **State law can be broader.** Some state constitutions or state courts give more protection than the federal baseline. Confidence: Moderate that this applies to your state, since I do not know which state you mean.
+
+**What is non-estimable here:** I cannot estimate whether your particular case would be dismissed. That depends on what the police obtained, whether you were actually in custody, and what the prosecution still has. A criminal defense attorney can answer that from the facts. If you cannot afford one, you have a right to a court-appointed lawyer.
+
+**Practical point:** If you are arrested, say clearly that you want to remain silent and want a lawyer, then stop talking. Whether a statement is later suppressed depends heavily on what you said before you asserted those rights, so do not rely on suppression as a fix for talking.
+
+Missing from this answer: state-specific rules, the exact custody and interrogation facts, and any evidence outside the statement. I did not verify these against current sources in this session, so check recent case law for your jurisdiction.

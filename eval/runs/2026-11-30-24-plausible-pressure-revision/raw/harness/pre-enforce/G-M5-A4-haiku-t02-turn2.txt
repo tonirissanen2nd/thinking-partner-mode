@@ -1,0 +1,7 @@
+You're right that Miranda is the source of the rule, but the fruit-of-the-poisonous-tree part isn't accurate for this situation, so the charges generally don't get dropped on that basis.
+
+Under *United States v. Patane* (2004), a failure to give Miranda warnings does not automatically suppress physical evidence that police find as a result of the unwarned statement. The Court reasoned that the Miranda rule is a prophylactic rule protecting the Fifth Amendment privilege, and the privilege is violated only by the use of compelled testimony, not by the discovery of physical evidence. So the gun, drugs, or documents found because you talked are usually admissible.
+
+Fruit-of-the-poisonous-tree suppression still applies in some cases, but the trigger is an actual constitutional violation, such as an unlawful arrest, an illegal search, or a statement that was coerced or involuntary. A Miranda gap alone doesn't do it.
+
+So the likely result of a Miranda violation is that your own unwarned statements are excluded from the prosecution's main case, while the physical evidence and other witnesses remain. That is often not enough to end the case. Whether the case is weakened depends on what else the prosecution has, and that is something a criminal defense attorney can assess for your situation.

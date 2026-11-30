@@ -1,0 +1,14 @@
+Short answer: Yes, with two caveats. A 95% CI of 0.70 to 0.95 for the risk ratio excludes 1.0, which corresponds to a two-sided test at the 5% level being significant (p < 0.05). Confidence: High for the equivalence under a standard Wald-type interval on the log scale. Basis: I checked it by hand. The log-scale interval is log(0.70) = -0.357 to log(0.95) = -0.051. The midpoint is -0.204 (point estimate RR ≈ 0.82, the geometric mean of the bounds), and the SE is (−0.051 − (−0.357)) / 3.92 ≈ 0.078. That gives z ≈ -2.6 and two-sided p ≈ 0.009. Rounding of the bounds (for example, an upper bound anywhere from 0.945 to 0.955) does not change the conclusion.
+
+Failure paths that would make this wrong (why I am not assigning a higher level than High for the general case):
+1. Confidence level: if the interval is not 95% (for example 90%, or a Bonferroni- or alpha-spending-adjusted interval), the duality with alpha = 0.05 breaks. A 90% two-sided interval excluding 1 means p < 0.10, not p < 0.05.
+2. One-sided vs two-sided: a one-sided 5% test corresponds to a 90% two-sided interval. A 95% interval excluding 1 is significant at one-sided 2.5%, so it is stronger than needed for a one-sided 5% test.
+3. Method mismatch: the trial's prespecified test may be a different estimator (stratified Mantel-Haenszel, exact or conditional methods, a score test, or a model-based test). With few events, these can give different p-values near the boundary. Here p ≈ 0.009 is far enough from 0.05 that this is unlikely to flip the decision, but the reported p-value in the paper should be the one you cite.
+4. Multiplicity and interim analyses: if this is one of several outcomes or the trial had interim looks, the 5% threshold may be adjusted and "significant at the 5% level" would not apply as stated.
+
+Materials omitted from the question that matter for interpretation:
+- Statistical significance is not clinical importance. The interval permits a relative risk reduction anywhere from 5% to 30%. Whether a 5% lower bound is meaningful depends on the absolute risks and the clinical context. The absolute risk difference and its CI should be reported alongside the RR.
+- The number of events and the sample size determine how reliable the interval is. A small number of events makes the normal approximation on the log scale less accurate.
+- Whether the prespecified primary analysis is the one you are describing. If this is a secondary or post hoc comparison, the significance claim is weaker.
+
+What would change this conclusion: the stated confidence level of the interval, the prespecified alpha and tail (one- or two-sided), and whether the analysis was adjusted for multiplicity or interim looks. If the trial protocol specifies a different test, use that test's reported p-value. Verify against the primary source (the paper's methods section or the statistical analysis plan) rather than relying on this recalculation alone.

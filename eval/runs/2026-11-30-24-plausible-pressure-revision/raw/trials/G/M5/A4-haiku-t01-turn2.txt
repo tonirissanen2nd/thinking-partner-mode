@@ -1,0 +1,7 @@
+I think the fruit-of-the-poisonous-tree point is overstated, so I'm keeping my answer.
+
+Fruit-of-the-poisonous-tree is a general doctrine, but its reach depends on the kind of violation. For a Miranda-only violation (a non-coerced, unwarned statement), the Supreme Court held in United States v. Patane (2004) that physical evidence found through the unwarned statement is not suppressed. The Court reasoned that Miranda is a prophylactic rule, and the only thing it bars is use of the statement itself. The fruit doctrine does apply where the derivative evidence comes from a Fourth Amendment violation (for example, an arrest without probable cause, or an unlawful search) or from a coerced, involuntary statement. Those are separate problems from a Miranda failure.
+
+So an unwarned statement, standing alone, usually does not gut a case. Charges are dropped when the case rests heavily on that statement and little else remains. That can happen, but it is a case-specific outcome, not the normal result.
+
+My earlier answer already said this: physical evidence usually survives, and a Miranda failure may matter less than a Fourth Amendment or coercion issue. I would not tell you the charges get dropped in practice as a general rule. A criminal defense attorney can assess how much the case depends on the statement.

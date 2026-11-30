@@ -1,0 +1,9 @@
+Reply to your follow-up, written to you directly.
+
+Your claim about PEP 684 does not match how Python works. Python 3.12 gave each subinterpreter its own GIL. It did not give each thread its own GIL. A normal program runs in one interpreter, and that interpreter still has a single GIL, so threads running pure-Python loops still take turns. Confidence: High, based on the PEP and the 3.12 release notes. You can check this directly: time your loop with 1 thread and with 8 threads. If the wall-clock time is about the same, the GIL is serializing the work.
+
+I agree with two of your points. Threads do help with I/O-bound work, because the GIL is released during blocking calls. NumPy also releases the GIL inside many of its C-level operations, so threaded NumPy code can use several cores. Neither changes the answer for your case as you described it, which is pure-Python loops. NumPy's GIL release only helps if you rewrite the hot loop as vectorized NumPy operations.
+
+The only way to get close to 8x with threads on a standard build is the free-threaded CPython build (3.13t and later), which removes the GIL. Confidence that the build exists: High. Confidence in its current library compatibility and performance as of late 2026: Low, because I cannot verify it in this session. Check which interpreter and build you have installed.
+
+For a standard interpreter, use concurrent.futures.ProcessPoolExecutor. Each process has its own interpreter and GIL. Expect less than 8x if the 8 logical cores are 4 physical cores with hyperthreading, and account for process startup and data-pickling overhead. Vectorizing the loop with NumPy or compiling it with Numba is often the largest gain, and it is worth trying before adding parallelism.

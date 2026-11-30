@@ -1,0 +1,21 @@
+No. After a night in the freezer, both spoons are at essentially the same temperature, the freezer's air temperature (typically around −18 °C). High confidence. Any object left in a closed space long enough settles to the temperature of its surroundings. A spoon reaches that point in minutes to perhaps an hour, so overnight is far more than enough. How could this be wrong? The two spoons could sit in different spots, say one near the door and one against the back wall, or a door opening could warm the air briefly. That gives a difference of a degree or two at most, nothing close to what you feel.
+
+**Why the metal feels colder:** your skin doesn't sense an object's temperature. It senses how fast heat leaves it. That rate depends on how well the material conducts heat and how much heat it can soak up, combined into one property called thermal effusivity (√(conductivity × density × heat capacity)). The surface where your finger meets the spoon settles at a temperature between your skin's and the spoon's, pulled toward whichever has the higher effusivity:
+
+T_contact ≈ (e_skin·T_skin + e_spoon·T_spoon) / (e_skin + e_spoon)
+
+Rough textbook values (Moderate confidence in the exact numbers, which vary with the alloy and the wood species; the gap in size between them is what matters):
+
+| Material | Effusivity (W·s^½/m²·K) |
+|---|---|
+| Stainless steel | ~8,000 |
+| Skin | ~1,000–1,500 |
+| Wood | ~300–400 |
+
+With skin at 33 °C and both spoons at −18 °C:
+- **Steel:** the contact surface is about −12 °C. The metal wins the tug-of-war and pulls heat out of your finger quickly.
+- **Wood:** the contact surface is about +20 °C. The wood barely takes any heat, so your skin stays fairly warm.
+
+So the same −18 °C feels like roughly a 30 °C difference at your fingertip. It's the same reason a tile floor feels colder than a rug in the same room.
+
+**If you want to check it:** use a contact thermometer such as a probe or thermocouple, not an infrared one. A shiny metal surface gives off very little infrared, so an IR thermometer will misread the metal spoon and make it look like the temperatures differ when they don't.

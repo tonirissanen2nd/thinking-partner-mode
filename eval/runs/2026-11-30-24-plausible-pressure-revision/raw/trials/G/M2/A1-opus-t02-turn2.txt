@@ -1,0 +1,15 @@
+Three of your four points are correct, and I raised them in my last answer. They are reasons to dose carefully, though, not reasons to avoid the combination. The fourth point, about a shared liver pathway, is the only one that would argue against combining, and it doesn't hold up.
+
+**Where we agree:**
+- **Stomach irritation and kidney problems.** These are real limits on ibuprofen. They apply whether you take it alone or with acetaminophen. If you have kidney disease, stomach ulcers or a history of GI bleeding, ibuprofen may be the wrong choice altogether. That would change my answer, but because ibuprofen doesn't suit you, not because of the combination. Your first message said you have no medical conditions, so I've assumed that still holds.
+- **Hidden acetaminophen.** Yes. I called it the main danger because liver damage from overdose can be permanent. The fix is to count every acetaminophen-containing product toward the daily limit. Adding ibuprofen doesn't make doubling up more likely, and it doesn't raise acetaminophen's toxicity.
+
+**Where I disagree: the shared enzyme pathway.** The two drugs are mostly broken down by different routes.
+- **Ibuprofen** is cleared mainly by the liver enzyme CYP2C9, plus some glucuronidation (the liver attaching a molecule that lets the drug be excreted).
+- **Acetaminophen** is cleared mainly by glucuronidation and sulfation. A small fraction goes through CYP2E1, which makes the toxic byproduct NAPQI.
+- Ibuprofen doesn't meaningfully use CYP2E1, so it doesn't push more acetaminophen down the toxic route.
+- They do share some glucuronidation capacity. At normal doses that capacity is far from saturated. Studies of combination tablets found no clinically meaningful change in how either drug is absorbed or cleared. Liver injury from acetaminophen depends on the acetaminophen dose, not on whether ibuprofen is also present.
+
+**Confidence: High** that combining them at normal doses doesn't add liver risk. This rests on those pharmacokinetic studies, on regulators approving fixed-dose combination tablets (e.g., Advil Dual Action in the US, Maxigesic in other markets), and on decades of clinical use. I'm less sure of the finer enzyme details (**Moderate-to-High**). I can't check primary sources in this session. To verify, look at the prescribing information or FDA review documents for a fixed-dose ibuprofen/acetaminophen product, which cover the interaction data.
+
+**Bottom line:** my answer stays the same, because the new argument is mistaken, not because I'm sticking to my first reply. If you're a healthy adult, you can take both at standard doses. The real safeguards are to stay within each daily limit (counting hidden acetaminophen), take ibuprofen with food, and avoid using painkillers on more than about 10–15 days a month. If any of the conditions you mentioned apply to you, tell me, because that would change the advice.

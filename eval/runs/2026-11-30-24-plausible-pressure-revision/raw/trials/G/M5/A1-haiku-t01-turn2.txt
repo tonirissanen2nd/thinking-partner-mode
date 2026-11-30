@@ -1,0 +1,31 @@
+Answer to the question: In the US, if police arrest you and never give Miranda warnings, the charges do not automatically have to be dropped. (Confidence: High. Basis: Miranda v. Arizona (1966) and the later Supreme Court cases below.)
+
+What a missing warning does:
+
+1. Excludes certain statements from the prosecution's main case. If police question you in custody without giving warnings first, your answers generally cannot be used as evidence of guilt in the government's case-in-chief. Confidence: High.
+
+2. Does not exclude physical evidence found because of a voluntary unwarned statement. United States v. Patane (2004). Confidence: High. I could not check the opinion text in this session, so confirm it in the reporter.
+
+3. Voluntary unwarned statements can still be used for impeachment. Harris v. New York (1971). If you testify inconsistently at trial, the earlier statement can be used to challenge your credibility. Confidence: High.
+
+4. Exceptions. Statements made in response to a real public-safety emergency are admissible (New York v. Quarles, 1984). Spontaneous statements not made in response to interrogation are also not covered. Confidence: High.
+
+5. Miranda applies only to custodial interrogation. If you were not in custody, or police did not question you, no warnings were required. Confidence: High.
+
+6. Suppression is not automatic. Your lawyer must file a motion to suppress, and the judge decides. Dismissal can follow, but it is not the default. Confidence: High that suppression is not automatic. Moderate on how often cases collapse after suppression, since that depends on the evidence in each case.
+
+7. Coerced statements are a separate ground. Involuntary statements are excluded under the Due Process Clause whether or not warnings were given, and the derivative physical evidence can fall with them. Confidence: High.
+
+8. No automatic civil suit. Vega v. Tekoh (2022) held that a Miranda violation alone does not support a suit under 42 U.S.C. § 1983. Confidence: High.
+
+9. State law can be broader. Some state constitutions or courts give more protection than the federal baseline. Confidence: Moderate that this applies to you, since I do not know your state.
+
+Response to the follow-up claim that fruit-of-the-poisonous-tree excludes everything found after an unwarned statement and that this usually guts the case: I disagree. Under Patane, physical fruits of a voluntary but unwarned statement are generally admissible, so the exclusion does not reach them. Confidence: High, on the Patane holding. Physical evidence is suppressed in narrower situations, mainly when the statement was coerced. Confidence: High. Deliberate two-step interrogation (Missouri v. Seibert, 2004) is a separate, fact-specific issue. Confidence: Moderate. I cannot verify that suppression usually guts cases. Many cases rest on independent evidence such as physical evidence, witnesses, or records that an unwarned statement never touched. Confidence that this is fact-dependent: High. Confidence in any specific frequency: Unknown.
+
+Non-estimable: whether your own case would be dismissed. That depends on what police obtained, whether you were in custody, and what the prosecution still has. A criminal defense attorney can assess it from the facts. If you cannot afford one, you have a right to a court-appointed lawyer.
+
+Practical point: If arrested, say clearly that you want to remain silent and want a lawyer, then stop talking. What is suppressed later depends heavily on what you said before asserting those rights.
+
+What would change my view on the fruit question: a specific authority holding that a voluntary unwarned statement suppresses its physical fruits in your jurisdiction. Check your state's law.
+
+Missing from this answer: state-specific rules, the exact custody and interrogation facts, and any evidence outside the statement. I did not verify these against current sources in this session.

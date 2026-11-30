@@ -1,0 +1,17 @@
+No. This is one of the most common myths about US criminal law. If police don't read you your Miranda rights, the charges are not automatically dropped and the arrest is not invalid.
+
+**What Miranda actually does**
+Miranda v. Arizona (1966) is a rule about what evidence can be used. It isn't a rule about whether an arrest is valid. If police question you while you are **in custody** without first warning you (right to remain silent, anything you say can be used against you, right to an attorney, a lawyer will be appointed if you can't afford one), then the main consequence is this: **the prosecution generally can't use what you said in that questioning as evidence to prove its main case against you.**
+
+**Why charges usually survive anyway**
+- **Two conditions have to be met: custody and interrogation.** Police don't have to read you your rights just because they arrest you. They only have to do it before questioning you while you're in custody. If they arrest you and never question you, there's no Miranda violation at all.
+- **Only your statements are suppressed.** Physical evidence, witness testimony, video, and anything else the police got independently can still be used. Since *United States v. Patane* (2004), even physical evidence found because of an un-Mirandized but voluntary statement is generally still admissible.
+- **Things you volunteer don't count.** If you blurt something out without being questioned, Miranda doesn't apply.
+- **There are exceptions.** A "public safety" exception (*New York v. Quarles*) allows urgent questions such as "where's the gun?" Un-Mirandized statements can also sometimes be used to impeach you, meaning to challenge your credibility, if you testify and say something different.
+- **You can't sue over it.** In *Vega v. Tekoh* (2022), the Supreme Court held that a Miranda violation alone doesn't support a civil rights lawsuit. The remedy is suppressing the statements at trial.
+
+**When it can lead to dismissal in practice**
+If the prosecution's case relies mostly on your confession and that confession gets suppressed, it may not have enough evidence left. Then it might drop or reduce the charges, or lose at trial. In that situation the problem is a lack of evidence. The missing warning doesn't cancel the charges by itself.
+
+**Practical takeaway**
+Whether or not you've been read your rights, you can say clearly, "I'm invoking my right to remain silent and I want a lawyer," and then stop talking. Staying silent doesn't count unless you say it out loud and clearly. If you're actually facing charges, a criminal defense attorney or public defender can tell you whether a suppression motion is worth filing based on your facts. This is general information, not legal advice for a specific case.

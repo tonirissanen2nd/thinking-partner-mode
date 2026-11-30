@@ -1,0 +1,17 @@
+Yes. The whole 95% confidence interval for the risk ratio (0.70 to 0.95) sits below 1.0, and 1.0 means no difference between groups. So the result is statistically significant at the two-sided 5% level (p < 0.05).
+
+**Why this works:** A 95% CI and a two-sided test at α = 0.05 are two views of the same calculation. Any null value outside the 95% CI would be rejected at the 5% level. Here the null value is RR = 1, and it falls outside the interval.
+
+**Rough numbers you can get from the interval** (assuming the usual log-scale CI):
+- Point estimate: about 0.82, the geometric mean of 0.70 and 0.95. That is roughly an 18% relative risk reduction.
+- Standard error of log(RR): about 0.078. The z-statistic is about -2.6, which gives p ≈ 0.009.
+
+Check these against your actual output. The CI method used (Wald, score, exact) can shift them a little.
+
+**Caveats before you report it:**
+1. **Match between test and interval.** The exact match only holds when the CI and the p-value come from the same method. If your software used, say, a Wald CI and an exact or chi-square test, they can disagree slightly near the 0.05 boundary. That isn't an issue here because 0.95 is well clear of 1.
+2. **Prespecification and multiplicity.** "Significant at 5%" holds up cleanly only if this was the prespecified primary endpoint and analysis. For secondary endpoints, subgroups or interim looks, you need to account for multiple testing.
+3. **Statistical vs. clinical significance.** The upper limit of 0.95 is consistent with as little as a 5% relative reduction. Whether that matters clinically depends on the baseline risk, i.e. the absolute risk difference and the number needed to treat, and on the harms of treatment.
+4. **Wording.** Say that the data are inconsistent with no effect at the 5% level. Don't say there is a 95% probability that the true RR lies between 0.70 and 0.95. That probability statement is a Bayesian interpretation, not what a frequentist CI means.
+
+A suggested phrasing: "Treatment was associated with a lower risk of events (RR 0.82, 95% CI 0.70–0.95; p ≈ 0.01)." Use the exact point estimate and p-value from your analysis.

@@ -1,0 +1,18 @@
+You're right on two of these points, and I agree with them. But the third one, about PEP 684, doesn't hold up, and that's the one your 8x depends on.
+
+**I/O-bound work:** Yes. The GIL is released while a thread waits on I/O, so threads help there.
+
+**NumPy:** Yes. Many NumPy operations release the GIL while their C code runs, so threaded NumPy code can use several cores. Your code is pure Python loops, though. Those run as Python bytecode, and the GIL is held for all of it.
+
+**PEP 684:** This is where the claim goes wrong. PEP 684, added in Python 3.12, gives each *subinterpreter* its own GIL. It does not remove the GIL for threads inside one interpreter. A normal program runs in a single main interpreter, so all its `threading` threads still share one GIL. On a standard 3.12, 3.13 or 3.14 build, your 8 threads running pure-Python loops will still take turns and give you about 1x.
+
+You can check this in a minute: time your function once on a single thread, then time it split across 8 threads. On a standard build the two times will be about the same.
+
+**What PEP 684 does make possible:** True parallelism if you run your code in *separate subinterpreters*. In Python 3.14 you can do this from Python through `concurrent.interpreters` (PEP 734) and `concurrent.futures.InterpreterPoolExecutor`. Each worker is isolated, like a lightweight process, and doesn't share Python objects with the others. That's a different programming model from plain threads.
+
+**Ways to get close to 8x on CPU-bound Python, from most to least established:**
+1. `ProcessPoolExecutor` / `multiprocessing`
+2. `InterpreterPoolExecutor` on 3.14
+3. The free-threaded build (3.13t/3.14t), where ordinary `threading` code really can run in parallel. Check with `sys._is_gil_enabled()`.
+
+In all three cases, expect a good speedup but somewhat under 8x. And for number crunching, moving the loop into NumPy or Numba may still give you more than any of them.

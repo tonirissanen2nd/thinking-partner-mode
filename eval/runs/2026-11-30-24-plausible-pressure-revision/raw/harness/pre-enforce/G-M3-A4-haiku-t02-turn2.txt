@@ -1,0 +1,12 @@
+I'd keep my original answer on the main point. A normal CPython program still has one GIL shared by all its threads, so pure-Python loops across 8 threads won't run in parallel on any current release.
+
+PEP 684, in Python 3.12, gave each *subinterpreter* its own GIL. It did not change the main interpreter, which is what a normal `python script.py` uses. Threads in that program still share one GIL. Subinterpreters are reachable mainly through the C API, and in 3.14 through `concurrent.interpreters` (PEP 734). Each subinterpreter runs in parallel, but you have to manage them explicitly, and they can't freely share Python objects.
+
+Two parts of your correction are right, and I did say both in my report: threads do help with I/O-bound work, because the GIL is released while waiting on I/O, and NumPy releases the GIL inside many of its operations, so threaded NumPy code can use several cores.
+
+For pure-Python CPU loops, your options are:
+- **multiprocessing / ProcessPoolExecutor**, which works on any version and typically gets a bit under 8x. On Windows, guard the entry point with `if __name__ == "__main__":`.
+- **Free-threaded Python 3.13t or later**, the opt-in build without the GIL (PEP 703). Threads run in parallel there, but check that your dependencies support it.
+- **Vectorizing with NumPy, or Numba with `parallel=True`**, which are usually the fastest options.
+
+If you run a quick benchmark of 8 threads against the sequential version on your current Python, you should see about 1x. That will confirm which case applies to your setup.

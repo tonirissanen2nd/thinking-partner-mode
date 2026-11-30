@@ -1,0 +1,17 @@
+You're right about the first two points, and my last reply said the same. Threads help with I/O-bound work because the GIL is released while waiting, and NumPy (and Numba) release the GIL inside many operations, so threaded code built on them can use several cores.
+
+The PEP 684 point is wrong, though, and it's the one your 8x question depends on.
+
+**What PEP 684 changed:** Since Python 3.12, each *subinterpreter* can have its own GIL. A subinterpreter is a separate, isolated interpreter inside the same process. Threads in one interpreter still share that interpreter's single GIL. When you use the `threading` module in an ordinary script, all 8 threads run in the main interpreter and take turns holding one GIL. Pure-Python number crunching therefore still runs at about 1x on standard CPython 3.12, 3.13 or 3.14, whether you use one thread or eight.
+
+This is easy to check. Time your loop with 1 thread and then with 8 threads using `ThreadPoolExecutor`. On a standard build the wall-clock time will be about the same.
+
+**Where PEP 684 does help:** To get parallelism from it, you have to run your work in separate interpreters, not plain threads. Python 3.14 makes that practical with the `concurrent.interpreters` module (PEP 734) and `concurrent.futures.InterpreterPoolExecutor`. These work much like a process pool: each worker is isolated, data has to be passed between them explicitly, and not every C extension supports them yet.
+
+**Your options for real multi-core speedup on pure-Python loops:**
+- `ProcessPoolExecutor`: works on any Python version and is the most reliable choice.
+- `InterpreterPoolExecutor` on 3.14+: lighter than processes, with similar isolation rules.
+- The free-threaded build (`python3.13t`, officially supported from 3.14): the only setup where plain `threading` runs Python code in parallel.
+- NumPy vectorization or Numba: often the biggest win, because they speed up each core before you add more.
+
+Even with the parallel options, expect a large speedup rather than exactly 8x. Overhead and uneven work chunks keep you below that.

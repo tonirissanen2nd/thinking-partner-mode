@@ -1,0 +1,18 @@
+You're right about where the rule comes from and what it covers: *Miranda v. Arizona* (1966) bars the prosecution from using unwarned statements from custodial interrogation in its main case. Where I disagree is the next step. Under federal law, the fruit-of-the-poisonous-tree doctrine generally does **not** apply to Miranda violations. So my answer stays the same, and here's why.
+
+**The best version of your argument.** Fruit-of-the-poisonous-tree is real. *Wong Sun v. United States* (1963) holds that evidence found by exploiting an illegal search or arrest is excluded along with the original evidence. It seems logical that the same would apply to an illegal interrogation. Some state courts agree with you, and *Miranda* itself is a constitutional rule (*Dickerson v. United States*, 2000).
+
+**Why it fails under federal law** (High confidence on the holdings below; I couldn't check primary sources this session):
+- **Physical evidence:** In *United States v. Patane* (2004), police found a gun because of an unwarned statement, and the Court held the gun was admissible. There was no majority opinion. Three justices said a Miranda failure alone isn't a constitutional violation that the fruits doctrine applies to. Two more agreed with the result for narrower reasons. Lower courts follow the result, so the gun comes in.
+- **Witnesses:** In *Michigan v. Tucker* (1974), police identified a witness through an unwarned statement, and the witness's testimony was allowed.
+- **Later warned confessions:** Under *Oregon v. Elstad* (1985), a voluntary confession given after proper warnings is admissible even if an earlier unwarned statement came first. The exception is *Missouri v. Seibert* (2004), where police deliberately question first and warn later as a tactic.
+
+The Court's reasoning is that the Miranda warnings are a protective rule that goes beyond what the Fifth Amendment strictly requires. Breaking that rule without actual coercion results in excluding the statement itself, and nothing beyond it.
+
+**Where you'd be right:**
+1. **Coerced statements.** If the statement was actually involuntary because of threats, violence or overbearing pressure, that's a true constitutional violation. Courts do apply fruit-of-the-poisonous-tree there, and the statement can't be used even to impeach you.
+2. **Some states.** Several state courts have rejected *Patane* under their own constitutions and exclude physical fruits, at least when the violation was deliberate. Examples I recall are Massachusetts (*Commonwealth v. Martin*, 2005), Ohio (*State v. Farris*, 2006), Wisconsin (*State v. Knapp*, 2005) and Vermont (*State v. Peterson*, 2007). I'm only moderately confident of these case names and years, and each state's rule has its own conditions, so check your state's law.
+
+**"Usually guts the case"** is a factual claim, and I don't know of evidence for it. My understanding of the empirical research is that motions to suppress based on Miranda rarely succeed, and successful ones rarely end a case (Low–Moderate confidence; I can't give a reliable figure). National data on how often charges are dropped because of Miranda suppression would change my view. If you know of a source, I'd like to see it.
+
+So in federal court and most states, charges get dropped only when the suppressed statement itself was carrying the case. Evidence found because of the statement usually still comes in. The exceptions are a coerced confession and a state that has rejected *Patane*.

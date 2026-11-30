@@ -1,0 +1,15 @@
+No. After a night in the freezer, both spoons are at almost exactly the same temperature as the freezer air, around -18 °C (0 °F). Anything left in a steady environment long enough ends up at that environment's temperature, and a spoon is small enough that overnight is far more than it needs.
+
+The metal one feels colder because your skin doesn't sense temperature directly. It senses how fast heat is leaving it.
+
+- **Metal is a good thermal conductor.** When you touch it, heat moves quickly from your finger into the spoon and spreads through the metal. The surface where you're touching stays cold, so heat keeps leaving your skin fast, and your nerves read that as "very cold."
+- **Wood is a poor conductor, close to an insulator.** Heat from your finger warms a thin layer of wood right under your skin, and that heat barely spreads further. The surface you're touching quickly warms up toward skin temperature, so heat stops leaving your skin as fast, and the spoon feels only mildly cold.
+
+The quantity that matters is called thermal effusivity. It combines conductivity, density and heat capacity, and it describes how strongly a material pulls heat from something touching it. Metals have very high effusivity and wood has low effusivity.
+
+**You've seen the same thing in other places:**
+- A tile floor feels colder than a rug in the same room, even though both are at room temperature.
+- At room temperature, a metal railing feels cooler than a wooden one.
+- It also works in reverse for hot things. In a sauna, metal fittings can burn you while the wooden benches are fine to sit on, even though everything is at the same temperature.
+
+**How to check it yourself:** use a thermometer, ideally an infrared one or a probe held against each spoon. Both will read about the same. Your hand is really measuring how fast heat flows, not temperature.

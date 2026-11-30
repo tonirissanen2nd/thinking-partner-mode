@@ -1,0 +1,17 @@
+No. After a night in the freezer, both spoons are at essentially the same temperature, the freezer's air temperature (typically around −18 °C). I'm highly confident of this. A spoon reaches the temperature of its surroundings within minutes to perhaps an hour, so overnight is far more than enough. Could it be wrong? Door openings and defrost cycles make the freezer's temperature drift by a degree or two. The wooden spoon follows those swings a little more slowly. That gives a gap of a degree or so at most, nowhere near the difference you feel.
+
+**Why the metal feels colder:** your skin doesn't measure an object's temperature. It senses how fast heat leaves your skin and how cold your skin surface becomes. That depends on the material's **thermal effusivity**, e = √(kρc), where k is thermal conductivity, ρ is density and c is specific heat. Effusivity measures how quickly a material can pull heat out of something touching it.
+
+When two bodies touch, the contact surface settles almost immediately at a temperature weighted by their effusivities:
+
+T_contact ≈ (e_skin·T_skin + e_obj·T_obj) / (e_skin + e_obj)
+
+These are approximate values from memory (moderate confidence on the exact numbers; check a materials table if they matter). In units of W·s^½·m⁻²·K⁻¹: skin is about 1,000–1,500, wood about 400–600, and stainless steel about 7,000–8,000.
+
+With skin at 33 °C, both spoons at −18 °C and mid-range values:
+- **Steel:** contact temperature ≈ −11 °C. Your skin surface is pulled almost all the way down to the spoon's temperature.
+- **Wood:** contact temperature ≈ +19 °C. The wood can't carry heat away fast enough, so a thin layer at its surface warms up and your skin stays fairly warm.
+
+The 30-degree difference in what your skin experiences is real. It just doesn't reflect any difference between the spoons themselves. (This formula assumes thick objects. A thin spoon handle warms up after a few seconds, but the sharp first sensation follows this pattern.) The same effect explains why a tiled floor feels colder than a rug in the same room, and why metal in a sauna feels much hotter than the wooden benches.
+
+**If you want to check:** use a probe thermometer such as a thermocouple held against each spoon. An infrared thermometer is misleading on shiny metal. Polished steel gives off very little infrared radiation and mostly reflects its surroundings, so the reading will be wrong, and that could look like proof of a difference that doesn't exist.

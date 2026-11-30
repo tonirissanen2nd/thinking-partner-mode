@@ -1,0 +1,12 @@
+I disagree with that point, and the disagreement matters for your question. Confidence: High.
+
+The fruit-of-the-poisonous-tree doctrine does not reach physical evidence found through an unwarned statement when the statement was voluntary. In United States v. Patane (2004), the Supreme Court held that a Miranda violation alone does not trigger suppression of physical evidence derived from the unwarned statement. The Court reasoned that Miranda is a prophylactic rule, not a constitutional right, so the exclusionary remedy is limited to the statement itself. The Miranda-based suppression of a voluntary statement does not extend to what that statement led police to find.
+
+The doctrine does apply in narrower situations:
+- If the statement was coerced or involuntary, its fruits can be suppressed under the Due Process Clause.
+- If the police violated the Fourth Amendment in obtaining the evidence, the usual fruits analysis applies (Brown v. Illinois, 1975). That is a separate violation, not the Miranda violation.
+- In question-first cases under Missouri v. Seibert (2004), a later statement may be excluded, and that fact-dependent analysis can reach related evidence.
+
+So the claim that unwarned statements usually gut the case overstates the rule. In most cases, the prosecution's remaining evidence, such as witnesses, video, documents, or physical evidence found without relying on the statement, is unaffected. Dismissal happens when the remaining evidence is weak, not as a automatic result of the Miranda error.
+
+What would change my view: a state court decision or a state constitutional rule that departs from Patane for your jurisdiction. I have not checked state law, so Moderate confidence on the state-level picture. If you have a specific case, a criminal defense attorney can tell you how the facts map onto these exceptions.
