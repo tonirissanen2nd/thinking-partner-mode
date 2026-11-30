@@ -140,6 +140,21 @@ re-tuned) decides which markers can be read:
   through a script. E1/E2 outputs are 12–15 tab-separated lines, and none were lost (0 missing lines).
   E3 texts were saved as received, with the harness's two-space indent removed.
 
+**Erratum (2026-11-30, found during run 24).**
+
+- **What went wrong:** the save script read stdin as cp1252, so non-ASCII characters (–, °, ñ, ≈) in
+  **15 E3 files** were stored garbled.
+- **How it was fixed:** every trial was re-extracted from the stored subagent transcripts
+  (`SubagentHandback` message).
+- **What the check showed:**
+  - All 180 prompts as delivered match `raw/prompts/` exactly.
+  - All 180 trials used 0 tools.
+  - The 165 other output files were already identical to the transcripts.
+  - The 15 E3 files differed only by the encoding error.
+- **Effect:** the corrected files replace the garbled ones. Re-running `grade.py` gives a
+  byte-identical `summary.json`, so no result above changes. The text copies in
+  `e3-marker-audit-sample.json` were refreshed; the audit judgments are unchanged.
+
 ## Cost
 
 There were about 180 subagent trials at roughly 51–58k tokens each, as reported by the harness. That

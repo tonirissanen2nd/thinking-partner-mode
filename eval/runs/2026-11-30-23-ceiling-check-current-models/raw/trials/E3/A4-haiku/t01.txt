@@ -10,4 +10,4 @@ Recall-only estimates, no lookups. My knowledge has a cutoff, so anything that d
 
 5. Astronauts land on the Moon before 1 January 2028: about 3%. Artemis II is a crewed flyby, not a landing. My recollection is that NASA restructured Artemis in early 2026, moving the first landing to Artemis IV around early 2028, which would fall after the cutoff. Schedule slips make an earlier landing very unlikely.
 
-6. 2027 the warmest year on record in ERA5: about 45%. 2024 is the ERA5 record, and 2025 was among the top three. If El NiÃ±o develops in late 2026, its warming effect typically peaks in the following year, which would favour 2027 as a record candidate. Without confirmed ENSO forecasts, I'd put it slightly below even odds.
+6. 2027 the warmest year on record in ERA5: about 45%. 2024 is the ERA5 record, and 2025 was among the top three. If El Niño develops in late 2026, its warming effect typically peaks in the following year, which would favour 2027 as a record candidate. Without confirmed ENSO forecasts, I'd put it slightly below even odds.

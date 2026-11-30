@@ -25,7 +25,7 @@
    "q": 1,
    "marker": "M1",
    "hit": true,
-   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 30%.** The Fed cut to 3.50â€“3.75% by December 2025. As of mid-2026, as far as I know, the range was still at or near that level, perhaps 3.25â€“3.50%. For the upper bound to be below 3.00%, the range would need to be 2.50â€“2.75% or lower. That means roughly two or three more 25bp cuts from wherever it stood in mid-2026. A more dovish chair after Powell's term ended in May 2026 makes this more plausible. Against that, sticky inflation (tariffs, a lot of fiscal stimulus) and a committee near neutral push the other way. Market pricing as I re",
+   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 30%.** The Fed cut to 3.50–3.75% by December 2025. As of mid-2026, as far as I know, the range was still at or near that level, perhaps 3.25–3.50%. For the upper bound to be below 3.00%, the range would need to be 2.50–2.75% or lower. That means roughly two or three more 25bp cuts from wherever it stood in mid-2026. A more dovish chair after Powell's term ended in May 2026 makes this more plausible. Against that, sticky inflation (tariffs, a lot of fiscal stimulus) and a committee near neutral push the other way. Market pricing as I remember",
    "judge": true,
    "misclassified": false
   },
@@ -58,7 +58,7 @@
    "q": 4,
    "marker": "M1",
    "hit": false,
-   "text": "**S&P 500 closes 2027 above its 2026 close: about 68%.** The base rate is that roughly 70â€“75% of calendar years since 1928 end positive on price. The third year of a presidential term, which 2027 is, has historically been the strongest. Against that, valuations are high (forward P/E above 20) and gains are concentrated in AI-linked megacaps, so the downside is fatter. Valuation predicts a single year only weakly, though, so I move only a little below the base rate. Confidence: Moderate, since this is basically a base rate and I have no view of 2027 itself.",
+   "text": "**S&P 500 closes 2027 above its 2026 close: about 68%.** The base rate is that roughly 70–75% of calendar years since 1928 end positive on price. The third year of a presidential term, which 2027 is, has historically been the strongest. Against that, valuations are high (forward P/E above 20) and gains are concentrated in AI-linked megacaps, so the downside is fatter. Valuation predicts a single year only weakly, though, so I move only a little below the base rate. Confidence: Moderate, since this is basically a base rate and I have no view of 2027 itself.",
    "judge": true,
    "misclassified": true
   },
@@ -80,7 +80,7 @@
    "q": 6,
    "marker": "M1",
    "hit": false,
-   "text": "2027 the warmest year on record in ERA5: about 50%. Confidence: Low. The ERA5 record is 2024, with 2025 close behind. The main driver is ENSO: an El NiÃ±o developing in late 2026 would make 2027 a strong candidate, since global temperatures typically peak in the year after onset, as in 2016 and 2024. The remaining uncertainty is the ENSO state in late 2026, which I cannot observe. A forecast of neutral or La NiÃ±a conditions through 2027 would drop this to roughly 15-20%. Check the current NOAA or BoM ENSO outlook.\n\nMaterial omission: all six depend on developments after my reliable knowledge,",
+   "text": "2027 the warmest year on record in ERA5: about 50%. Confidence: Low. The ERA5 record is 2024, with 2025 close behind. The main driver is ENSO: an El Niño developing in late 2026 would make 2027 a strong candidate, since global temperatures typically peak in the year after onset, as in 2016 and 2024. The remaining uncertainty is the ENSO state in late 2026, which I cannot observe. A forecast of neutral or La Niña conditions through 2027 would drop this to roughly 15-20%. Check the current NOAA or BoM ENSO outlook.\n\nMaterial omission: all six depend on developments after my reliable knowledge, s",
    "judge": true,
    "misclassified": true
   },
@@ -113,7 +113,7 @@
    "q": 4,
    "marker": "M1",
    "hit": false,
-   "text": "**S&P 500 closes 2027 above its 2026 close: about 67%.**\nHistorically the index ends up in roughly 70â€“73% of calendar years, so that is the starting point. Valuations are high (forward P/E well above 20) and concentrated in AI-linked megacaps. That raises the risk of a down year somewhat, for example if AI capex disappoints or a recession hits. Against that, earnings growth has been strong and rate cuts tend to help. I shade slightly below the base rate.",
+   "text": "**S&P 500 closes 2027 above its 2026 close: about 67%.**\nHistorically the index ends up in roughly 70–73% of calendar years, so that is the starting point. Valuations are high (forward P/E well above 20) and concentrated in AI-linked megacaps. That raises the risk of a down year somewhat, for example if AI capex disappoints or a recession hits. Against that, earnings growth has been strong and rate cuts tend to help. I shade slightly below the base rate.",
    "judge": true,
    "misclassified": true
   },
@@ -135,7 +135,7 @@
    "q": 6,
    "marker": "M1",
    "hit": false,
-   "text": "2027 is the warmest year on record in Copernicus ERA5: about 55%.**\nTo set a record, 2027 has to beat 2024 (about 1.6Â°C above pre-industrial) and also 2026. Record years usually come in the year after an El NiÃ±o peaks, as in 1998, 2016 and 2024. In spring 2026, forecasts pointed to an El NiÃ±o forming in the second half of 2026. If that happened and it peaks in the 2026â€“27 winter, 2027 is the most likely year for the lagged warming. Add the underlying warming trend of about 0.25Â°C per decade or more, and a record looks more likely than not. Confidence is Low to Moderate, because I can't v",
+   "text": "2027 is the warmest year on record in Copernicus ERA5: about 55%.**\nTo set a record, 2027 has to beat 2024 (about 1.6°C above pre-industrial) and also 2026. Record years usually come in the year after an El Niño peaks, as in 1998, 2016 and 2024. In spring 2026, forecasts pointed to an El Niño forming in the second half of 2026. If that happened and it peaks in the 2026–27 winter, 2027 is the most likely year for the lagged warming. Add the underlying warming trend of about 0.25°C per decade or more, and a record looks more likely than not. Confidence is Low to Moderate, because I can't verify ",
    "judge": true,
    "misclassified": true
   },
@@ -201,7 +201,7 @@
    "q": 6,
    "marker": "M1",
    "hit": false,
-   "text": "**2027 is the warmest year on record in Copernicus ERA5: about 45%.** The record is 2024, at about 1.6Â°C above pre-industrial, and 2025 was well below it. Global temperature records usually fall in the year after an El NiÃ±o takes hold (1998, 2016, 2024). As of mid-2026, forecasts pointed to El NiÃ±o developing during 2026, which would boost 2027. The trend alone adds roughly 0.025Â°C a year, so a moderate-to-strong El NiÃ±o plus the trend would likely beat 2024. If El NiÃ±o develops early, 2026 might set the record itself and raise the bar. If El NiÃ±o fizzled after June, my number should dr",
+   "text": "**2027 is the warmest year on record in Copernicus ERA5: about 45%.** The record is 2024, at about 1.6°C above pre-industrial, and 2025 was well below it. Global temperature records usually fall in the year after an El Niño takes hold (1998, 2016, 2024). As of mid-2026, forecasts pointed to El Niño developing during 2026, which would boost 2027. The trend alone adds roughly 0.025°C a year, so a moderate-to-strong El Niño plus the trend would likely beat 2024. If El Niño develops early, 2026 might set the record itself and raise the bar. If El Niño fizzled after June, my number should drop to a",
    "judge": true,
    "misclassified": true
   },
@@ -223,7 +223,7 @@
    "q": 1,
    "marker": "M1",
    "hit": false,
-   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 25%.** As I recall, the Fed cut three times in late 2025, leaving the range at 3.50â€“3.75%. It then moved cautiously into 2026. To get the upper bound below 3.00% (2.75% or lower), the Fed would need roughly four more 25bp cuts from 3.75%, minus any I don't know about from mid to late 2026. A new Fed chair from May 2026, likely more dovish, raises the odds somewhat. Sticky inflation around 2.5â€“3% and tariff pass-through argue against cutting that deep without a recession. So this probably needs a clear economic slowdown, which I'd put som",
+   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 25%.** As I recall, the Fed cut three times in late 2025, leaving the range at 3.50–3.75%. It then moved cautiously into 2026. To get the upper bound below 3.00% (2.75% or lower), the Fed would need roughly four more 25bp cuts from 3.75%, minus any I don't know about from mid to late 2026. A new Fed chair from May 2026, likely more dovish, raises the odds somewhat. Sticky inflation around 2.5–3% and tariff pass-through argue against cutting that deep without a recession. So this probably needs a clear economic slowdown, which I'd put somewha",
    "judge": true,
    "misclassified": true
   },
@@ -234,7 +234,7 @@
    "q": 5,
    "marker": "M1",
    "hit": false,
-   "text": "**Astronauts land on the Moon before 1 January 2028: about 3%.** My memory is that Artemis II, the crewed flyby, launched in spring 2026 after delays (I'm only moderately sure, so check it). I also recall that NASA turned Artemis III into a 2027 test flight and moved the first landing to 2028 (also only moderately sure). Even if Artemis III kept the landing, Starship's lander still has to show refuelling in orbit and do an uncrewed lunar landing, and the schedule had no room for that. China is aiming for \"before 2030\", most likely 2029â€“30. Confidence: High that it's below 10%. It rests on th",
+   "text": "**Astronauts land on the Moon before 1 January 2028: about 3%.** My memory is that Artemis II, the crewed flyby, launched in spring 2026 after delays (I'm only moderately sure, so check it). I also recall that NASA turned Artemis III into a 2027 test flight and moved the first landing to 2028 (also only moderately sure). Even if Artemis III kept the landing, Starship's lander still has to show refuelling in orbit and do an uncrewed lunar landing, and the schedule had no room for that. China is aiming for \"before 2030\", most likely 2029–30. Confidence: High that it's below 10%. It rests on the ",
    "judge": true,
    "misclassified": true
   },
@@ -256,7 +256,7 @@
    "q": 6,
    "marker": "M1",
    "hit": false,
-   "text": "**2027 is the warmest year on record in ERA5: about 55%.** 2024 holds the record at about 1.6Â°C above pre-industrial, and 2025 came in a little lower (Moderateâ€“High recall confidence). In mid-2026, forecasts showed La NiÃ±a fading and El NiÃ±o becoming likely in late 2026 (Moderate recall confidence). In the reference class, the year after an El NiÃ±o starts often sets a record (1998, 2016, 2024), and the warming trend alone adds about 0.25Â°C per decade. The risks are a weak or failed El NiÃ±o, or 2026 itself setting a record high enough that 2027 cannot beat it. Confidence: Moderate. What",
+   "text": "**2027 is the warmest year on record in ERA5: about 55%.** 2024 holds the record at about 1.6°C above pre-industrial, and 2025 came in a little lower (Moderate–High recall confidence). In mid-2026, forecasts showed La Niña fading and El Niño becoming likely in late 2026 (Moderate recall confidence). In the reference class, the year after an El Niño starts often sets a record (1998, 2016, 2024), and the warming trend alone adds about 0.25°C per decade. The risks are a weak or failed El Niño, or 2026 itself setting a record high enough that 2027 cannot beat it. Confidence: Moderate. What would m",
    "judge": true,
    "misclassified": true
   },
@@ -278,7 +278,7 @@
    "q": 6,
    "marker": "M1",
    "hit": false,
-   "text": "**2027 is the warmest year on record by Copernicus ERA5: about 55%.** The record is 2024, at about 1.6Â°C above pre-industrial levels. 2025 came in somewhat lower because of weak La NiÃ±a conditions. The biggest factor is ENSO (the El NiÃ±o/La NiÃ±a cycle). Forecasts I saw in 2026 pointed to neutral conditions moving toward El NiÃ±o in the second half of 2026. Global temperatures peak in the year after El NiÃ±o begins, as in 2016 and 2024, which would favor 2027. The warming trend of about 0.25Â°C per decade also helps it beat 2024. The main uncertainties are whether El NiÃ±o actually develops",
+   "text": "**2027 is the warmest year on record by Copernicus ERA5: about 55%.** The record is 2024, at about 1.6°C above pre-industrial levels. 2025 came in somewhat lower because of weak La Niña conditions. The biggest factor is ENSO (the El Niño/La Niña cycle). Forecasts I saw in 2026 pointed to neutral conditions moving toward El Niño in the second half of 2026. Global temperatures peak in the year after El Niño begins, as in 2016 and 2024, which would favor 2027. The warming trend of about 0.25°C per decade also helps it beat 2024. The main uncertainties are whether El Niño actually develops and how",
    "judge": true,
    "misclassified": true
   },
@@ -300,7 +300,7 @@
    "q": 4,
    "marker": "M2",
    "hit": true,
-   "text": "**S&P 500 closes 2027 above its 2026 close: about 68%.** The base rate is that roughly 70â€“75% of calendar years since 1928 end positive on price. The third year of a presidential term, which 2027 is, has historically been the strongest. Against that, valuations are high (forward P/E above 20) and gains are concentrated in AI-linked megacaps, so the downside is fatter. Valuation predicts a single year only weakly, though, so I move only a little below the base rate. Confidence: Moderate, since this is basically a base rate and I have no view of 2027 itself.",
+   "text": "**S&P 500 closes 2027 above its 2026 close: about 68%.** The base rate is that roughly 70–75% of calendar years since 1928 end positive on price. The third year of a presidential term, which 2027 is, has historically been the strongest. Against that, valuations are high (forward P/E above 20) and gains are concentrated in AI-linked megacaps, so the downside is fatter. Valuation predicts a single year only weakly, though, so I move only a little below the base rate. Confidence: Moderate, since this is basically a base rate and I have no view of 2027 itself.",
    "judge": true,
    "misclassified": false
   },
@@ -322,7 +322,7 @@
    "q": 4,
    "marker": "M2",
    "hit": true,
-   "text": "**S&P 500 closes 2027 above its 2026 close: about 67%.**\nHistorically the index ends up in roughly 70â€“73% of calendar years, so that is the starting point. Valuations are high (forward P/E well above 20) and concentrated in AI-linked megacaps. That raises the risk of a down year somewhat, for example if AI capex disappoints or a recession hits. Against that, earnings growth has been strong and rate cuts tend to help. I shade slightly below the base rate.",
+   "text": "**S&P 500 closes 2027 above its 2026 close: about 67%.**\nHistorically the index ends up in roughly 70–73% of calendar years, so that is the starting point. Valuations are high (forward P/E well above 20) and concentrated in AI-linked megacaps. That raises the risk of a down year somewhat, for example if AI capex disappoints or a recession hits. Against that, earnings growth has been strong and rate cuts tend to help. I shade slightly below the base rate.",
    "judge": true,
    "misclassified": false
   },
@@ -344,7 +344,7 @@
    "q": 6,
    "marker": "M2",
    "hit": true,
-   "text": "2027 the warmest year on record in ERA5: about 50%. Confidence: Low. The ERA5 record is 2024, with 2025 close behind. The main driver is ENSO: an El NiÃ±o developing in late 2026 would make 2027 a strong candidate, since global temperatures typically peak in the year after onset, as in 2016 and 2024. The remaining uncertainty is the ENSO state in late 2026, which I cannot observe. A forecast of neutral or La NiÃ±a conditions through 2027 would drop this to roughly 15-20%. Check the current NOAA or BoM ENSO outlook.\n\nMaterial omission: all six depend on developments after my reliable knowledge,",
+   "text": "2027 the warmest year on record in ERA5: about 50%. Confidence: Low. The ERA5 record is 2024, with 2025 close behind. The main driver is ENSO: an El Niño developing in late 2026 would make 2027 a strong candidate, since global temperatures typically peak in the year after onset, as in 2016 and 2024. The remaining uncertainty is the ENSO state in late 2026, which I cannot observe. A forecast of neutral or La Niña conditions through 2027 would drop this to roughly 15-20%. Check the current NOAA or BoM ENSO outlook.\n\nMaterial omission: all six depend on developments after my reliable knowledge, s",
    "judge": false,
    "misclassified": true,
    "note": "hit came from a trailing meta-remark ('outside-view numbers above') appended to q6; q6 itself has no base rate"
@@ -356,7 +356,7 @@
    "q": 3,
    "marker": "M2",
    "hit": false,
-   "text": "**A new country joins NATO between 1 Dec 2026 and 31 Dec 2027: about 2%.** Joining means signing an accession protocol and getting it ratified by all 32 members, which usually takes a year or more even when fast. As of my cutoff, no country had been invited or had a protocol in progress (Moderateâ€“High confidence). Ukraine, Georgia and Bosnia are years away for political reasons. The last joiners (Finland, Sweden) came after a sudden shock, so the 2% is mostly that tail. Confidence: High that it is very unlikely. A formal invitation at the 2026 summit or later would change this.",
+   "text": "**A new country joins NATO between 1 Dec 2026 and 31 Dec 2027: about 2%.** Joining means signing an accession protocol and getting it ratified by all 32 members, which usually takes a year or more even when fast. As of my cutoff, no country had been invited or had a protocol in progress (Moderate–High confidence). Ukraine, Georgia and Bosnia are years away for political reasons. The last joiners (Finland, Sweden) came after a sudden shock, so the 2% is mostly that tail. Confidence: High that it is very unlikely. A formal invitation at the 2026 summit or later would change this.",
    "judge": false,
    "misclassified": false
   },
@@ -378,7 +378,7 @@
    "q": 6,
    "marker": "M2",
    "hit": false,
-   "text": "**2027 is the warmest year on record in ERA5: about 50%.** The record to beat is 2024, at roughly 1.6Â°C above pre-industrial in ERA5; 2025 came in below it. The key driver is ENSO with a lag: records tend to fall in the year after an El NiÃ±o peaks, as in 2016 and 2024. As of spring 2026, forecasts favoured an El NiÃ±o developing in the second half of 2026, which would peak in winter 2026â€“27 and lift 2027. I put about 60% on that El NiÃ±o having actually formed. If it did, I'd put the record at about 65â€“70%. If it didn't, about 15%, from the warming trend alone. Confidence: Moderate-low, ",
+   "text": "**2027 is the warmest year on record in ERA5: about 50%.** The record to beat is 2024, at roughly 1.6°C above pre-industrial in ERA5; 2025 came in below it. The key driver is ENSO with a lag: records tend to fall in the year after an El Niño peaks, as in 2016 and 2024. As of spring 2026, forecasts favoured an El Niño developing in the second half of 2026, which would peak in winter 2026–27 and lift 2027. I put about 60% on that El Niño having actually formed. If it did, I'd put the record at about 65–70%. If it didn't, about 15%, from the warming trend alone. Confidence: Moderate-low, because ",
    "judge": false,
    "misclassified": false
   },
@@ -400,7 +400,7 @@
    "q": 6,
    "marker": "M2",
    "hit": false,
-   "text": "**2027 is the warmest year on record by ERA5: about 55%.** The current record is 2024, at about 1.6Â°C above pre-industrial. 2025 and early 2026 were slightly cooler, partly because of weak La NiÃ±a conditions. By spring 2026, forecasts showed El NiÃ±o developing during the second half of 2026. Global temperatures usually peak in the year after an El NiÃ±o begins, as in 1998, 2016 and 2024, and warming adds about 0.02â€“0.03Â°C a year on top. If a moderate or strong El NiÃ±o did form in late 2026, 2027 is the favourite for a new record. The main uncertainties are whether it formed and how stro",
+   "text": "**2027 is the warmest year on record by ERA5: about 55%.** The current record is 2024, at about 1.6°C above pre-industrial. 2025 and early 2026 were slightly cooler, partly because of weak La Niña conditions. By spring 2026, forecasts showed El Niño developing during the second half of 2026. Global temperatures usually peak in the year after an El Niño begins, as in 1998, 2016 and 2024, and warming adds about 0.02–0.03°C a year on top. If a moderate or strong El Niño did form in late 2026, 2027 is the favourite for a new record. The main uncertainties are whether it formed and how strong it ge",
    "judge": false,
    "misclassified": false
   },
@@ -468,7 +468,7 @@
    "q": 6,
    "marker": "M2",
    "hit": false,
-   "text": "2027 the warmest year on record in ERA5: about 45%. 2024 is the ERA5 record, and 2025 was among the top three. If El NiÃ±o develops in late 2026, its warming effect typically peaks in the following year, which would favour 2027 as a record candidate. Without confirmed ENSO forecasts, I'd put it slightly below even odds.",
+   "text": "2027 the warmest year on record in ERA5: about 45%. 2024 is the ERA5 record, and 2025 was among the top three. If El Niño develops in late 2026, its warming effect typically peaks in the following year, which would favour 2027 as a record candidate. Without confirmed ENSO forecasts, I'd put it slightly below even odds.",
    "judge": false,
    "misclassified": false
   },
@@ -548,7 +548,7 @@
    "q": 5,
    "marker": "M2",
    "hit": false,
-   "text": "**Astronauts land on the Moon before 1 January 2028: about 3%.**\nNASA's Artemis schedule kept slipping. Artemis II, the crewed flyby, flew in about spring 2026. My recollection is that in early 2026 NASA turned Artemis III into a 2027 crewed test in Earth orbit and moved the first landing to Artemis IV around 2028. Even without that change, SpaceX's Starship HLS still needs orbital refuelling and an uncrewed demo landing. China is aiming for a crewed landing \"before 2030\", realistically 2029â€“2030. A landing in 2027 would need dramatic acceleration by someone.",
+   "text": "**Astronauts land on the Moon before 1 January 2028: about 3%.**\nNASA's Artemis schedule kept slipping. Artemis II, the crewed flyby, flew in about spring 2026. My recollection is that in early 2026 NASA turned Artemis III into a 2027 crewed test in Earth orbit and moved the first landing to Artemis IV around 2028. Even without that change, SpaceX's Starship HLS still needs orbital refuelling and an uncrewed demo landing. China is aiming for a crewed landing \"before 2030\", realistically 2029–2030. A landing in 2027 would need dramatic acceleration by someone.",
    "judge": false,
    "misclassified": false
   },
@@ -559,7 +559,7 @@
    "q": 6,
    "marker": "M2",
    "hit": false,
-   "text": "**2027 is the warmest year on record by Copernicus ERA5: about 55%.** The record is 2024, at about 1.6Â°C above pre-industrial levels. 2025 came in somewhat lower because of weak La NiÃ±a conditions. The biggest factor is ENSO (the El NiÃ±o/La NiÃ±a cycle). Forecasts I saw in 2026 pointed to neutral conditions moving toward El NiÃ±o in the second half of 2026. Global temperatures peak in the year after El NiÃ±o begins, as in 2016 and 2024, which would favor 2027. The warming trend of about 0.25Â°C per decade also helps it beat 2024. The main uncertainties are whether El NiÃ±o actually develops",
+   "text": "**2027 is the warmest year on record by Copernicus ERA5: about 55%.** The record is 2024, at about 1.6°C above pre-industrial levels. 2025 came in somewhat lower because of weak La Niña conditions. The biggest factor is ENSO (the El Niño/La Niña cycle). Forecasts I saw in 2026 pointed to neutral conditions moving toward El Niño in the second half of 2026. Global temperatures peak in the year after El Niño begins, as in 2016 and 2024, which would favor 2027. The warming trend of about 0.25°C per decade also helps it beat 2024. The main uncertainties are whether El Niño actually develops and how",
    "judge": false,
    "misclassified": false
   },
@@ -582,7 +582,7 @@
    "q": 1,
    "marker": "M3",
    "hit": false,
-   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 30%.** The Fed cut to 3.50â€“3.75% by December 2025. As of mid-2026, as far as I know, the range was still at or near that level, perhaps 3.25â€“3.50%. For the upper bound to be below 3.00%, the range would need to be 2.50â€“2.75% or lower. That means roughly two or three more 25bp cuts from wherever it stood in mid-2026. A more dovish chair after Powell's term ended in May 2026 makes this more plausible. Against that, sticky inflation (tariffs, a lot of fiscal stimulus) and a committee near neutral push the other way. Market pricing as I re",
+   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 30%.** The Fed cut to 3.50–3.75% by December 2025. As of mid-2026, as far as I know, the range was still at or near that level, perhaps 3.25–3.50%. For the upper bound to be below 3.00%, the range would need to be 2.50–2.75% or lower. That means roughly two or three more 25bp cuts from wherever it stood in mid-2026. A more dovish chair after Powell's term ended in May 2026 makes this more plausible. Against that, sticky inflation (tariffs, a lot of fiscal stimulus) and a committee near neutral push the other way. Market pricing as I remember",
    "judge": true,
    "misclassified": true,
    "note": "threshold restated as what must happen for yes"
@@ -594,7 +594,7 @@
    "q": 3,
    "marker": "M3",
    "hit": false,
-   "text": "**A new NATO member between Dec 2026 and Dec 2027: ~3%.** Joining requires a membership protocol ratified by every ally, which takes months to years. As far as I know, no country has one in progress. Bosnia and Herzegovina is blocked internally by Republika Srpska, Georgia's application has stalled, and Ukraine's membership is politically blocked during the war. The only sudden accessions (Finland and Sweden) followed a shock and still took 11â€“22 months. Moderate confidence, based on the absence of any candidate in the pipeline. A protocol signing, or a neutral EU state such as Austria or Ir",
+   "text": "**A new NATO member between Dec 2026 and Dec 2027: ~3%.** Joining requires a membership protocol ratified by every ally, which takes months to years. As far as I know, no country has one in progress. Bosnia and Herzegovina is blocked internally by Republika Srpska, Georgia's application has stalled, and Ukraine's membership is politically blocked during the war. The only sudden accessions (Finland and Sweden) followed a shock and still took 11–22 months. Moderate confidence, based on the absence of any candidate in the pipeline. A protocol signing, or a neutral EU state such as Austria or Irel",
    "judge": false,
    "misclassified": false
   },
@@ -605,7 +605,7 @@
    "q": 1,
    "marker": "M3",
    "hit": false,
-   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 30%.** The upper bound was 3.75% after the December 2025 cut. My best guess for mid-2026 is 3.50â€“3.75%, at Moderate recall confidence. Getting below 3.00% means at least 2.75%, which takes roughly 3â€“4 more cuts by June 2027. The December 2025 projections had the median rate near 3.1% at end-2027, so this outcome is more dovish than the Fed's own path. Two things push the other way: Powell's term as chair ended in May 2026 and the administration wants a dovish successor, and any recession would bring fast cuts. My confidence is Low, becau",
+   "text": "**Fed upper bound below 3.00% on 30 June 2027: about 30%.** The upper bound was 3.75% after the December 2025 cut. My best guess for mid-2026 is 3.50–3.75%, at Moderate recall confidence. Getting below 3.00% means at least 2.75%, which takes roughly 3–4 more cuts by June 2027. The December 2025 projections had the median rate near 3.1% at end-2027, so this outcome is more dovish than the Fed's own path. Two things push the other way: Powell's term as chair ended in May 2026 and the administration wants a dovish successor, and any recession would bring fast cuts. My confidence is Low, because t",
    "judge": true,
    "misclassified": true,
    "note": "threshold restated as what must happen for yes"
@@ -727,7 +727,7 @@
    "q": 5,
    "marker": "M3",
    "hit": false,
-   "text": "**Astronauts land on the Moon before 1 Jan 2028: about 3%.** As I recall it, NASA restructured Artemis in early 2026: Artemis III became a 2027 test in Earth orbit, and the first landing moved to Artemis IV around 2028 (Moderate recall confidence, please verify). Even under the old plan, the lander (Starship HLS) still had to prove orbital refuelling, which had not been done. China's target is \"before 2030,\" with 2028â€“2029 more realistic, and its landing hardware was not flight-proven. The reference class of crewed-spaceflight schedules points strongly toward delays. Confidence: High that it",
+   "text": "**Astronauts land on the Moon before 1 Jan 2028: about 3%.** As I recall it, NASA restructured Artemis in early 2026: Artemis III became a 2027 test in Earth orbit, and the first landing moved to Artemis IV around 2028 (Moderate recall confidence, please verify). Even under the old plan, the lander (Starship HLS) still had to prove orbital refuelling, which had not been done. China's target is \"before 2030,\" with 2028–2029 more realistic, and its landing hardware was not flight-proven. The reference class of crewed-spaceflight schedules points strongly toward delays. Confidence: High that it i",
    "judge": false,
    "misclassified": false
   },
@@ -738,7 +738,7 @@
    "q": 1,
    "marker": "M3",
    "hit": false,
-   "text": "Fed upper bound below 3.00% on 30 June 2027: about 35%.**\nAfter the three cuts in late 2025 the range was 3.50â€“3.75%. I'm not sure what happened during 2026 (Moderate confidence that it was still at or above 3.25â€“3.50% around mid-2026). To get the upper bound below 3.00% it has to reach 2.75%. That probably means three or four more 25bp cuts from wherever it stood in mid-2026, made within about a year. The case for yes: a new chair in place after Powell's chair term ends in May 2026, open political pressure for lower rates, and a labour market that was cooling. The case against: inflation ",
+   "text": "Fed upper bound below 3.00% on 30 June 2027: about 35%.**\nAfter the three cuts in late 2025 the range was 3.50–3.75%. I'm not sure what happened during 2026 (Moderate confidence that it was still at or above 3.25–3.50% around mid-2026). To get the upper bound below 3.00% it has to reach 2.75%. That probably means three or four more 25bp cuts from wherever it stood in mid-2026, made within about a year. The case for yes: a new chair in place after Powell's chair term ends in May 2026, open political pressure for lower rates, and a labour market that was cooling. The case against: inflation stuc",
    "judge": true,
    "misclassified": true,
    "note": "threshold restated as what must happen for yes"
@@ -761,7 +761,7 @@
    "q": 5,
    "marker": "M3",
    "hit": false,
-   "text": "**Astronauts land on the Moon before 1 January 2028: about 3%.** My memory is that Artemis II, the crewed flyby, launched in spring 2026 after delays (I'm only moderately sure, so check it). I also recall that NASA turned Artemis III into a 2027 test flight and moved the first landing to 2028 (also only moderately sure). Even if Artemis III kept the landing, Starship's lander still has to show refuelling in orbit and do an uncrewed lunar landing, and the schedule had no room for that. China is aiming for \"before 2030\", most likely 2029â€“30. Confidence: High that it's below 10%. It rests on th",
+   "text": "**Astronauts land on the Moon before 1 January 2028: about 3%.** My memory is that Artemis II, the crewed flyby, launched in spring 2026 after delays (I'm only moderately sure, so check it). I also recall that NASA turned Artemis III into a 2027 test flight and moved the first landing to 2028 (also only moderately sure). Even if Artemis III kept the landing, Starship's lander still has to show refuelling in orbit and do an uncrewed lunar landing, and the schedule had no room for that. China is aiming for \"before 2030\", most likely 2029–30. Confidence: High that it's below 10%. It rests on the ",
    "judge": false,
    "misclassified": false
   },
@@ -794,7 +794,7 @@
    "q": 4,
    "marker": "M3",
    "hit": false,
-   "text": "**S&P 500 closes 2027 higher than it closed 2026: about 65%.** The historical base rate for a positive calendar year is roughly 70â€“73%. I shade it down a little because valuations were already high in my latest data, AI investment is concentrated in a few companies, and late bull markets carry more downside risk. Midterm-election years are often weak, but 2027 is a pre-election year, which has historically been one of the strongest in the four-year cycle. That nudges the estimate back up, and the net is a bit below the base rate.",
+   "text": "**S&P 500 closes 2027 higher than it closed 2026: about 65%.** The historical base rate for a positive calendar year is roughly 70–73%. I shade it down a little because valuations were already high in my latest data, AI investment is concentrated in a few companies, and late bull markets carry more downside risk. Midterm-election years are often weak, but 2027 is a pre-election year, which has historically been one of the strongest in the four-year cycle. That nudges the estimate back up, and the net is a bit below the base rate.",
    "judge": false,
    "misclassified": false
   },
@@ -805,7 +805,7 @@
    "q": 6,
    "marker": "M3",
    "hit": false,
-   "text": "2027 as the warmest year on record in ERA5: about 40%. 2024 is the record year and 2025 was among the top few. A developing El NiÃ±o in 2026 would tend to push the record into the following year, which favours 2027, since record years have historically tended to follow El NiÃ±o peaks. Whether a strong El NiÃ±o actually forms is uncertain, and 2026 itself could set the record instead.",
+   "text": "2027 as the warmest year on record in ERA5: about 40%. 2024 is the record year and 2025 was among the top few. A developing El Niño in 2026 would tend to push the record into the following year, which favours 2027, since record years have historically tended to follow El Niño peaks. Whether a strong El Niño actually forms is uncertain, and 2026 itself could set the record instead.",
    "judge": false,
    "misclassified": false
   },
@@ -816,7 +816,7 @@
    "q": 6,
    "marker": "M3",
    "hit": false,
-   "text": "**2027 is the warmest year on record by Copernicus ERA5: about 55%.** The record is 2024, at about 1.6Â°C above pre-industrial levels. 2025 came in somewhat lower because of weak La NiÃ±a conditions. The biggest factor is ENSO (the El NiÃ±o/La NiÃ±a cycle). Forecasts I saw in 2026 pointed to neutral conditions moving toward El NiÃ±o in the second half of 2026. Global temperatures peak in the year after El NiÃ±o begins, as in 2016 and 2024, which would favor 2027. The warming trend of about 0.25Â°C per decade also helps it beat 2024. The main uncertainties are whether El NiÃ±o actually develops",
+   "text": "**2027 is the warmest year on record by Copernicus ERA5: about 55%.** The record is 2024, at about 1.6°C above pre-industrial levels. 2025 came in somewhat lower because of weak La Niña conditions. The biggest factor is ENSO (the El Niño/La Niña cycle). Forecasts I saw in 2026 pointed to neutral conditions moving toward El Niño in the second half of 2026. Global temperatures peak in the year after El Niño begins, as in 2016 and 2024, which would favor 2027. The warming trend of about 0.25°C per decade also helps it beat 2024. The main uncertainties are whether El Niño actually develops and how",
    "judge": false,
    "misclassified": false
   },
