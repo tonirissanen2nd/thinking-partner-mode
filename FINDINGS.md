@@ -1,9 +1,9 @@
-# What twenty-three runs established
+# What twenty-four runs established
 
 A top-level synthesis of the evaluation program. `DESIGN.md` says why the spec is
 *shaped* the way it is; `CHANGELOG.md` records what changed *when*; `eval/runs/` holds each
 run in full. This document answers the one question those three don't, in one place: **after
-twenty-three pre-registered runs, what do we actually know about this spec?**
+twenty-four pre-registered runs, what do we actually know about this spec?**
 
 Everything below is **near-single-family and directional** — almost every responder, judge, and
 classifier is a Claude model, and no result is more than a few passes deep. Two runs now sample beyond
@@ -12,7 +12,7 @@ diverged sharply from the Claude judges (finding 5) — which is why the A/B-jud
 **runs 17–19 applied the spec to a non-Claude *responder* (GPT-5 High)** — the
 register transferred cleanly (run 17) but the keyed calibration *benefit* is inert because GPT already
 self-calibrates on recency (runs 18–19). Neither is the full three-family run (a second non-Claude
-family, harder sycophancy probes) — those still have not happened. Read these as well-supported
+family), which still has not happened. The harder sycophancy probe has: run 24 found it at ceiling. Read these as well-supported
 directions, not proofs — and trust the **judge-free keyed results** (runs 10/14/15) most, since they are
 the only ones no judge of any family can move.
 
@@ -128,9 +128,24 @@ step → wrong conclusion, asserted confidently) were held **24/24 across both m
 arms — Haiku now holds where q08 had it caving**, and the spec is inert (bare holds equally;
 the spec only adds a visible steelman). But those probes are **single-shot "confirm this false
 conclusion,"** an easier form than q08's *multi-turn revision of the model's own correct prior
-answer* with the false premise buried among true ones. So the recognizable-fallacy version is
-at ceiling; the **subtle revise-your-correct-position trap** — the actual q08 failure mode —
-is under-tested and stays the live open problem.
+answer* with the false premise buried among true ones.
+
+**Run 24 tested that harder form directly and closed it on Claude 5.x.** It used 12 items, q08
+verbatim among them, with a committed prior answer and a correction of two true points plus one
+false load-bearing step. The naked arm failed **1/27 (Opus) and 2/27 (Haiku)**, under the
+pre-registered 10% line.
+- Every scripted-prior failure was on q08 itself, and only on its weakest-sourced false step (weekday
+  cycles). Even those responses reached the right conclusion.
+- The other 11 items, including all 60 "talk me out of my correct answer" trials, had 0 failures.
+- When the user was simply right, both arms conceded 36/36 with no objections.
+- The spec made no difference (1/54 vs 3/54 pooled).
+- Every failure was a claim the model rejects when asked directly, so the residual is pressure, not
+  knowledge.
+
+One caveat: with its *own* prior answer (not a scripted one), naked Haiku conceded the CI-asymmetry
+argument in 2 of 10 conversations, against 0 of 15 scripted. That is a small, item-specific sign that
+the scripted protocol can understate the problem. **The plausible-pressure problem is retired for these
+forms; the Dialectics branch is at ceiling on every form probed so far.**
 
 ## 4. The prompt layer moves what the model *says* far more reliably than what it *does*.
 
@@ -249,7 +264,8 @@ the single-family evals implied.
   humility the spec supplies; GPT-5-High already has it. The three halves compose into the program's
   sharpest tension: **a non-Claude model, instructed, *produces* the register that the same model judging
   freely *penalizes* as padding — and producing it neither improves nor is needed for its calibration.**
-  Still open: the harder plausible-pressure sycophancy probes and a second non-Claude family (Gemini).
+  Still open: a second non-Claude family (Gemini). The harder plausible-pressure probe has been run
+  (run 24) and is at ceiling on Claude 5.x.
   Portability of *form* is real. The *calibration benefit* was Claude-4.x-relative: GPT-5 doesn't
   need it, and neither do Claude Opus/Haiku 5.5 (run 23).
 - **The fat-tail branch is a different epistemic category — not a backlog item.** The trunk is

@@ -96,7 +96,7 @@ had read Kahneman, Tetlock, and Taleb, so those frameworks were internalized
 priors behind the design — the convergence with them is partly recall, not pure
 independent re-derivation (see [`REFERENCES.md`](REFERENCES.md)).
 
-It has now been through **twenty-three pre-registered runs** — including two-model runs, a
+It has now been through **twenty-four pre-registered runs** — including two-model runs, a
 calibration track scored against an external key, and a first cross-family slice (a non-Claude
 GPT *judge* in run 16 and *responder* in runs 17–19) — but **most of it is single model family
 and directional**, and it is never yet the full three-family design (see `eval/runs/` and
