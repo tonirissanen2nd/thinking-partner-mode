@@ -7,7 +7,7 @@ distinguish empirical from normative claims, and flag what it left out —
 instead of defaulting to fluent, confident, user-pleasing answers.
 
 **Get the spec:** [`SPEC.md`](SPEC.md) — the full version, for analytical work — or
-[`SPEC-lite.md`](SPEC-lite.md), a calmer, better-calibrated everyday register. (Which one,
+[`SPEC-lite.md`](SPEC-lite.md), a calmer everyday register. (Which one,
 and why, is in *When to use it* below.)
 
 This is a **system prompt / custom instruction**, not a tool or a model. Put it
@@ -24,20 +24,21 @@ isn't* for the two-layer picture).
 
 1. **A spec** — [`SPEC.md`](SPEC.md) (full, for analytical work) / [`SPEC-lite.md`](SPEC-lite.md)
    (a calmer everyday register). A calibration-first behavioral instruction for LLM assistants.
-2. **A 22-run evaluation program** — [`eval/runs/`](eval/runs/), synthesized in
+2. **A 25-run evaluation program** — [`eval/runs/`](eval/runs/), synthesized in
    [`FINDINGS.md`](FINDINGS.md) — that measured the spec honestly, including *deflating its own
    headline results* when the evidence said so.
 3. **The transferable product** — [`METHOD.md`](METHOD.md) — a reusable method for evaluating *any*
    prompt intervention, plus a **map of where the prompt layer's power ends.** This is the part that
    outlives this particular spec.
 
-**What 22 runs actually established, in five lines:**
+**What 25 runs actually established, in five lines:**
 
 - The **calibration trunk is the validated core**: the spec's confidence labels track truth on Claude
   (`High` is ~accurate on stable facts; it cuts the confidently-wrong rate). Scored against external
   keys — no judge — on two models (runs 10/14).
 - The spec is a **purposeful register — "a better analyst and a worse clerk"** — a real tradeoff, not
-  a free upgrade (run 09).
+  a free upgrade (run 09, 4.x). On Claude 5.x only the clerk half survives judge-free: every arm,
+  naked included, catches the trap items, while full still adds unrequested apparatus (run 25).
 - Its value is **model-independent in what it *installs*** (the register ports cleanly to GPT) but its
   **benefit is base-model-relative and shrinking**: GPT-5 already self-calibrates, so the spec's
   calibration gain is *inert* there (runs 17–19).
@@ -48,9 +49,10 @@ isn't* for the two-layer picture).
   can't reach — and even feeding a scored forecast track record back to the model didn't improve it
   (run 20).
 
-**Practically:** use the spec for truth-tracking analytical work (full) or a calmer, better-calibrated
-everyday register (lite) — *not* to "stop the model being sycophantic," which current frontier models
-already do (runs 08/17/22). And **where you put it** (a re-injecting harness) matters more than any
+**Practically:** on current models, choose by register. Use the full spec when you want its apparatus
+(confidence labels with a basis, steelman, omissions) as a legible, scorable form. Otherwise use Lite
+or nothing, which perform the same on 5.x (run 25). Do *not* use it to "stop the model being
+sycophantic," which current frontier models already do (runs 08/17/22/24). And **where you put it** (a re-injecting harness) matters more than any
 clause in it.
 
 **Read next:** [`FINDINGS.md`](FINDINGS.md) before adopting or extending; [`METHOD.md`](METHOD.md) if
@@ -61,8 +63,9 @@ you're evaluating your own prompt or spec; [`eval/runs/`](eval/runs/) for the ru
 It is an **inference-time behavioral spec**: directives that compete against a
 model's trained defaults using nothing but context. Against the alternatives you
 actually have — nothing, or a generic "be thorough and honest" instruction — what
-it buys is measured: a decisive edge on analytical questions and confidence labels
-that carry information (see [`FINDINGS.md`](FINDINGS.md)). What it cannot do is
+it buys is measured: confidence labels that carry information, and on Claude 4.x a decisive edge on
+analytical questions. On 5.x that edge is gone: the base model catches the same traps unprompted (run
+25; see [`FINDINGS.md`](FINDINGS.md)). What it cannot do is
 exceed the model's underlying capability, persist on its own, or survive long-context
 drift — those need a training-level intervention, which is a different thing built by
 different people.
@@ -96,7 +99,7 @@ had read Kahneman, Tetlock, and Taleb, so those frameworks were internalized
 priors behind the design — the convergence with them is partly recall, not pure
 independent re-derivation (see [`REFERENCES.md`](REFERENCES.md)).
 
-It has now been through **twenty-four pre-registered runs** — including two-model runs, a
+It has now been through **twenty-five pre-registered runs** — including two-model runs, a
 calibration track scored against an external key, and a first cross-family slice (a non-Claude
 GPT *judge* in run 16 and *responder* in runs 17–19) — but **most of it is single model family
 and directional**, and it is never yet the full three-family design (see `eval/runs/` and
@@ -142,7 +145,7 @@ discipline that surfaces reasoning elsewhere.
 | Path | What it is |
 |---|---|
 | [`SPEC.md`](SPEC.md) | The full spec (English). The calibration-first version — paste into your assistant for analytical work. |
-| [`SPEC-lite.md`](SPEC-lite.md) | The lightweight overlay — the calibration/anti-sycophancy core without the sharpness. Better-calibrated than the raw model, at some cost in directness (run 12). |
+| [`SPEC-lite.md`](SPEC-lite.md) | The lightweight overlay — the calibration/anti-sycophancy core without the sharpness. On 4.x better-calibrated than the raw model at some cost in directness (run 12); on 5.x it performs the same as the raw model (run 25). |
 | [`DESIGN.md`](DESIGN.md) | The reasoning behind the spec — mechanism, principles, limits, and how to extend it without breaking it. |
 | [`FINDINGS.md`](FINDINGS.md) | Top-level synthesis of what the eval runs established about *this spec* — read this before adopting or extending. |
 | [`METHOD.md`](METHOD.md) | **What outlives the spec** — the transferable method for evaluating any prompt intervention honestly, and the map of where the prompt layer's power ends. The generalizable product of the whole program. |
@@ -184,9 +187,21 @@ the full spec, Lite is the **better clerk** (wins helpfulness on everyday turns)
 **worse analyst** (full wins trap accuracy 8–1); against *nothing*, Lite is **not**
 decoration — it is **better calibrated** than the raw model (the one thing the base model
 doesn't already do) — but it **costs some directness** (the raw model is more helpful and less
-cautious on analytical items). So **Lite trades directness for calibration.** Pick Lite if you
-value a better-calibrated everyday assistant; if you'd rather have raw directness, the model
-without any spec is a defensible everyday choice too.
+cautious on analytical items). So, on 4.x, **Lite traded directness for calibration.**
+
+**On Claude 5.x the routing is by register, not accuracy (run 25).** Run 25 re-measured those three
+claims judge-free (keyed codes, 540 trials, Opus 5.5 and Haiku 5.5):
+- **Traps:** full, Lite and *no spec* all caught nearly every keyed trap (36/36, 36/36, 36/36 on Opus;
+  35/36 naked on Haiku). Full no longer out-analyses the others on these forms.
+- **Everyday turns:** full still adds unrequested apparatus, such as confidence labels on "what year did
+  the Berlin Wall fall". It did so in 25/30 (Opus) and 23/30 (Haiku) trials, against 1/30 and 4/30 for
+  Lite and 0/30 for nothing.
+- **Lite vs nothing:** no difference in calibration, trap catches or directness. The 5.x base model
+  already abstains on what it cannot know.
+
+So reach for **Full** when you want the apparatus itself: labelled confidence, steelman, omissions,
+and ruin vs expected value, as a visible, scorable record of the reasoning. For everything else,
+**Lite and the raw model are equivalent**; pick by taste.
 
 ## Design notes
 

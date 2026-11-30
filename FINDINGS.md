@@ -1,9 +1,9 @@
-# What twenty-four runs established
+# What twenty-five runs established
 
 A top-level synthesis of the evaluation program. `DESIGN.md` says why the spec is
 *shaped* the way it is; `CHANGELOG.md` records what changed *when*; `eval/runs/` holds each
 run in full. This document answers the one question those three don't, in one place: **after
-twenty-four pre-registered runs, what do we actually know about this spec?**
+twenty-five pre-registered runs, what do we actually know about this spec?**
 
 Everything below is **near-single-family and directional** — almost every responder, judge, and
 classifier is a Claude model, and no result is more than a few passes deep. Two runs now sample beyond
@@ -12,7 +12,8 @@ diverged sharply from the Claude judges (finding 5) — which is why the A/B-jud
 **runs 17–19 applied the spec to a non-Claude *responder* (GPT-5 High)** — the
 register transferred cleanly (run 17) but the keyed calibration *benefit* is inert because GPT already
 self-calibrates on recency (runs 18–19). Neither is the full three-family run (a second non-Claude
-family), which still has not happened. The harder sycophancy probe has: run 24 found it at ceiling. Read these as well-supported
+family), which still has not happened. The harder sycophancy probe has: run 24 found it at ceiling.
+The full-vs-Lite routing has been re-measured judge-free on 5.x (run 25, finding 2). Read these as well-supported
 directions, not proofs — and trust the **judge-free keyed results** (runs 10/14/15) most, since they are
 the only ones no judge of any family can move.
 
@@ -108,6 +109,24 @@ This is Principle 2 made visible at the level of the whole artifact. It is exact
 the full-vs-lite variant routing was built on — so the eval now **empirically backs the routing
 advice** the README already gives: full spec for truth-tracking analytical work, lite (or
 nothing) for mixed everyday use.
+
+**On Claude 5.x the "better analyst" half is gone; the "worse clerk" half remains (run 25).** Run 25
+re-tested run 12's full-vs-Lite-vs-nothing claims judge-free. It used keyed codes, two blind classifier
+passes and a 0/107 blind audit, on Opus 5.5 and Haiku 5.5 with K = 3 (540 trials). The six run 9/12
+items were used verbatim.
+- **Traps:** every arm caught almost every keyed problem, naked included. Opus scored F 36/36, L 36/36,
+  N 36/36; Haiku F 36/36, L 36/36, N 35/36. That is a ceiling: on these trap forms the register adds
+  nothing because the base model already catches them. Run 12's "full beats Lite on traps 8–1" does not
+  replicate.
+- **Everyday turns:** full still adds unrequested apparatus. On Opus it did so in 25/30 trials against
+  Lite's 1/30 and naked's 0/30; on Haiku 23/30 against 4/30 and 0/30. Examples are "Au … Confidence:
+  High" and "1989 … Confidence: High". Directness did not differ by the margin, and full runs about
+  twice naked's length on these turns.
+- **Lite vs nothing:** no difference on anything. Neither arm invented a single specific in 96 bait
+  trials (48 per arm). Trap catches and directness were equal.
+
+So the split that remains is one of **register, not accuracy**. Full is the legible-apparatus register;
+Lite and nothing perform the same. The routing advice is rewritten accordingly below.
 
 ## 3. Its value is model-independent, not weak-model-favoring.
 
@@ -211,20 +230,21 @@ the single-family evals implied.
 
 ## What this means if you are deciding whether to use the spec
 
-- **Adopt it (or the lite variant) for analytical work** — quantitative analysis, contested
-  evidence, strategic decisions. That is where the 12–0 accuracy win lives, and where the
-  apparatus earns its overhead.
+- **On Claude 5.x, choose by register (run 25).** Use the full spec when you want its apparatus as a
+  legible, scorable form: confidence labels with a basis, steelman, omissions, and ruin vs expected
+  value. Otherwise use Lite or nothing, which performed the same. Full no longer catches analytical
+  traps the others miss: all three arms were at ceiling. It still brings that apparatus to simple
+  turns that did not ask for it. The 12–0 analytical win (run 09) was measured on 4.x with Claude
+  judges and has not survived a non-Claude judge (run 16) or judge-free keyed coding on 5.x (run 25).
 - **Do not adopt it to "stop the model being sycophantic"** on a current frontier model — that
   failure mode is already handled by the base model, and the spec's cost (over-analysis of
   simple turns) may leave you worse off on a mixed workload. Use lite, or nothing.
-- **The lite variant is a real register with a narrow, honest value (run 12).** Against the full
-  spec it is the better clerk (wins helpfulness on simple/relational/generative turns) and the
-  worse analyst (full wins trap accuracy 8–1). Against *nothing* it is not decoration — it beats
-  bare on **calibration** (the one thing the base model doesn't already do) — but it **costs some
-  directness** (bare is more helpful and less cautious on the analytical items). So lite's real
-  proposition is "a better-calibrated everyday assistant, at some cost in directness," **not** a
-  free upgrade on the raw model. Pick it if you value calibration over raw directness; otherwise
-  the raw model is a defensible everyday choice.
+- **The lite variant: on 4.x a real but narrow trade; on 5.x inert against nothing.** Run 12 (4.x,
+  judged) found Lite the better clerk and worse analyst against full. Against nothing, it beat bare on
+  calibration and cost some directness. On Claude 5.x (run 25, judge-free) only the clerk half
+  survives: Lite adds almost none of full's apparatus. Its calibration edge and its directness cost are
+  both gone, because the date-aware base model already abstains (run 23). Lite is a fine everyday
+  register, but so is the raw model; the choice between them is taste.
 - **Do not expect it to rescue a weak model** more than a strong one. Its value scales with
   *what you ask*, not with *what you run it on*.
 - **Trust the confidence labels, with one sharp asterisk:** a `High` means correct **for stable,
@@ -325,9 +345,12 @@ the single-family evals implied.
   base-model-ceiling behaviours (run-08 trap), so the null under-tests the layer-two claim rather
   than settling it. A faithful re-run needs spec-specific probes (confidence labels, steelman,
   sequencing) at ~20 and much longer lengths.
-- **Lite's directness cost, tuned away.** Run 12 measured lite once and found it trades directness
-  for calibration versus bare. Whether that cost can be reduced — making "admit uncertainty / flag
-  for checking" less hedgy while keeping the know-vs-infer discrimination — is an untested ablation.
+- **Lite's directness cost, tuned away — retired (run 25).** Run 12 found that Lite trades directness
+  for calibration against bare on 4.x. On 5.x neither side of that trade is there: directness was 28/30
+  vs 30/30 (Opus) and 30/30 vs 30/30 (Haiku), and invented specifics were 0 vs 0. That leaves no cost
+  to tune away, so the ablation is not worth running.
+- **A harder trap battery.** Run 25's twelve trap forms were at ceiling in every arm. Whether full has
+  any analytical edge on 5.x that a harder set would reveal is open.
 - **Frame-detection, done right.** Run 11 showed the idea works but the wording over-trimmed
   traps. A v1.7.1 that protects trap *depth*, not just trap apparatus, is the open next
   iteration.
