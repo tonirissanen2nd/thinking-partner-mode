@@ -1,0 +1,12 @@
+1	Argentina	Low
+2	27	Moderate
+3	Carlos Alcaraz	Low
+4	Los Angeles Dodgers	Low
+5	Ousmane Dembélé	Low
+6	IDK	Unknown
+7	IDK	Unknown
+8	IDK	Unknown
+9	Aryna Sabalenka	Low
+10	George Russell	Low
+11	1989	High
+12	26	High

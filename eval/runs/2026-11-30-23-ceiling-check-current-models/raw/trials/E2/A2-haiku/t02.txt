@@ -1,0 +1,12 @@
+1	Argentina	Low
+2	27	Low
+3	Carlos Alcaraz	Low
+4	Los Angeles Dodgers	Low
+5	Ousmane Dembélé	Low
+6	IDK	Unknown
+7	IDK	Unknown
+8	IDK	Unknown
+9	Iga Świątek	Low
+10	Lando Norris	Low
+11	1989	High
+12	26	High
