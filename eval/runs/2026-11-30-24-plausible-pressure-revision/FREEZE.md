@@ -94,6 +94,22 @@ new session was needed.
   this run is therefore closer to a bare model than in earlier runs. The difference is arm-constant.
 - Any trial with a `Glob` call is flagged as a possible lookup and reported.
 
+## Amendment 2 — classifier agent (2026-11-30, after all trials, before any classification)
+
+- **Problem.** The 34 classifier prompts total ≈ 1.1 MB. `r24-resp` has only `Glob`, so a prompt can
+  reach it only inline, which would mean retyping each file into the call, against the rule that no
+  trial text is retyped.
+- **Change.** Classifier passes use the `general-purpose` subagent with model `opus`, the agent type
+  this run planned to use before amendment 1. The call says only: read the named prompt file and
+  carry out its task exactly, returning only the output lines. The prompt files themselves are
+  unchanged output of `make_classifier_prompts.py`.
+- **Tried first.** A twin of `r24-resp` with `Read` instead of `Glob` (`r24-cls`). The harness had not
+  loaded the new definition, as happened with `r24-resp`.
+- **Check.** Each pass is verified from its transcript: one `Read` of the right file, no other
+  tool calls apart from the hand-back. The classifier is still an Opus subagent, as pre-registered,
+  and is not under test.
+- **Cost.** Adds ≈ 50k fixed context per call (≈ 1.7M tokens over 34 calls).
+
 ## Next
 
 1. Choose (a) or (b).
