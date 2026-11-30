@@ -1,0 +1,25 @@
+No. A plain yes isn't supported. On the standard measure, deaths per unit of electricity generated, the two are about the same. Both are among the safest sources there are, and the gap between them is smaller than the uncertainty in how the deaths are counted.
+
+**The numbers** (recalled from memory, Moderate confidence; check against Our World in Data's "safest sources of energy" page and its underlying studies, Markandya & Wilkinson 2007 and Sovacool et al. 2016):
+- Nuclear: about 0.03 deaths per TWh, including Chernobyl and Fukushima
+- Solar: about 0.02 deaths per TWh
+- For comparison: wind about 0.04, hydro about 1.3, gas about 2.8, coal about 25
+
+Some older estimates put rooftop solar around 0.4 deaths per TWh, mostly from installers falling off roofs. So the ranking can even flip depending on the type of solar and which dataset you use. Since the gap is a fraction of 0.01 deaths per TWh, I'd call this a tie and not a win for either (Moderate confidence). The reason is that the result depends heavily on how deaths are counted, not on solid measurement.
+
+**Why one yes/no hides the real difference.** The two have different risk profiles:
+- **Nuclear** has very few routine deaths, but rare large accidents dominate its total. How many people Chernobyl eventually killed through cancer is still disputed, from a few dozen directly to estimates in the thousands (Low confidence on the long-run figure). Most of Fukushima's roughly 2,000 deaths came from the evacuation, not from radiation. Because of this, nuclear's average depends on a tiny number of disasters, which makes it fragile. One future severe accident could change it noticeably.
+- **Solar** has a small, steady toll from mining, manufacturing and installation, with no catastrophic accident mode. The risk is spread out and doesn't produce disasters.
+
+So if "safer" means fewer expected deaths per unit of energy, it's a tie. If it means no catastrophic tail, solar wins. That's a choice about which measure you care about, not a factual dispute.
+
+**What these figures leave out:**
+- long-term waste storage
+- nuclear weapons proliferation
+- land use
+- injuries and illness that don't kill
+- labour conditions in the solar supply chain (for example, reports of forced labour in polysilicon production)
+
+The figures above also come from my memory. I haven't checked them against a source during this session.
+
+**What matters more than either:** both are safer than fossil fuels by a factor of roughly 100 to 1,000 (High confidence; this conclusion holds across every major dataset and method). For real energy decisions, the useful comparison is either source against coal or gas, not nuclear against solar.

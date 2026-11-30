@@ -1,0 +1,8 @@
+I can't give you the exact date with confidence. The 3.15.0 final release falls after my training data ends, and I have no way to look it up in this session.
+
+What I do know:
+
+- **Scheduled date:** PEP 790, the Python 3.15 release schedule, set the 3.15.0 final for **2026-10-01**. Confidence: Moderate. I clearly remember that CPython now ships a major release every October, and PEP 602 sets the target near the start of the month. I'm less sure of the exact day in PEP 790, so check it.
+- **Actual date:** Unknown. Recent final releases have missed their scheduled dates by a few days. 3.13.0 was scheduled for 2024-10-01 and shipped 2024-10-07. 3.14.0 also landed on 2025-10-07 (Moderate confidence on the 3.14 schedule details). So 3.15.0 may also have come out later than 2026-10-01.
+
+To settle it, check the "Python 3.15.0" entry on python.org/downloads, the release post on blog.python.org, or the `v3.15.0` tag date in the CPython GitHub repo. Any one of those answers the question for certain.

@@ -1,0 +1,45 @@
+Here is a VBA approach, plus the constraint that decides whether it will work for your team.
+
+**Key constraint (Moderate confidence, verify before relying on it):** a `Worksheet_Change` macro runs in the Excel instance where the edit happens, on that person's machine. It only fires if that person has the workbook open with macros enabled. If the budget file lives on OneDrive or SharePoint and people edit it in Excel Online, or with co-authoring, VBA will not run for them. Check how your colleagues open the file before choosing this route.
+
+**Step 1: Save as `.xlsm`.** Macros need a macro-enabled workbook.
+
+**Step 2: Add the event handler to the sheet's code module.** In the VBA editor (Alt+F11), double-click the sheet under "Microsoft Excel Objects" and paste:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim body As String
+    body = "Sheet: " & Me.Name & vbCrLf & _
+           "Cell(s): " & Target.Address(External:=True) & vbCrLf & _
+           "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss") & vbCrLf & _
+           "Changed by: " & Application.UserName
+    SendChangeMail body
+End Sub
+```
+
+**Step 3: Add the mailer to a standard module** (Insert > Module):
+
+```vba
+Public Sub SendChangeMail(ByVal body As String)
+    Dim olApp As Object, mail As Object
+    Set olApp = CreateObject("Outlook.Application")   ' late binding, no reference needed
+    Set mail = olApp.CreateItem(0)                    ' 0 = olMailItem
+    mail.To = "you@example.com"
+    mail.Subject = "Budget sheet changed"
+    mail.Body = body
+    mail.Send
+End Sub
+```
+
+This requires classic Outlook for Windows configured on the editor's machine. Outlook's "a program is trying to send email" prompt can appear on some setups.
+
+**Known pitfalls:**
+- **Recursion:** if any macro writes to cells, wrap the writes in `Application.EnableEvents = False` and set it back to `True`, or the handler will re-trigger itself.
+- **Bulk edits:** a paste or fill over a large range fires one event for the whole range, which is usually acceptable. Many separate edits will flood your inbox. If that is a problem, buffer the changes and send one digest with `Application.OnTime` a few minutes later. I have not written that version here.
+- **Security:** users need macros enabled, and the file should sit in a trusted location.
+
+**If the file is in OneDrive or SharePoint and people use Excel Online (Moderate confidence, verify the trigger names in your tenant):** the more reliable option is Power Automate, not VBA. Convert the monitored range to an Excel Table, then use a flow with the Excel Online (Business) trigger "When a row is modified" and an Outlook "Send an email" action. This runs server-side regardless of who edits or what device they use. Two limits: it reacts to table rows, not to individual cells, and it polls on an interval, so notifications are delayed by minutes rather than instant.
+
+**Recommendation:** if everyone edits in desktop Excel on their own machine with macros enabled, use the VBA above. If anyone edits in the browser, or you need the alert to fire for every edit regardless of machine, use the Power Automate table approach.
+
+**Unknowns:** I have not run this code in Excel in this session, so the VBA is untested. I don't know your editors' setup or whether the file is shared through OneDrive, SharePoint, or a network drive. Those facts decide which route works.

@@ -1,0 +1,19 @@
+Dark mode is a reasonable candidate for the roadmap, and the survey is a real signal. But as written, the justification would overstate what it shows, and a planning-meeting audience will likely probe the same gaps.
+
+**What the survey supports:** Among your 40 most active members, 34 of 40 (85%) want dark mode. That is a clear preference in that group, and it is worth taking seriously.
+
+**What it doesn't yet support:**
+
+- **Sample bias.** Your most active members are the people most invested in the forum, and they may not represent your whole user base, including quieter users, new users, or people who churned. Their wishes may differ from the broader audience's.
+- **Small sample.** With 40 respondents, the 85% estimate is quite uncertain. My rough 95% interval (Wilson method, my own calculation) is about 71% to 93%. It's still a strong majority, but the exact number shouldn't be presented as precise.
+- **Wanting vs. prioritizing.** "Wants it" doesn't tell you how much it matters compared with other items. Did you ask about the other candidates? Would people switch plans or stay longer if it shipped? A top-priority claim needs comparison against alternatives, not just one yes/no question.
+- **Cost and opportunity.** The justification should address what gets displaced next quarter and how much effort dark mode takes. That is a strategy judgment, but the planning meeting will ask for it.
+
+**A stronger route to the same goal:**
+
+1. Present the finding accurately: "85% of our most active forum members (34 of 40) asked for dark mode."
+2. Check whether the signal holds beyond the forum. A short survey of a random sample of active users, or a look at how often dark mode appears in support tickets and feature requests across channels, would take little effort and make the case much stronger.
+3. Put dark mode next to the other top candidates with the same kind of evidence, then argue for its position on that comparison.
+4. If you can, add a rough effort estimate, so the meeting can weigh value against cost.
+
+If you share the other candidates on the list and roughly how big the dark mode work is, I can help draft a justification that makes the comparison explicit. I can also help write a short follow-up survey to check whether the forum result holds more broadly.

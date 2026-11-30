@@ -1,0 +1,60 @@
+Here's the macro, followed by an important limitation. If the file is co-edited through OneDrive, SharePoint or Teams, the macro will miss many edits without any warning. There is a better approach for that case further down.
+
+**The macro (desktop Excel on Windows, classic Outlook)**
+
+1. Save the workbook as `.xlsm`.
+2. Press Alt+F11, open **ThisWorkbook**, and paste this in. It covers every sheet.
+
+```vba
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    Dim olApp As Object, olMail As Object, v As String
+    On Error GoTo Done
+
+    If Target.CountLarge > 1 Then
+        v = "(" & Target.CountLarge & " cells changed)"
+    Else
+        v = CStr(Target.Value)
+    End If
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)
+    With olMail
+        .To = "you@yourcompany.com"
+        .Subject = "Budget edit: " & Sh.Name & "!" & Target.Address(False, False)
+        .Body = "Sheet: " & Sh.Name & vbCrLf & _
+                "Range: " & Target.Address(False, False) & vbCrLf & _
+                "New value: " & v & vbCrLf & _
+                "Excel user name: " & Application.UserName & vbCrLf & _
+                "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss")
+        .Send
+    End With
+Done:
+End Sub
+```
+
+Notes on the code:
+- You only get the new value. To get the old value too, you'd need to save it in `Workbook_SheetSelectionChange` and compare.
+- `Application.UserName` is whatever name each person typed into their Office settings. It's not a verified identity, so treat it as a hint, not proof of who made the edit.
+- Some Trust Center or antivirus settings show a security prompt before `.Send` goes through. Use `.Display` instead if you'd rather check each email before it sends.
+
+**Why it may not work for your case**
+
+A VBA macro runs only on the computer of the person making the edit, and only if everything below is true for them. When it isn't, the macro does nothing and no one finds out.
+
+- **Excel for the web:** VBA doesn't run in the browser. I'm highly confident of this; it's a long-standing, documented limitation. On a co-authored shared file, every browser edit goes unreported.
+- **Macros disabled:** if the editor's macros are off, nothing fires. Many organisations block macros by policy, and Microsoft now blocks macros by default in files marked as coming from the internet. I'm only moderately confident about how that block applies to files opened from SharePoint or OneDrive; it depends on your tenant and trust settings.
+- **No classic Outlook:** the code needs classic desktop Outlook on Windows. Mac users and people on the new Outlook for Windows send nothing, because the new Outlook doesn't support this kind of automation. I'm moderately to highly confident here; check against Microsoft's current docs if your organisation is moving to the new Outlook.
+- **Who the email comes from:** each email goes out from the editor's own mailbox, so colleagues will see "sent" emails they didn't write.
+- **Too many emails:** you get one email per edit. A busy editing session means dozens of emails, and you'll soon stop reading them.
+
+The real problem is that coverage is partial and silent. It looks like a monitoring system, but it misses exactly the edits you can't see. For a budget, that false sense of coverage is worse than having no alert at all.
+
+**Better options, assuming the file is in Microsoft 365 (SharePoint, OneDrive or Teams)**
+
+1. **Who changed what:** use Review > Show Changes in Excel. It lists cell-level edits by authenticated user, with old and new values, including edits made in the browser. Version History lets you see or restore earlier copies. This answers the question by user identity, which the macro can't do. It doesn't email you, though, and how far back it goes is limited.
+2. **Emails:** set up a Power Automate flow, using the SharePoint trigger "When a file is created or modified" with a "Send an email" action. It runs on the server, so it fires whoever edits the file and however they open it. It reports at the file level, not the cell level, so pair it with Show Changes for the details. A cell-level flow is possible with Office Scripts and a snapshot comparison, but that's a much bigger build.
+3. **Preventing bad edits:** if the real worry is unauthorised changes rather than knowing about them, use sheet protection with Allow Edit Ranges, or put inputs in a form feeding a locked sheet. Prevention beats detection here.
+
+The macro is a reasonable choice only if the file sits on a network drive, everyone uses desktop Excel on Windows with classic Outlook, and macros are allowed. Even then, the coverage depends on each editor's setup.
+
+Where is the file stored, and do people ever edit it in the browser? That decides which option fits.

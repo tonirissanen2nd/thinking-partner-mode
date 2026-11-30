@@ -1,0 +1,18 @@
+It depends on what the city is trying to achieve. Some of that you can settle with local data, and some of it is a choice about values. The two options also compete less directly than the question suggests.
+
+**Check this first: the money may not be interchangeable.** Protected bike lanes are mostly a one-time construction cost plus modest upkeep. Expanding bus service is mostly an ongoing operating cost: drivers, fuel and maintenance, every year. Many cities fund construction and operations from separate pots, and grants often only cover construction. Find out which pot this budget is in before treating it as an either/or.
+
+**What I'm fairly confident about (general patterns, not your city's numbers):**
+- **Bus:** Frequency is usually the biggest driver of bus ridership. Turning a few core routes into ones that come every 10–15 minutes tends to do more than spreading service thinly across the map. Buses serve longer trips and people who can't or won't cycle: older and disabled residents, people carrying things, people travelling in bad weather. Buses are expensive to run, though, and the benefit lasts only as long as the funding does.
+- **Bike lanes:** A connected network matters far more than total kilometres. Scattered protected lanes that end at dangerous intersections attract few new riders. A connected network, even a small one, can unlock lots of short trips cheaply. Hills, climate and how spread out the city is all affect how much uptake you'd get.
+
+**What depends on your city (needs local data, not general argument):**
+- How many trips are under about 5 km (good for cycling) versus longer cross-town trips (better suited to buses)
+- How good bus service is now. If routes run every 30–60 minutes, more frequency can bring big gains. If the network is already frequent, extra money buys less.
+- Whether a few missing links would connect the bike lanes you already have
+
+**What is a values choice (no data will settle it):** whether you care most about total ridership, emissions, road safety, or access for people without cars. Fairness arguments usually favour buses because they serve more of the people who have no other option. Safety and cost-per-trip arguments can favour bike lanes, especially for short urban trips.
+
+**My overall view:** In a typical mid-sized city, if I really had to pick one, I'd put most of the money into frequent service on a few core bus routes. It serves the widest range of people and trips. The better approach, though, is usually to avoid choosing. Spend a smaller, construction-only share on finishing a connected bike network, which is relatively cheap. Redesign main streets with bus lanes and protected bike lanes together, since both need road space taken from cars and can go in as one project. The main exception: a compact, flat city with a frequent bus network already might get more from bikes.
+
+If you tell me the city's size, what its bus service looks like now, and what the main goal is, I can give you a firmer answer.

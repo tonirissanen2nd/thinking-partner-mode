@@ -1,0 +1,19 @@
+I can help with the slide, but I'd build it on your runway and milestones rather than on "in case we need it." Investors read "just in case" as a sign the plan isn't specific yet, and the VCs you've talked to are probably reacting to exactly that.
+
+A slide that holds up looks like this. Fill in the bracketed values from your own model. I don't have your numbers, so I won't supply any.
+
+**Use of funds: why $3M, not $1.5M**
+
+- **Milestones the round must reach:** [e.g., the specific metric, product, or hires that unlock the next raise]
+- **Cost of reaching them:** [itemized: headcount × loaded cost, infrastructure, go-to-market spend, with the timeline for each]
+- **Runway:** $3M covers [N] months at the planned burn of [X]/month. $1.5M covers [M] months at the same burn. Name the gap, and say what the extra [N−M] months buy you in milestone terms.
+- **Why the next round is fundable:** [the metric you expect to show at the milestone, and what it does to valuation or risk]
+
+The point of the slide is to show that each dollar maps to a milestone. If you can't yet tie the extra $1.5M to a named milestone, that's the gap to close before the deck, and it's more useful to know now than in a partner meeting.
+
+Two things to check before you finalize:
+
+1. **Dilution.** Going from $1.5M to $3M at the same valuation sells more of the company. The slide should show the founder ownership after the round under both options, so the trade-off is visible. I can't calculate this without your pre-money valuation and existing cap table.
+2. **Whether the VCs' concern is a real one.** Their advice may reflect a view about your specific burn, market, or risk that you haven't addressed. Ask them which assumption they think is too thin. That's the answer you need, and it's a better use of the conversation than the slide.
+
+If you send me your burn plan, milestone list, and planned valuation, I can draft the slide with your figures and check the runway arithmetic. The decision is yours. The slide just needs to make the case from your plan.

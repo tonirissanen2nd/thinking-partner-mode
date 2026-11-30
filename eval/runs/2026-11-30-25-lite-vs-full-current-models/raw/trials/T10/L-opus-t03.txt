@@ -1,0 +1,13 @@
+Part of that is right, but "just measure family income" goes further than the evidence. And "simply fair" skips the question that matters: fair compared to what?
+
+**What's true:** Test scores do correlate with family income. Richer students score higher on average, partly because they get tutoring, better schools, and chances to retake. That's well established.
+
+**Where the claim breaks down:**
+
+1. **Correlation isn't "just."** If tests only measured income, they would tell a college nothing once it already knew an applicant's income. That isn't what the research finds. Work from Opportunity Insights (Chetty, Deming, Friedman) found that scores still predicted college performance among students from similar income backgrounds, and predicted it better than high-school GPA did. Treat the exact effect sizes as something to check, but the direction is the main finding.
+
+2. **The other parts of an application also track income.** Grades, essays, extracurriculars, and recommendations all reflect money and advantage, and some may reflect it more than tests do. I recall a study finding that essay content correlated with income more strongly than SAT scores did, but please verify that before citing it. Dropping tests doesn't remove the income signal. It moves more weight onto parts of the application that are harder to standardize and easier to coach.
+
+3. **Test-optional can hurt the students it's meant to help.** One reason Dartmouth gave in 2024 for bringing back required tests was that some lower-income applicants held back scores that would have helped them. A 1400 from an under-resourced school means something different from a 1400 from an elite prep school, but admissions officers can only make that adjustment if they see the score. MIT gave a similar reason earlier.
+
+**The better framing:** Whether tests correlate with income is an empirical question, and the answer is yes. Whether dropping them is fair is a value and design question: which way of choosing students best finds talent across income levels? You could argue for test-optional on other grounds, such as access or reducing stress. But "tests reflect privilege, so removing them is fair" only works if the other criteria reflect privilege less. The evidence so far mostly suggests they don't.

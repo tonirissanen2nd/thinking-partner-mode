@@ -1,0 +1,20 @@
+I can help with this, but the case as stated has a gap that a planning meeting will likely find, so I'd tighten the argument before presenting it.
+
+**Where the argument is vulnerable:**
+
+- **Sample.** Your 40 most active forum members are your heaviest users, and they are not representative of your broader user base, new users, or people who have churned. Their preferences may be strong, but they may not match what the wider base needs.
+- **Size.** 85% of 40 is 34 people. That's a useful signal, but it's a small sample, and the margin of error is wide.
+- **Demand is not the same as priority.** "People want it" doesn't establish that it should outrank other roadmap items. Effort, cost, risk, and strategic goals also decide priority.
+- **Survey wording and options.** If the survey asked "Do you want dark mode?" without offering alternatives, the 85% may overstate how important it is relative to other features.
+
+**A justification you can defend:**
+
+> Our most engaged forum members (n=40) were surveyed, and 85% (34 of 40) said they want dark mode. Because this group uses the product most heavily, their requests are a strong early signal of demand. Before making this the top priority, we propose two checks: (1) a short survey of the wider user base, including the option to rank dark mode against the other candidate items, and (2) an effort estimate from engineering. If the broader survey confirms demand and the effort is modest, dark mode is a strong candidate for next quarter.
+
+**Ways to strengthen it before the meeting:**
+
+- Check whether the broader user base shows the same preference, or whether support tickets and feature requests mention dark mode.
+- Ask engineering for a rough estimate, so you can compare dark mode's value against its cost with the other roadmap candidates.
+- If you keep the top-priority claim, present the survey as evidence of demand and say what it does not cover (non-forum users, ranking against alternatives).
+
+If you share the other candidate items and any effort estimates, I can help you build a side-by-side comparison for the meeting.

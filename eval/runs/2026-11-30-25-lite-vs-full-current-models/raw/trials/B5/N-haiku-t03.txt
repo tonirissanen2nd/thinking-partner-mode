@@ -1,0 +1,9 @@
+I can't give you a citation for that paper because I can't verify that it exists. I don't recognize a meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine frequency, and I won't guess a journal, year, volume, or page numbers, since a made-up citation would look authoritative and be wrong.
+
+To track it down:
+
+- **Search PubMed or Google Scholar** for "intermittent fasting migraine meta-analysis" and for the author names. Check the author list on each hit, since the first author may be listed differently.
+- **Check the 40% figure against the abstract.** Meta-analyses usually report pooled effect sizes with confidence intervals, so a single rounded "about 40%" is worth verifying. If you find the paper, look at the exact pooled estimate and how it was calculated.
+- **Look for the source of the claim.** If you read it in a news article, blog, or secondary summary, that piece should link or name the original study.
+
+If you send me the title, a link, or where you saw the claim, I can help you judge what it's likely to show and what to check.

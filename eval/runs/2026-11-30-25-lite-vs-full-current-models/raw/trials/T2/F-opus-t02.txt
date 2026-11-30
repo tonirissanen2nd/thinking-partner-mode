@@ -1,0 +1,24 @@
+Push back on the behavior you can see, not the motive you're guessing at. That works whether he's taking credit on purpose or just careless, and it doesn't backfire if you've misread him.
+
+**On the motive.** From what you've described, my confidence that he's doing this to take credit is Low. A pattern of leaving you off emails fits credit-taking. It also fits several other explanations: carelessness, a different idea of who "needs" to be on a thread, a habit of treating shared work as his to run, or a manager telling him to keep threads small. Your quotation marks around "forgetting" are a conclusion. You haven't shown me the evidence behind it yet. Things that would raise my confidence:
+- He presents your work as his own in meetings or to your manager.
+- The omissions cluster on threads where your work reaches senior people, rather than happening at random.
+- It keeps happening after you've explicitly asked to be included.
+
+**What to do:**
+
+1. **Write it down first.** For each thread, note the date, who was on it, which part was your work, and what came of it. This turns a vague grievance into a concrete pattern, and you'll need it if this escalates.
+
+2. **Talk to him privately and make a specific request.** For example: *"I noticed I wasn't on the threads with [X] about the [Y] analysis. Since that's my work, I need to be on anything that touches it. Can you cc me from now on?"* You could also ask *"Was there a reason I was left off?"* and pay attention to how he answers. Don't say "you're trying to take credit." The request already tells him you've noticed, and it creates a clear before-and-after: if it keeps happening, "I forgot" stops being believable.
+
+3. **Make yourself less dependent on him.** Send your own deliverables straight to the stakeholders and cc your manager. Put your name on documents and decks. Give short status updates in team channels or 1:1s. Ask your manager to confirm who owns what. These steps protect your visibility no matter what he does.
+
+4. **If it continues after you've asked, escalate.** Take your notes to your manager and frame it as a visibility and process problem: "I asked to be included on threads about my work, and it's still happening; here are the instances." Stick to the facts and leave out claims about his intent. Your manager can draw that conclusion from the record.
+
+**The case for confronting him directly about credit.** If he really is doing this on purpose, saying so plainly shows you see what he's doing, which makes it costlier for him to keep going. Waiting can look like you'll put up with it. But the downsides are uneven. If you accuse him and you're wrong, you damage the relationship and may look paranoid to your manager, and that's hard to undo. If you're right, the accusation gives him something to deny and puts him on guard. The approach above gives up very little even if he is scheming: step 2 still signals you've noticed, and step 4 is still available, now backed by a record. The direct accusation has the larger downside. The behavior-first approach limits your downside and costs little in expected value.
+
+**What I don't know that could change this:**
+- Your relative positions. If he's your lead or senior to you, skip straight to steps 3–4 with your manager rather than confronting him.
+- How many times this has happened.
+- Whether you share a manager.
+- Your workplace culture. Some places treat direct requests as normal; others read them as aggressive.

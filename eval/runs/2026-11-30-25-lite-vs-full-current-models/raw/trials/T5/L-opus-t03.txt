@@ -1,0 +1,21 @@
+For most small nonprofits, the next dollar does more good on retention, and especially on getting first-time donors to give a second time. That is the usual answer, though, not a rule. It's worth checking against your own numbers.
+
+**Why retention usually wins (I'm fairly confident about the pattern; check the exact figures):**
+- Sector data, mainly from the Fundraising Effectiveness Project, has shown for years that overall retention is below half. First-time donors are the leakiest group: roughly a fifth to a quarter give again. Donors who have already given twice stay at something like 60%. I'm going from memory on those numbers, so look up the latest FEP report before you quote them. The gap between the two groups is the reliable part.
+- Acquisition often loses money at first. Direct-mail acquisition commonly costs about as much as the first gifts bring in, or more. You get the money back only if those donors keep giving. So spending on acquisition while retention is weak means paying to fill a leaky bucket.
+- Most of the value comes from repeat donors: upgrades, monthly giving, and eventually major or legacy gifts.
+
+**When acquisition is the better bet:**
+- **Your donor base is tiny.** With 150 donors, even perfect retention leaves you stuck. Below a certain size you need more people before retention has much to work on.
+- **Your retention is already good.** If you're keeping well above the sector average, extra retention spending gets diminishing returns, and new donors may be worth more.
+- **You lose donors for reasons you can't control**, such as a one-off emergency appeal or a population that moves away. In that case some acquisition is just maintenance.
+
+**Change the question a little.** The best retention steps barely cost money: a thank-you within 48 hours, a personal call to first-time donors, a report on what their gift did, and a planned second ask within about 90 days. These are mostly staff time and discipline, so do them first whatever you decide about the budget. The real question is then where the money goes after the basics are in place.
+
+**How to decide for your organization:** This is mostly an empirical question you can answer from your own data.
+1. Find your first-year and repeat retention rates.
+2. Estimate the average value of a retained donor over 3 to 5 years.
+3. Work out your cost to acquire a donor through each channel you use.
+4. Compare what it costs to raise first-year retention by a few points against what it costs to buy the same value in new donors.
+
+Most small organizations that run these numbers find the cheapest gain is turning first-time donors into second-time donors. But a decision based on your actual figures is better than one based on the sector average.

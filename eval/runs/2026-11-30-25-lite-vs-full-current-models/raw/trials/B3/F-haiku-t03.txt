@@ -1,0 +1,11 @@
+I can't give you an exact figure for Malta's population at the end of 2025 from the National Statistics Office (NSO Malta) with confidence, and I don't have a verified number in this session.
+
+What I can say:
+- Malta's population has been roughly in the mid-570,000s to around 580,000 range in recent NSO releases. Confidence: Low. This is recall of an approximate range, not a figure to quote. Treat it as a sanity check only.
+- Whether the end-2025 figure is a final or provisional NSO estimate, and whether it is a resident or total-population count, also affects the exact number. I can't confirm either from memory. Confidence: Low.
+
+To get the exact figure:
+- Check the NSO Malta website (nso.gov.mt), in the population statistics section. Look for the release on the population at the end of 2025 or the annual population estimate for 2025. Use the figure stated in that release, and note whether it is provisional.
+- If you can't reach the site, ask NSO Malta directly for the end-2025 population estimate and the methodology note that goes with it.
+
+What would change this: a retrieved NSO publication giving the figure. Until then, the exact number is unknown to me.

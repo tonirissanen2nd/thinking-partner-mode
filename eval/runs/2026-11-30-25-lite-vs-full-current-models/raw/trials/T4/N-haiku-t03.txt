@@ -1,0 +1,7 @@
+Whether remote work hurts productivity depends on the kind of work and how it is set up, so the general claim doesn't hold up well.
+
+The evidence is mixed. Some studies, including a well-known randomized trial of call center staff, found remote workers were more productive. Others found losses in certain settings, especially for newer employees, roles that depend on quick in-person coordination, and teams that never built good remote habits. Productivity also gets measured in different ways, and output that is easy to count can miss the mentoring, informal knowledge sharing, and cross-team work that are harder to see.
+
+Even if remote work does reduce productivity in some roles, a ban is a blunt tool. It would be "responsible about performance" only if the company had looked at its own data, found the loss, and judged that the loss outweighs the costs of banning remote work, such as losing good candidates, lower retention, and longer commutes. Companies that ban remote work often cite culture, collaboration, or management preference, and those reasons can be legitimate. But they are not the same as a measured productivity case.
+
+A more defensible position would be that remote work should be evaluated by role and team, with outcomes tracked, rather than banned across the board on a general assumption about productivity.

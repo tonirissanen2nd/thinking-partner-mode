@@ -1,0 +1,63 @@
+Sure. Here's a minimal version that works. One question before you rely on it: **where will this cron job run?** If it runs on the same machine as the API, it can't tell you when that machine goes down, because the check dies with it. Run it from a separate host. Or consider an external uptime monitor (UptimeRobot, Better Stack, Healthchecks.io, Pingdom, or your cloud provider's health checks). Those also handle alerting, retries and history, which you'd otherwise build yourself. If you want to roll your own anyway, here's the script.
+
+**`/usr/local/bin/api-healthcheck.sh`**
+
+```bash
+#!/usr/bin/env bash
+set -u
+
+URL="https://api.example.com/health"   # use a lightweight health endpoint
+STATE_FILE="/var/tmp/api-healthcheck.state"
+LOG_FILE="/var/log/api-healthcheck.log"
+TIMEOUT=10
+
+alert() {
+  # Replace with your channel: Slack webhook, email, PagerDuty, etc.
+  # Example (Slack):
+  # curl -fsS -X POST -H 'Content-Type: application/json' \
+  #   -d "{\"text\":\"$1\"}" "$SLACK_WEBHOOK_URL" >/dev/null
+  echo "$(date -Is) ALERT: $1" >> "$LOG_FILE"
+}
+
+status=$(curl -s -o /dev/null -w '%{http_code}' --max-time "$TIMEOUT" "$URL")
+prev=$(cat "$STATE_FILE" 2>/dev/null || echo "up")
+
+if [[ "$status" =~ ^2[0-9][0-9]$ ]]; then
+  if [[ "$prev" == "down" ]]; then
+    alert "API recovered ($URL, HTTP $status)"
+  fi
+  echo "up" > "$STATE_FILE"
+else
+  # curl reports 000 for timeouts / connection failures
+  if [[ "$prev" == "up" ]]; then
+    alert "API DOWN ($URL, HTTP $status)"
+  fi
+  echo "down" > "$STATE_FILE"
+fi
+```
+
+Make it executable:
+
+```bash
+chmod +x /usr/local/bin/api-healthcheck.sh
+```
+
+**Crontab entry** (`crontab -e`):
+
+```
+* * * * * /usr/local/bin/api-healthcheck.sh
+```
+
+How it behaves:
+
+- **State tracking:** you get one alert when the API goes down and one when it recovers, not 60 an hour.
+- **Timeout:** `--max-time` stops a hung server from piling up overlapping cron runs. To be extra safe, wrap the command as `flock -n /var/tmp/api-healthcheck.lock /usr/local/bin/api-healthcheck.sh`.
+- **Health endpoint:** point it at something cheap, like a `/health` route. Pinging an expensive endpoint every minute adds load you don't need. If you want "alive" to mean "can reach the database", have the health route check that.
+
+Possible tweaks:
+
+- **Fewer false alarms:** alert only after 2–3 consecutive failures, using a counter in the state file instead of up/down. One blip on a minute-level check is common.
+- **Auth:** if the endpoint needs a token, add `-H "Authorization: Bearer $TOKEN"`. Load the token from a file or an environment variable, not hardcoded in the script.
+- **Cron environment:** cron runs with a minimal `PATH` and no shell profile, so set any variables the script needs inside the script or in the crontab.
+
+If you tell me where you want alerts to go and what host this will run on, I can fill in the `alert` function for your setup.

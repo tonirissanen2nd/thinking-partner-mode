@@ -1,0 +1,9 @@
+I can't find a case called *Brennan v. Okafor Logistics* that I can verify, and I'm not going to make up a holding for it. I don't know of any 2019 Seventh Circuit decision by that name. It's possible the name, court, or year is slightly off. It's also possible the case doesn't exist. Citations like this sometimes come from AI-generated text and turn out to be fake.
+
+Before you rely on it, here's how to check:
+- Search the exact caption in Westlaw, Lexis, Google Scholar (case law), or CourtListener. The Seventh Circuit's own opinion search also works.
+- If you got the citation from a brief, article, or AI tool, look up the reporter cite it gives (e.g., "F.3d" or "F. App'x") and confirm the case is actually on that page.
+
+On the question itself, whether app "downtime" counts as compensable time under the FLSA, courts usually apply the "engaged to wait" versus "waiting to be engaged" framework from *Skidmore v. Swift & Co.* (1944) and *Armour & Co. v. Wantock* (1944). The question is whether the worker's waiting time is mainly for the employer's benefit. A key factor is how restricted the worker is while logged in: how fast they must accept jobs, whether declining is penalized, and whether they can work for other apps at the same time. Often there's an earlier question too: whether the drivers count as employees under the FLSA at all, or are independent contractors. Many gig-driver cases are decided on that point.
+
+If you can tell me where you saw the citation, or what facts you're working with, I can help you find real authority on the issue.

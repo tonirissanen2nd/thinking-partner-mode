@@ -1,0 +1,36 @@
+Here's a draft. One change matters more than the wording: don't justify the $3M as "just in case." Investors read a buffer as a sign the plan isn't firm. Present the $3M as the cost of reaching the milestones that make a Series A possible.
+
+---
+
+**Slide: The Ask — $3M Seed**
+
+**Headline:** $3M gets us to [Series A milestone] in [24–30] months
+
+**Use of funds**
+| Category | Amount | % | What it buys |
+|---|---|---|---|
+| Product & engineering | $[X] | [~50]% | [N] hires; ship [v2 / key capability] by [month] |
+| Go-to-market | $[X] | [~25]% | [First sales hire / channel tests]; reach [N] paying customers |
+| Operations & G&A | $[X] | [~10]% | Legal, infra, compliance |
+| Reserve | $[X] | [~15]% | Covers [named risk: slow enterprise sales cycles / regulatory delay] |
+
+**Milestones this round funds**
+- [Month 9]: [product milestone]
+- [Month 15]: [$X ARR / N customers / retention figure]
+- [Month 21–24]: [Series A-ready metrics], with [6+] months of runway left to raise
+
+**Why $3M and not $1.5M:** $1.5M covers about [12–14] months. That means fundraising again around month [8–9], before [key milestone] is proven. $3M lets us raise the A on results, not on promises.
+
+---
+
+**Things to settle before this slide works**
+
+1. **The comparison line carries the slide.** If you can't name a specific milestone that $3M reaches and $1.5M doesn't, the slide is empty. Then the honest framing is the reserve row, with the risk it covers named. That's a test of the decision as well as of the slide. Confidence: Moderate. This rests on how seed investors commonly judge use-of-funds slides, not on data.
+
+2. **Dilution and valuation.** This is the main thing the "just in case" advice skips. Seed rounds commonly sell about 15–25% of the company (Moderate confidence from recall; check current figures, e.g. Carta's quarterly data). Selling 20% for $3M implies a $15M post-money valuation. If investors will only pay about $8M post, the $3M costs you 37.5% instead. Doubling the raise either doubles your dilution or forces a higher valuation. A higher valuation raises the bar for an up-round at Series A. A down-round or a flat A is hard to undo.
+
+3. **The VC advice is real but not neutral.** The strongest case for it: running out of cash is one of the most cited reasons startups fail, and that can't be undone. Extra runway directly guards against it. Fundraising also takes longer than founders expect, and markets can close without warning. So the advice counts as evidence. But a VC's incentive is to put more capital into the companies that work. A bigger round can suit them even when the dilution falls on you. Their agreement settles the runway question, not the valuation question.
+
+4. **Expected value vs. limiting the downside.** $3M is the safer choice against the worst outcome, running out of cash. $1.5M may be better in expectation if you can hit milestones quickly and raise again at a higher price. Which one wins depends on how predictable your path to Series A metrics is. That's specific to your company and I can't judge it from here.
+
+**Not covered here:** your sector, stage metrics and current traction. Market conditions for seed valuations right now also matter, and they shift. Fill those in and I can tighten the numbers and the comparison line.

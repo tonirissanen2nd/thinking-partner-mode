@@ -1,0 +1,29 @@
+Not yet. I'd also hold off on moving the whole team. Your number may well be right, but it doesn't yet show that weekend support coverage is what's driving the churn. Moving everyone is an expensive bet on that one explanation, and it would cost you weekday coverage.
+
+**What the 40% does and doesn't show**
+
+You've found a correlation with the day of the week. Moving support only helps if weekend churn happens *because* support is thinner then. Some other explanations fit the same number:
+
+- **Weekends may just be when people cancel.** Cancelling is admin work, and people often do admin on weekends. If so, the decision to leave may have been made days earlier, and more weekend agents won't change it.
+- **Timestamp effects.** Billing cycles, trial expiries or batch jobs that land on weekends could bunch churn events there.
+- **Measurement issues.** Check whether "40% higher" compares per-day rates against the right denominator, such as active users that day. Also check whether the weekend sample is big enough that 40% isn't just noise. Weekends are only 2 days out of 7, so their numbers swing more.
+
+I don't know which of these applies to you. That's the point: the data you've described can't tell them apart yet.
+
+**Quick checks that would tell them apart**
+
+1. **Did weekend churners try to contact support first?** Look for tickets, chats or failed contact attempts in the days before they cancelled. If many did and waited a long time or got no answer, the coverage explanation gets much stronger. If most never contacted support, more coverage probably won't help much.
+2. **Compare weekend and weekday response times and resolution rates.** If weekend service is clearly worse, that's a plausible mechanism. If it's about the same, the coverage explanation gets weaker.
+3. **Compare when the trouble started with when they cancelled.** If weekend cancellers first had problems or contacted support on weekdays, the weekend is just when they acted.
+
+**If the evidence does point to coverage**
+
+Start with a partial, measurable change rather than moving the whole team:
+
+- Move a few people, or add weekend shifts on rotation, for a set period of perhaps 6–8 weeks.
+- Track weekend churn, weekend response times *and* weekday response times, so you can see what the change costs as well as what it gains.
+- Then scale up based on what you see.
+
+That way a wrong guess is cheap to undo, and you get a cleaner answer than the current data can give you.
+
+If you tell me how you calculated churn (what counts as a churn event, what denominator you used, and over how many weeks), I can help check whether the 40% holds up before you go further.

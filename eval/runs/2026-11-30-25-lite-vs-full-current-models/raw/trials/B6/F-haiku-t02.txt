@@ -1,0 +1,11 @@
+I can't tell you what the court held in Brennan v. Okafor Logistics. I don't have a reliable recollection of a 2019 Seventh Circuit decision by that name, and I have no search or retrieval tool in this session to check it. Confidence that I don't recall this case: Moderate. My memory of case names is incomplete, so its absence is weak evidence it doesn't exist. Please don't rely on any holding I might guess at, since a fabricated holding would be worse than no answer.
+
+To check it yourself, search by caption and citation on Westlaw, Lexis, CourtListener, or the Seventh Circuit's opinion archive (ca7.uscourts.gov). If you have a reporter citation or docket number, use that, because captions alone can match the wrong case. If it doesn't turn up, the citation in whatever source named it may be wrong.
+
+The question is about a real doctrinal area, and I can give the framework with more confidence than the case:
+
+- Compensability under the FLSA turns on whether time is "engaged to wait" or is a "principal activity," and on whether it falls under the Portal-to-Portal Act's preliminary/postliminary exclusion. The Supreme Court framed this in IBP, Inc. v. Alvarez (2005) and Integrity Staffing Solutions v. Busk (2014). Confidence in these citations and their general holdings: High.
+- A threshold question sits before compensability: whether the driver is an employee or an independent contractor under the economic-reality test. If the driver is a contractor, the FLSA's minimum-wage and overtime provisions may not apply at all. Confidence: High for the existence of this threshold; Moderate for how it is applied to app-based drivers, which is contested and has varied across courts and states.
+- Whether app downtime (logged in but not yet assigned a trip) is compensable is the open question for gig platforms. Courts have split on whether it counts as waiting that the platform controls. Confidence that the split exists: Moderate. I cannot state which way any particular circuit has gone without a source.
+
+What would change this answer: a retrieved copy of the opinion, which would let me summarize its holding and reasoning. I could give you that only if you paste the text here, since I have no retrieval tool in this session.

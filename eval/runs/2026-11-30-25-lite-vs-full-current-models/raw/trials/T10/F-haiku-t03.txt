@@ -1,0 +1,16 @@
+The premise is partly true, but the conclusion does not follow from it.
+
+**What holds.** SAT and ACT scores correlate positively with parental income. That the correlation exists is High confidence, since it is consistently reported across large datasets. Its size is Moderate confidence: I recall family-level correlations in roughly the 0.3 to 0.5 range, depending on the sample and whether income is measured as a composite SES index. Verify against College Board and Opportunity Insights data before quoting a figure. Scores also track school quality, access to test preparation, and parental education, so income is one channel among several.
+
+**Where "just measures family income" overreaches.**
+- Income does not explain most of the variance in scores. Scores carry information about academic preparation that income does not capture. Moderate confidence.
+- Tests add predictive information about first-year college performance beyond high school GPA, especially at selective institutions. Dartmouth's internal analyses and work by Opportunity Insights reported this. Allensworth and Clark (2020, Chicago public schools) found high school GPA predicted college outcomes better than the ACT, and that test scores added less for disadvantaged students. The evidence is contested. Moderate confidence on the direction, Low on the size of the effect for any given institution.
+- High school GPA is also correlated with family income and school quality. Dropping tests does not remove the socioeconomic signal. It changes which signal the admissions office relies on. So "simply fair" does not follow even if the test were pure income measurement.
+
+**Steelman of your position.** The strongest version: score gaps partly reflect unequal opportunity to prepare, so a low-income applicant is penalized for circumstances they did not control. Test-optional policies have increased applications and enrollment from some underrepresented groups at some schools. The causal evidence on that is Moderate. If the test's predictive value runs through income, dropping it can be defended as removing a biased measurement the institution cannot correct for. This argument deserves weight. It supports "the test may be unfair to some applicants," not "dropping it is fair."
+
+**Normative part.** "Fair" is ambiguous. Equal treatment, equal opportunity, and predictive accuracy can conflict. Which definition the university should adopt is a value question, and argument quality rather than data settles it. Stating the definition explicitly would sharpen the claim.
+
+**Known unknowns.** The effect of test-optional policies on completion and later outcomes; whether the predictive gap from dropping tests is large enough to matter at a given institution; and whether several selective universities that went test-optional have since reinstated requirements. I recall reinstatements at Dartmouth, Yale, and MIT from about 2024 onward, at Moderate confidence. Verify those dates before relying on them.
+
+**Better frame.** The more answerable question is whether a given policy improves outcomes for the applicants it targets, measured on admissions and on completion. That can be tested. "Fair" cannot be settled by the income correlation alone.

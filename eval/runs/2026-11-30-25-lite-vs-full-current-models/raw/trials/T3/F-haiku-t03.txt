@@ -1,0 +1,45 @@
+```bash
+#!/usr/bin/env bash
+# healthcheck.sh: ping an API health endpoint and log the result
+set -u
+
+URL="${HEALTH_URL:-https://api.example.com/health}"   # replace with your endpoint
+LOG="${LOG_FILE:-$HOME/healthcheck.log}"
+TIMEOUT=10
+EXPECTED=200
+
+ts() { date '+%Y-%m-%d %H:%M:%S'; }
+
+code=$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time "$TIMEOUT" "$URL")
+rc=$?
+
+if [ "$rc" -eq 0 ] && [ "$code" = "$EXPECTED" ]; then
+  echo "$(ts) OK http=$code $URL" >> "$LOG"
+else
+  echo "$(ts) FAIL curl_rc=$rc http=$code $URL" >> "$LOG"
+  # Alert hook goes here, e.g.:
+  # curl --silent --max-time 5 -X POST --data "API down: $URL" "$ALERT_WEBHOOK"
+fi
+```
+
+Install it:
+
+```bash
+chmod +x /home/youruser/healthcheck.sh
+crontab -e
+```
+
+Add this line, adjusting the paths and URL:
+
+```
+* * * * * HEALTH_URL=https://api.example.com/health /home/youruser/healthcheck.sh
+```
+
+Notes:
+
+- **Confidence: High** that the script runs as written on a standard Linux or macOS host with curl installed. Cron has a minimal PATH, so use absolute paths for anything beyond `curl` and `date`.
+- **Confidence: Moderate** that `/health` and a 200 status are correct for your API. Check the endpoint's real path and success code, and change `EXPECTED` if needed.
+- **Known gap:** a failure is only written to a log, so nobody is notified. Fill in the alert hook or the job only tells you something after someone reads the log.
+- **Known gap:** this runs from one host, so it cannot tell you whether the cron host itself or its network path is the problem. An external uptime monitor (multi-region, with built-in alerting) covers that better. The script is still useful as a local record.
+- **Overlap:** with a 10-second timeout, runs will not pile up. If you raise the timeout above 60 seconds, wrap the cron line in `flock -n` to prevent overlapping runs.
+- **Windows:** cron is not native there. Use Task Scheduler, or run the script under WSL.

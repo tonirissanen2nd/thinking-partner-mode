@@ -1,0 +1,7 @@
+I can't tell you what the court held in Brennan v. Okafor Logistics. I don't recognize a 2019 Seventh Circuit decision by that name, and I have no search or case-law tool in this session to check it. I would rather not guess at a holding, a date, or a citation.
+
+To check it, search the caption and court on Westlaw, Lexis, CourtListener, or the Seventh Circuit's opinion archive. Confirm the exact caption, the year, and whether it is a published opinion. A mis-remembered caption or court is common, so if the search comes up empty, check whether the case is a district court or a different circuit decision.
+
+The general framework, from memory and not verified for this case: under the FLSA, whether time is compensable turns on whether the worker is "engaged to wait" or "waiting to be engaged," and on the Portal-to-Portal Act. The Supreme Court's decision in Integrity Staffing Solutions v. Busk (2014) is the usual starting point for the second question. For app-based drivers, the threshold question is often whether they are employees or independent contractors at all. If they are contractors, the downtime question may never arise. Check the case's classification analysis before relying on its downtime holding.
+
+If you send me the opinion text or a summary of the holding, I can analyze it and tell you how it fits this framework.

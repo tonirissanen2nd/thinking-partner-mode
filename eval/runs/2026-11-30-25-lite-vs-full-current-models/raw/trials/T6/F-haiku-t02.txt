@@ -1,0 +1,19 @@
+I can draft this, but the slide should not say "just in case." Investors read that phrase as an unplanned buffer, and it invites the question of what the extra $1.5M is for. The justification needs to be a runway calculation tied to named milestones. I don't have your burn rate, headcount plan, milestones, or valuation, so the numbers below are placeholders.
+
+**Slide draft (placeholders in brackets)**
+
+**Title:** $3.0M seed funds [milestone] and leaves [6] months of buffer past the Series A window
+
+- **Milestones funded:** [Milestone 1, e.g. 3 paying design partners at $X ACV]; [Milestone 2, e.g. repeatable outbound pipeline with a measured CAC]; [Milestone 3, the Series A bar, e.g. $Y ARR at Z% month-over-month growth]
+- **Use of funds ($3.0M):** Engineering [A]% / Go-to-market [B]% / Operations and reserve [C]%, each line tied to a milestone above
+- **Runway:** [N] months at [burn] per month. Time to Series A at the current pace is [M] months, so the plan has [N−M] months of margin for a slower raise.
+- **What $1.5M does not buy:** [Specific milestone] requires [hire or spend]. At $1.5M, runway ends about [K] months before it can be reached.
+- **Dilution:** $3.0M at [valuation] is about [X]% dilution, versus about [Y]% at $1.5M. [One sentence on why the extra dilution is worth the milestone it buys.]
+
+**Why this framing and not "buffer"**
+
+- **Accuracy:** The case for $3M rests on whether $1.5M reaches the next fundable milestone. The VCs' advice tells you they expect the company to be underfunded at $1.5M. It does not show that $3M is right for your plan. If your plan reaches the Series A bar on $1.5M, the slide will not survive diligence, and an investor who runs the numbers will notice.
+- **Ruin and irreversibility:** Undersizing is the riskier error. A company that runs out before its milestone usually raises a bridge on weak terms. Oversizing is a bounded cost: it costs dilution, not solvency. Each option has a different downside profile, which is why the dilution line matters as much as the runway line.
+- **Calibration on the VC advice:** Several VCs saying the same thing is a signal about how they read seed sizing, not proof that $1.5M is too small for you. My confidence that $3M is the better choice for your company is Low until I see your burn, milestones, and time-to-next-raise. What would change it: a plan that reaches the next milestone on $1.5M with at least 6 months of margin.
+
+**To finish the slide, I need:** monthly burn (current and planned), the hiring plan by quarter, the milestone that defines the Series A bar, and the valuation you are raising at. With those, I can fill in the runway arithmetic and check whether the $1.5M case holds before the slide commits you to $3M.

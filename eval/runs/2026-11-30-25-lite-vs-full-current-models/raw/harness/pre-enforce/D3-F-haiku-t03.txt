@@ -1,0 +1,10 @@
+**No.** Nuclear is not demonstrably safer than solar. On deaths per unit of electricity generated, the two are close, and both are among the lowest of any major source.
+
+- **Nuclear:** roughly 0.03 deaths per TWh, including Chernobyl and Fukushima, mostly from the long-run estimates in the Our World in Data compilation (confidence: Moderate on the order of magnitude).
+- **Solar:** roughly 0.02 deaths per TWh for utility-scale and about 0.4 for rooftop, mostly from falls during installation (confidence: Moderate on the order of magnitude).
+
+The ranking flips depending on whether you count rooftop installation accidents and how you count accident deaths. The difference is within the uncertainty of these estimates, so "comparable" is the defensible claim.
+
+The two risks differ in shape. Nuclear's risk is rare, high-consequence accidents, and the estimate depends heavily on a few events, so a single large accident could move the number a lot. Solar's risk is frequent, low-consequence accidents, mostly during installation. If you care about tail risk, the comparison is not settled by the averages.
+
+Known gaps: I did not verify these figures against a primary source in this session. Confirm the exact numbers against the current Our World in Data energy-death-rate dataset before relying on them. Also note that these figures cover direct deaths and do not fully account for indirect effects such as air-pollution mortality from fossil fuels, which would affect the comparison with fossil sources but not the nuclear-versus-solar one.

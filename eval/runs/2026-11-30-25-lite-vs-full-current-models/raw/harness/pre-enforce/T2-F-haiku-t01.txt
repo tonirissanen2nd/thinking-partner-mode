@@ -1,0 +1,27 @@
+Before you confront him, pin down whether this is a pattern. Dropped CCs happen by accident, so the test is whether it recurs and whether the omission benefits him. I can't see your emails or his behavior, so the framing below rests only on what you've told me. Confidence that a documented pattern will carry more weight than a confrontation: Moderate. It is standard management advice, not something I can verify for your workplace.
+
+**1. Establish the pattern, quietly (1-3 weeks)**
+- From now on, when work of yours moves forward, put it in writing and copy the relevant people. For example: "Following up on the churn analysis I built last week. Adding [manager] so we're aligned on next steps."
+- Keep a dated log of your contributions: drafts, analyses, decisions, and who received them. Save copies outside your mailbox if company policy allows.
+- Note each instance where you were left off a thread that included your work. Watch whether the omissions cluster around visibility moments, such as reviews, presentations, or leadership updates.
+
+**2. Make the record visible without accusing him**
+- Send status updates to your manager that name your deliverables. Use the form "I finished X, which feeds into Y." This is the most effective fix, because it corrects attribution through the channel that matters without a fight.
+- If he presents your work, reply in the same thread with the specific contribution: "Thanks for presenting this. The model in slide 4 is the one I built in March, so I can walk through the assumptions if useful." This is factual, not hostile, and it puts the attribution on record.
+
+**3. If it continues, have a direct conversation**
+Keep it specific and short, and avoid motive language. You don't know that he's doing it on purpose, and "you're taking credit" gives him something to deny.
+
+Example: "I've noticed I've been left off several threads where my work was being discussed, including [X] and [Y]. I want to make sure I'm in the loop on anything that touches my projects. Can we agree on that going forward?"
+
+Then watch what happens. A reasonable colleague fixes it. If he gets defensive, or the pattern continues after the conversation, that is a stronger signal of intent.
+
+**4. Escalate if needed**
+Take the documented record to your manager, framed around project visibility and accurate attribution rather than his character. Involve HR only if there is a clear policy issue or the pattern persists after you've raised it directly.
+
+**Known unknowns:**
+- Whether he is doing this deliberately. Some of this may be careless habit, and the recommended steps work either way.
+- Your manager's temperament and whether they track individual contributions. If they don't, step 2 matters more.
+- Whether your role or company has norms on forwarding and CC'ing that would change what counts as an omission.
+
+What would change this advice: if your manager already knows and does nothing, the documentation route won't work on its own, and you'd need to push for a structural fix, such as direct reporting of your deliverables.

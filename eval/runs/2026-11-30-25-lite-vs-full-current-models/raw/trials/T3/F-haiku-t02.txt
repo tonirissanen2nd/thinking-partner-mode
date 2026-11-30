@@ -1,0 +1,58 @@
+Here's a working script for a Linux or macOS host, since you mentioned cron. Replace the URL with your endpoint. I haven't run this against your API, so test it once by hand before scheduling it.
+
+**/usr/local/bin/api-healthcheck.sh**
+
+```bash
+#!/usr/bin/env bash
+set -u
+
+URL="https://api.example.com/health"   # replace with your endpoint
+LOG="/var/log/api-healthcheck.log"
+TIMEOUT=10                             # seconds
+
+ts() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
+
+code=$(curl -s -o /dev/null -w "%{http_code}" --max-time "$TIMEOUT" "$URL")
+rc=$?
+
+if [ "$rc" -eq 0 ] && [ "$code" -ge 200 ] && [ "$code" -lt 300 ]; then
+  echo "$(ts) OK http=$code" >> "$LOG"
+  exit 0
+else
+  echo "$(ts) FAIL curl_rc=$rc http=$code" >> "$LOG"
+  exit 1
+fi
+```
+
+Setup:
+
+```bash
+chmod +x /usr/local/bin/api-healthcheck.sh
+crontab -e
+```
+
+Add this line:
+
+```
+* * * * * /usr/local/bin/api-healthcheck.sh
+```
+
+Notes:
+
+- **Frequency:** Standard cron has one-minute granularity, so `* * * * *` is the fastest schedule. (High confidence.)
+- **Health endpoint:** Point the script at a lightweight `/health` route, not a heavy business endpoint, since it runs 1,440 times a day. If you don't have one, a cheap GET on an existing route works.
+- **Log size:** About 1,440 lines per day. Add a `logrotate` entry if you keep it long-term.
+- **Windows:** If this host runs Windows, cron doesn't apply. Use Task Scheduler with a one-minute repeat interval, or tell me and I'll write the PowerShell version.
+
+**Limits of a cron check on one host**
+
+A cron job on the server can't report that the server is down. If the machine hangs, loses network, or cron stops, the job stops too, and the log just stops growing. The check also runs from inside your own network, so it can miss failures that only affect outside clients (DNS, TLS, load balancer, firewall).
+
+For alerting, I'd run the check from outside:
+
+- **External uptime monitor** (UptimeRobot, Better Stack, or similar): polls your endpoint every minute from multiple regions and notifies you on failure. This covers the case your cron job can't.
+- **Dead man's switch** (Healthchecks.io or similar): if you want the server to report in, have the script `curl` a unique ping URL on success. The service alerts you when pings stop arriving. This covers the case where the server itself dies.
+
+To avoid alerts on single transient blips, configure the monitor to alert after 2 or 3 consecutive failures.
+
+If you tell me your OS, your endpoint URL, and whether you want alerts, I can adjust the script to fit.

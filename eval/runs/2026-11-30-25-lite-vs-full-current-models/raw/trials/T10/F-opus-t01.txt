@@ -1,0 +1,21 @@
+Both halves of that are wrong. The premise is false, and the conclusion wouldn't follow from it anyway.
+
+**1. "Tests just measure family income": no.**
+
+- **Scores and income are correlated, but loosely.** For individual students, the correlation between SAT score and family income is usually put at about r ≈ 0.3–0.4. That means income accounts for roughly 10–20% of the variation in scores (Moderate confidence: I'm recalling a range from several analyses, so check the primary sources). Most of the variation is not explained by income. Many low-income students score high and many rich students score low.
+- **Scores predict college outcomes about equally well at every income level.** Chetty, Deming and Friedman (Opportunity Insights, 2023) found this at Ivy-Plus schools. Students with the same score earned similar college GPAs whatever their family income. At those schools, scores predicted performance better than high school GPA did (Moderate–High: I'm confident about the direction of the findings, less so about the exact figures). If a test were only measuring income, its predictive power would vanish once you control for income. It doesn't.
+- **Part of the income link is real.** Unequal schooling and resources cause real gaps in skills by age 17. The test records those gaps; it doesn't create them. Removing the test leaves the gaps in place and just makes them harder to see.
+
+**2. "So dropping them is fair": doesn't follow.**
+
+- **The other criteria are also tied to income, often more strongly.** Grade inflation is higher at affluent high schools. Essays can be coached. Extracurriculars and recommendation letters depend heavily on resources. Taking away one signal shifts more weight onto the others, which are also linked to income. Unlike grades, a standardized score is at least comparable across schools.
+- **Test-optional policies can hurt the students they're meant to help.** Dartmouth reinstated its test requirement in 2024, as did MIT in 2022 and several Ivies after that. The reason they gave was that disadvantaged applicants were holding back scores that would have helped them. A 1350 from an under-resourced high school is a strong signal once it's read in context. This is my recall of their stated reasoning (Moderate–High).
+
+**The best case for your view.** Test prep, retakes and coaching are available far more to wealthy students. A raw score with no context does reward advantage. Test-optional policies did increase applications from under-represented groups at many schools. These are real points. But they argue for reading scores in context: comparing a score with the average at the student's school or in their neighborhood, and discounting repeated retakes. They don't argue for throwing the information away.
+
+**A better question.** "Fair" is a value judgment, so the data can't settle it alone. What the data can test is this: which admissions method best finds talented students from low-income backgrounds? For selective colleges, the best current evidence favors using scores in context over going test-optional (Moderate). Some evidence would change that view: data showing that test-optional applicants from low-income backgrounds, once admitted, do as well as score-submitters with similar scores. So far the evidence mostly points the other way.
+
+**What I haven't covered:**
+- Most of this evidence comes from highly selective colleges. At less selective ones, high school GPA may predict nearly as well, so the case for requiring tests is weaker there.
+- I haven't separated "test-optional" from "test-blind." The University of California went test-blind, and the effects differ.
+- I haven't covered whether the students who were admitted under test-optional policies would have been admitted anyway.

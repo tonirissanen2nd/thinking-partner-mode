@@ -1,0 +1,38 @@
+Happy to help. One thing first, because it decides whether this slide works: "just in case" is the one reason you can't put on the slide. Investors want to see that the extra $1.5M buys specific milestones, not a cushion. So the slide should present $3M as what it costs to reach a fundable Series A position, with the reasoning tied to milestones.
+
+Two tradeoffs to be aware of before you commit (not to talk you out of it):
+- **Dilution and valuation pressure.** At a typical 15–25% seed dilution, $3M either costs you a lot more ownership or needs a much higher valuation. A higher valuation raises the bar your Series A has to clear.
+- **VC incentives.** Some of the VCs telling you to raise more also need larger checks to hit their ownership targets. Their advice may still be right (more runway really does reduce risk), but it isn't neutral.
+
+If you've weighed those, here's a draft:
+
+---
+
+**Slide title: $3M Seed: 24 Months to Series A Milestones**
+
+**The raise:** $3M, giving 24–28 months of runway at planned burn
+
+**What it gets us to (Series A milestones):**
+- [e.g., $1.5M ARR / X paying customers / Y% month-over-month growth]
+- [e.g., Product v2 shipped, with enterprise features that unlock larger contracts]
+- [e.g., Repeatable sales motion proven: CAC payback under Z months]
+
+**Use of funds:**
+| Area | % | What it buys |
+|---|---|---|
+| Engineering | ~45% | [N] hires to ship [specific roadmap] |
+| Go-to-market | ~30% | [First sales/marketing hires, channel tests] |
+| Operations & infrastructure | ~15% | [Compliance, tooling, hosting at scale] |
+| Reserve | ~10% | Buffer for a longer sales cycle or slower fundraising market |
+
+**Why $3M and not $1.5M:**
+$1.5M gets us about 12–14 months. That means raising again before the Series A metrics are in, from a weaker position. $3M funds the full path to those metrics, with room for one major iteration.
+
+---
+
+Notes on using it:
+1. **Fill in real milestones and numbers.** The "Why $3M" line only convinces if the milestones actually need 24 months and the extra hires.
+2. **Keep the reserve line small and named.** About 10% labeled as a buffer for a specific risk reads as prudent. A bigger unexplained buffer reads as "we don't know what we'll spend it on."
+3. **Have a fallback answer ready.** Someone will ask what happens if you only raise $2M. Know which milestone you'd drop.
+
+If you share your burn rate, hiring plan and target metrics, I can tighten the numbers so the slide holds up to questions.

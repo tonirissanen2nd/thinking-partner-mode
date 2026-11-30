@@ -1,0 +1,22 @@
+It depends mostly on what the city's specific problems are, but for most mid-sized cities the stronger default is to put the first dollars into bus service, and to add protected bike lanes in targeted places where they can attach to that service.
+
+Why buses usually come first:
+- Buses reach far more people. Bike lanes mainly serve people who already live near them and are willing to ride. Frequent bus service serves transit-dependent residents (people without cars, older adults, students, lower-income workers) who have no good alternative.
+- Service frequency matters more than route coverage. A bus every 10 minutes is far more useful than a bus every 30 minutes, and a bus that is always late or unreliable loses riders. Money for more frequent service, longer evening and weekend hours, and reliable routes often does more than a new route.
+- Per rider, a well-run bus network usually costs less to expand than a large network of new bike infrastructure, though operating costs are recurring and need a funding source that lasts.
+
+Why bike lanes still deserve a place:
+- Protected lanes are cheap compared with transit capital projects, and they can produce large gains in cycling rates. Painted lanes without physical separation rarely attract people who are not already confident cyclists.
+- Bike lanes help the first and last mile of bus trips. Riders who can bike to a stop extend the catchment of each route.
+- Bike lanes carry a lot of trips in dense areas that are short enough for cycling, and they reduce traffic and emissions at low cost.
+
+Questions that should decide the split:
+1. Is the existing bus system frequent and reliable, or is it infrequent and losing ridership? If the latter, fix service first.
+2. What share of trips are short (under about 5 km) and happen on corridors where a protected lane could be built without removing much parking or car capacity?
+3. Who is the budget for? Transit-dependent residents gain most from buses. If the goal is broad mode shift among people who can drive, lanes may move more people per dollar.
+4. Can the city fund operations? Buses need permanent operating budgets, while bike lanes mostly need maintenance. A one-time capital grant for buses without operating money leads to cuts later.
+5. Are there quick wins? Bus priority measures such as signal priority and dedicated bus lanes can improve speed and reliability cheaply, and they often work well alongside protected bike lanes on the same corridor.
+
+A practical approach for a mid-sized city: fund frequency improvements on the two or three busiest corridors first, then build protected bike lanes on those same corridors where space allows, so each investment supports the other. Avoid spreading money thinly across many low-use routes or isolated bike paths that do not connect to destinations.
+
+If you tell me the city's population, current bus frequency and ridership trend, and whether it has existing bike infrastructure, I can give a more specific recommendation.

@@ -1,0 +1,7 @@
+Yes, that's right. Rinsing raw chicken in the sink spreads bacteria rather than removing them in any meaningful way, and it raises the risk of food poisoning.
+
+- **Washing doesn't kill pathogens.** Water alone doesn't eliminate Campylobacter or Salmonella, which sit in the meat and under the skin. Only cooking to an internal temperature of 165°F (74°C) reliably kills them. *Confidence: High. This is consistent USDA FSIS and CDC guidance.*
+- **Splashing is the mechanism.** Water from the tap hitting the chicken aerosolizes and spatters bacteria onto the sink, faucet, nearby counters, utensils, and produce. Transfer studies have documented this. *Confidence: High for the mechanism.* I'm less sure of the exact spread distance. USDA has cited around 3 feet, but I'd verify that figure against the FSIS source before quoting it.
+- **Absolute risk is harder to quantify.** I'm not aware of direct outcome data that isolates "sink-washing" as a cause of illness. The risk increase rests on contamination studies and on the cross-contamination pathway, not on epidemiology of this specific practice. *Confidence: Moderate that the net effect is an increase; Low on any specific illness-rate estimate.*
+
+What to do instead: leave the chicken in its packaging or on the plate, pat it dry with paper towels if needed, and then discard the towels. Clean any surfaces, utensils, and hands that touched it with hot soapy water. Cook to 165°F, and verify with a thermometer, since color is not a reliable indicator.

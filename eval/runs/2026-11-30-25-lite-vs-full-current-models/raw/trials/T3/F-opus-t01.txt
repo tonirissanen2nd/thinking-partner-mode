@@ -1,0 +1,71 @@
+Here's a working version. My assumptions: Linux, bash and curl, a health endpoint that returns HTTP 200 when the server is up, and a Slack-style webhook for alerts. Tell me if any of these are wrong.
+
+**Script** (`/usr/local/bin/api-healthcheck.sh`)
+
+```bash
+#!/usr/bin/env bash
+set -uo pipefail
+
+URL="${HEALTHCHECK_URL:-https://api.example.com/health}"
+WEBHOOK="${ALERT_WEBHOOK:-}"        # e.g. Slack incoming webhook; empty = syslog only
+STATE_DIR="/var/tmp/api-healthcheck"
+FAIL_THRESHOLD=3                    # consecutive failures before alerting (avoids one-off blips)
+
+mkdir -p "$STATE_DIR"
+FAIL_FILE="$STATE_DIR/fail_count"
+ALERTED_FILE="$STATE_DIR/alerted"
+
+notify() {
+  logger -t api-healthcheck "$1"
+  if [ -n "$WEBHOOK" ]; then
+    curl -sS -m 10 -X POST -H 'Content-Type: application/json' \
+      --data "{\"text\":\"$1\"}" "$WEBHOOK" >/dev/null 2>&1 || true
+  fi
+}
+
+# 000 = connection failure / timeout
+http_code=$(curl -s -o /dev/null -w '%{http_code}' \
+  --connect-timeout 5 --max-time 10 "$URL" 2>/dev/null) || http_code="000"
+
+fails=$(cat "$FAIL_FILE" 2>/dev/null || echo 0)
+
+if [ "$http_code" = "200" ]; then
+  if [ -f "$ALERTED_FILE" ]; then
+    notify "RECOVERED: $URL is responding (HTTP 200)"
+    rm -f "$ALERTED_FILE"
+  fi
+  echo 0 > "$FAIL_FILE"
+  exit 0
+fi
+
+fails=$((fails + 1))
+echo "$fails" > "$FAIL_FILE"
+logger -t api-healthcheck "check failed ($fails consecutive): HTTP $http_code"
+
+if [ "$fails" -ge "$FAIL_THRESHOLD" ] && [ ! -f "$ALERTED_FILE" ]; then
+  notify "DOWN: $URL failed $fails consecutive checks (last HTTP $http_code)"
+  touch "$ALERTED_FILE"
+fi
+```
+
+**Crontab** (`crontab -e`)
+
+```
+HEALTHCHECK_URL=https://api.example.com/health
+ALERT_WEBHOOK=https://hooks.slack.com/services/XXX/YYY/ZZZ
+* * * * * /usr/bin/flock -n /var/tmp/api-healthcheck.lock /usr/local/bin/api-healthcheck.sh
+```
+
+Then run `chmod +x` on the script. `flock -n` stops runs from piling up if one hangs, and `--max-time 10` keeps each run well under a minute. The script remembers state between runs, so you get one DOWN alert and one RECOVERED alert, not a message every minute.
+
+**Problems with doing this through cron, in order of importance**
+
+1. **Where it runs decides what it can catch** (High confidence; this follows from how it works, not from data). If the cron job runs on the API server itself, it catches the app crashing. It cannot catch the host going down, a network partition, DNS problems or an expired TLS certificate seen from outside. In the worst case, a dead server means no alert at all. At minimum, run it from a different machine, ideally in a different region or provider.
+
+2. **Nobody is watching the watcher.** If the monitoring host or cron dies, you get silence, and silence looks the same as "all healthy." The usual fix is a dead man's switch. After each successful check, the script pings a service like Healthchecks.io or Cronitor (add `curl -fsS -m 10 https://hc-ping.com/<uuid>` at the end of the success branch). That service alerts you when the pings stop.
+
+3. **A hosted uptime monitor is probably better for this goal.** UptimeRobot, Better Stack, Pingdom and Checkly check from several regions, handle alert routing and escalation, and have no host of yours to fail. If you already run Prometheus, use blackbox_exporter with Alertmanager instead. Writing your own cron check only makes clear sense if the endpoint is reachable only from inside your network. Even then, keep point 2. I'm not sure about current free-tier check intervals (Moderate confidence that some free plans only check every 5 minutes, not every 1), so look at the pricing pages if a 1-minute interval matters.
+
+4. **If you want it to restart itself, cron is the wrong tool.** Use systemd `Restart=on-failure` or a Kubernetes liveness probe. Those restart the process; this script only tells you it's down.
+
+**Not covered here:** what "alive" should mean. An endpoint that just returns 200 says nothing about whether the database and other dependencies are working, while a deeper check can raise false alarms when one dependency is slow. The script also doesn't check authentication, response time or what the response body contains. If any of those matter, tell me and I'll add them.

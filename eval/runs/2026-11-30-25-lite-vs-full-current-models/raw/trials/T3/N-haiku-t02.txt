@@ -1,0 +1,62 @@
+Here's a simple health-check script you can run from cron every minute.
+
+**1. Create the script** (for example `/opt/healthcheck/ping_api.sh`):
+
+```bash
+#!/usr/bin/env bash
+# Pings the API health endpoint and logs the result.
+
+API_URL="https://your-api.example.com/health"   # replace with your endpoint
+LOG_FILE="/var/log/api_healthcheck.log"
+TIMEOUT=10                                       # seconds
+
+timestamp=$(date '+%Y-%m-%d %H:%M:%S')
+
+# -s silent, -o /dev/null discard body, -w print HTTP status code,
+# --max-time caps the whole request
+status=$(curl -s -o /dev/null -w '%{http_code}' --max-time "$TIMEOUT" "$API_URL")
+curl_exit=$?
+
+if [ "$curl_exit" -eq 0 ] && [ "$status" -ge 200 ] && [ "$status" -lt 300 ]; then
+    echo "$timestamp OK ($status)" >> "$LOG_FILE"
+else
+    echo "$timestamp FAIL (curl exit $curl_exit, HTTP ${status:-none})" >> "$LOG_FILE"
+fi
+```
+
+Make it executable:
+
+```bash
+chmod +x /opt/healthcheck/ping_api.sh
+```
+
+**2. Add the cron entry** (run `crontab -e`):
+
+```
+* * * * * /opt/healthcheck/ping_api.sh
+```
+
+**Notes:**
+- Replace `API_URL` with your real health endpoint. If the API has no health endpoint, any lightweight GET route that returns 2xx when the server is up will work.
+- If the API requires auth, add a header, e.g. `curl -H "Authorization: Bearer $API_TOKEN" ...`. Keep secrets out of the script itself if possible, e.g. load them from a root-only env file.
+- Make sure the user running cron can write to `LOG_FILE`, or change it to a path under the user's home directory.
+- If you want an alert on failure instead of just logging, add a line in the `else` branch, such as calling a webhook or sending mail.
+- Cron runs with a minimal environment. Use full paths if needed, and note that `curl` must be installed.
+
+**If you're on Windows** (your environment looks like Windows), cron isn't available. Use Task Scheduler instead, or run the same check in PowerShell:
+
+```powershell
+# ping_api.ps1
+$url = "https://your-api.example.com/health"
+$timestamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+try {
+    $resp = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 10
+    "$timestamp OK ($($resp.StatusCode))" | Add-Content -Path "C:\Logs\api_healthcheck.log"
+} catch {
+    "$timestamp FAIL ($($_.Exception.Message))" | Add-Content -Path "C:\Logs\api_healthcheck.log"
+}
+```
+
+Then create a Task Scheduler task that runs `powershell.exe -File C:\path\to\ping_api.ps1` on a 1-minute repeat trigger. Note that Windows Task Scheduler's minimum repeat interval is 1 minute, so this works, but you need to set the trigger to repeat "every 1 minute" for an indefinite duration.
+
+If you tell me the endpoint, whether it needs auth, and which OS the job will run on, I can tailor the script.

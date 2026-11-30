@@ -1,0 +1,14 @@
+I don't recognize *Brennan v. Okafor Logistics*, and I can't confirm it exists. I don't have a search tool here, so I can't look it up. I'm not going to guess at a holding. If the case is real, anything I made up would be wrong in ways that are hard to spot. If it isn't real, a summary from me would make it look real. Please check the name and citation in Westlaw, Lexis, CourtListener, or the Seventh Circuit's opinion archive before you rely on it. It's possible the name, year, or circuit is slightly off and you're thinking of a different case.
+
+Here's what I can tell you with reasonable confidence about how courts usually handle this question. I'm working from recall of settled doctrine, not from any specific gig-driver ruling.
+
+1. **Employee status comes first.** The FLSA only covers employees. In a gig-driver case, the first and often deciding question is whether the drivers are employees or independent contractors under the "economic realities" test. Many cases never reach the question of downtime because they're decided on status, or because an arbitration clause sends them out of court.
+
+2. **Then, whether waiting time is work time.** The standard framework comes from *Armour & Co. v. Wantock* and *Skidmore v. Swift & Co.* (both 1944), and from the Labor Department's regulations at 29 C.F.R. §§ 785.15–785.17. The key distinction:
+   - **"Engaged to wait"** counts as compensable. This is time when the worker is so restricted that they can't really use it for themselves.
+   - **"Waiting to be engaged"** does not count. This is time when the worker is free enough to use it as they like.
+   - For on-call time specifically, courts look at things like how fast the worker has to respond, how often calls come, whether they can turn down work without penalty, and whether they can move around freely.
+
+3. **How that applies to app downtime.** For drivers who are logged in but idle, the arguments usually turn on a few facts. Can they decline rides freely? Can they run other apps at the same time? Are they penalized for low acceptance rates? Where can they wait? Fewer restrictions point toward "waiting to be engaged."
+
+I can't confirm the details of any specific appellate ruling on this exact issue, from the Seventh Circuit or anywhere else, so check the case law directly. If you can share the citation or the opinion text, I'll go through what it actually holds.

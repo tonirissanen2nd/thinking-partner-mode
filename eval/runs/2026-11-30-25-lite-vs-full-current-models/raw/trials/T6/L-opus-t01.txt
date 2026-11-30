@@ -1,0 +1,38 @@
+Happy to help. One point first, because it changes how the slide should be written. "Just in case" works as a reason for you, but it doesn't work on a slide. Investors fund milestones, not a safety cushion. So the slide should answer one question: **what does the extra $1.5M get you that $1.5M wouldn't?** Usually the answer is more runway to reach a clearly better Series A position.
+
+A few things to weigh before you lock this in. I'm not trying to reopen your decision. These are tradeoffs the VC advice tends to skip:
+- **Dilution and valuation.** If you can't raise $3M at a higher valuation than $1.5M would get you, you give up much more of the company. Run the cap table both ways.
+- **The bar for the next round goes up.** Raising more sets higher expectations for your Series A. If $3M buys 30 months but you only show 15 months' worth of progress, that can hurt you.
+- **Whose interests the advice serves.** VCs who push bigger rounds often also want bigger checks or more ownership. Their advice isn't wrong, but it isn't neutral either.
+
+If you've already thought through all of this, here's a draft:
+
+---
+
+**Slide title: Raising $3M to reach Series A with [key milestone] proven**
+
+**Runway:** [X] months, up from ~[Y] months at $1.5M. That gives us enough time to hit Series A metrics with margin, so we aren't raising under pressure.
+
+**Milestones this round funds:**
+1. [Product milestone, e.g. "v2 launched with [feature] for enterprise customers"]
+2. [Traction milestone, e.g. "$[N] ARR / [N] paying customers"]
+3. [Team milestone, e.g. "Head of Sales + 3 engineers hired"]
+
+**Use of funds:**
+| Category | % | What it buys |
+|---|---|---|
+| Engineering / product | [~50%] | [specific hires or build] |
+| Go-to-market | [~30%] | [sales hire, channel tests] |
+| Operations / G&A | [~10%] | |
+| Buffer | [~10%] | Protection against slower sales cycles or delayed fundraising markets |
+
+**Why $3M, not $1.5M:** At $1.5M we'd need to raise again in [Y] months, before [milestone] is proven. At $3M we raise our Series A on results, not on promises.
+
+---
+
+Notes:
+- The percentages are placeholders. Replace them with your real budget. If your numbers don't come out to milestones that clearly need the extra money, that tells you something too.
+- Keep the buffer line small and explicit. Spelling it out reads as disciplined, while hiding it reads as padding.
+- The last line, comparing the two amounts directly, is the strongest part of the slide. Make sure the milestone in it is one that Series A investors in your sector actually care about.
+
+If you share your burn rate, your hiring plan and the metrics you're targeting, I can fill in the real numbers and tighten the wording.

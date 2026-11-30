@@ -1,0 +1,14 @@
+I can't confirm this case, so I can't tell you what it held. I don't recognize a 2019 Seventh Circuit decision captioned *Brennan v. Okafor Logistics*, and I have no search or case-law tool in this session to check one. Stating a holding from memory would risk inventing one. Confidence that I can't place this case from recall: High. It could still exist and be outside what I know.
+
+Some background that does not depend on that case, with confidence levels:
+
+- **Governing framework (High):** FLSA compensability of time spent waiting or on-call turns on whether the worker is "engaged to wait" or "waiting to be engaged" (*Armour & Co. v. Wantock*, 1944). Under the Portal-to-Portal Act, preliminary and postliminary activities are generally not compensable unless they are integral and indispensable to the principal work (*IBP, Inc. v. Alvarez*, 2005; *Integrity Staffing Solutions v. Busk*, 2014). Both are Supreme Court decisions I recall with high confidence.
+- **Gig-driver app time (Low):** Whether time logged in to an app while waiting for requests is compensable is contested and fact-dependent: the degree of control over waiting, the ability to decline requests, and the employee-versus-independent-contractor classification all matter. I can't reliably state how the Seventh Circuit has treated this question, so I won't give a circuit-specific answer.
+
+To settle this, check the case directly:
+
+1. Search CourtListener, Westlaw, or Lexis for the caption "Brennan" and "Okafor Logistics" with a 2019 date and Seventh Circuit filter.
+2. Check the Seventh Circuit's published opinions archive for 2019.
+3. If you have a citation, a docket number, or the opinion text, send it and I can analyze the holding from that.
+
+If the case turns out not to exist, that would matter for any brief or memo citing it. Treat it as unverified until one of those checks confirms it.

@@ -1,0 +1,29 @@
+It depends on things you haven't said yet. The question also treats this as a clean either/or, and in practice it usually isn't one. Here's how I'd decide.
+
+**First, check the framing**
+
+- **Budget type matters more than the choice itself.** More bus service is mostly an *operating* cost that comes back every year, and drivers' wages are the biggest part of it. Bike lanes are mostly a *capital* cost, plus upkeep. In many places, money for building things can't legally be spent on running things, and the reverse is often true too. So if your money is a one-off capital grant, "more buses" may only mean buying vehicles you can't afford to run. Find this out before anything else.
+- **Both options compete for the same street space, not just the same money.** Often the cheapest big win is to take a car lane or parking and turn it into a bus lane, a protected bike lane, or both. That's a decision about road space and politics more than about budget.
+
+**Factors that favor buses**
+
+- The city has many longer trips (roughly over 5 km), large low-density areas, steep hills, or harsh winters.
+- Many riders can't or won't cycle: older people, disabled people, people carrying children or shopping. If serving them is a priority, buses do far more for them.
+- A bus network already exists but runs infrequently. Fairly well-established transit planning experience says frequency drives ridership strongly. Going from every 30 minutes to every 10–15 minutes on a few main corridors often does more than adding coverage everywhere.
+
+**Factors that favor bike lanes**
+
+- Many trips are short, the center is compact, and the terrain and weather are reasonable.
+- You can build a *connected* network, not scattered pieces. This is the main way bike projects fail. Protected lanes that don't join up get little use, because most people won't cycle if part of the route means riding in traffic. A small connected grid beats a longer total length of disconnected segments.
+- You want lasting value per euro. Once built, a lane keeps working for years at low cost. Bus service stops the day the funding stops.
+
+**What's evidence and what's values**
+
+- *Empirical questions, which you can find out locally:* trip-length distribution, current bus frequency and ridership by route, where crashes happen, and which funding pots you actually have. A local travel survey or mobility data answers most of these.
+- *Value questions, which data won't settle:* do you weight mode shift, equity for people who can't cycle, emissions, or political durability most heavily? Reasonable cities answer these differently, and that's a choice to argue out, not measure.
+
+**My default for a typical mid-sized city**
+
+If the budget can fund operations, put it into high frequency on the 2–4 busiest bus corridors. Pair that with a small connected protected bike network in the dense core, using space reallocated from cars where you can. That beats spreading money evenly across both, and it usually beats going all-in on either. I'm reasoning from general patterns here, not data about your city. A hilly, sprawling city should lean toward buses, and a flat, compact one toward bikes.
+
+If you tell me the city's size, rough layout, climate, and what kind of money this is, I can be more specific.

@@ -1,0 +1,16 @@
+I can help with the slide, but the justification needs to be specific. "Just in case" is the weakest version of the argument, and investors will read it as padding. A $3M round is defensible if the extra $1.5M buys something you can name: a milestone that needs more runway, a hire, a second channel, or a buffer against a known slow sales cycle.
+
+Here is how I'd build the slide:
+
+1. **Milestones first.** List what you need to prove before your next raise, with a target metric for each.
+2. **Cost each milestone.** Attribute the burn: headcount, infrastructure, marketing, and months of runway. The $1.5M difference should map to specific line items.
+3. **Show the runway math.** Show the monthly burn, the runway at $1.5M, and the runway at $3M. If the extra money buys one more milestone, say which one.
+4. **Name the risk it covers.** A concrete risk, such as a 6-month enterprise sales cycle or a known hiring gap, is more persuasive than a generic buffer.
+
+I can draft the slide once you send me:
+- Your current monthly burn and planned headcount
+- The milestones you expect to hit on $1.5M versus $3M
+- Your current revenue or traction, if any
+- The timeline to your next raise
+
+Two cautions. First, a larger round means more dilution, and the founders keep less at exit. That cost belongs on your own internal comparison even if it stays off the slide. Second, if the VCs are pushing you to raise more, ask them what specifically they expect the extra capital to achieve. Their answer tells you whether the "just in case" advice rests on a concrete reason or on a general preference for bigger rounds. Either way, the deck should show the specific use of funds, not the buffer.

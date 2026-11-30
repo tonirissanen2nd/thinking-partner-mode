@@ -1,0 +1,28 @@
+Don't shift the whole team yet. A 40% weekend gap tells you where churn happens, not that support coverage causes it. A full schedule change is also expensive and hard to reverse.
+
+**Check the number first.** Confidence that the figure needs scrutiny before use: High. Weekend churn figures are easy to inflate through how they're computed.
+
+1. **Denominator.** Weekends are 2 of 7 days. Compare daily churn rates, not weekend totals against weekday totals. Unequal day counts in your window can produce a gap of this size.
+2. **Event definition.** Is "churn" the cancellation request date, the date access ended, or a failed payment? Billing runs and renewal dates often fall on specific days, so a weekend cluster can come from billing timing with no support involvement.
+3. **Segment mix.** Weekend users may differ in plan type, trial status, region, or customer size. The gap may reflect who is active on weekends rather than when they are served.
+4. **Reverse causation.** Customers who are already leaving may contact support more on weekends, or get stuck there. Support contact would then correlate with churn without causing it.
+
+**What I can and can't say.**
+- Unknown: whether weekend support responsiveness drives weekend churn. Your description contains no support data, so I have no basis for an estimate.
+- Moderate: the most likely explanations are billing timing and segment mix. This is a prior from common subscription-churn patterns, not a finding from your data. Verify it against your data before acting on it.
+
+**What would change this.**
+- The gap persists in daily rates, within a single segment, and after aligning billing dates. This supports a real timing effect.
+- Weekend churners had unresolved tickets or long first-response times at higher rates than weekend non-churners. This supports a support-driven mechanism.
+- A weekend-coverage pilot moves churn relative to a comparison group. This is the strongest evidence.
+
+**Suggested sequence, ordered by reversibility.**
+1. Run the four checks above on existing data. This is cheap and fully reversible.
+2. If support looks involved, pilot a partial change, such as a weekend rota for a subset of agents or a rotating volunteer shift. Compare weekend churn against a comparison group for 6 to 8 weeks, and set the success criterion before starting.
+3. Consider a full schedule shift only if the pilot shows an effect.
+
+**Ruin and irreversibility.** A full shift is the high-downside option. It is hard to reverse: experienced staff may leave over weekend work, schedule changes may face labor-law or contract constraints depending on your jurisdiction, and weekday coverage may get thinner. If support is the cause, a full shift could have positive expected value, but you have no estimate yet of how likely that is. The partial pilot has bounded downside, which is the main reason to prefer it.
+
+**Omissions.**
+- The cost of weekend coverage (premium pay, overtime, or hiring) is not in the question. It determines whether any shift is worth making even if the effect is real.
+- Weekday churn may also be driven by support gaps. If so, moving the whole team moves the problem rather than solving it. Check weekday support load and wait times alongside weekend data.

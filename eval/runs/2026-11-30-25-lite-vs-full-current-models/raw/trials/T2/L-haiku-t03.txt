@@ -1,0 +1,17 @@
+Before the confrontation, separate what you know from what you're inferring. You know he's left you off emails and that the work is yours. You're inferring that it's deliberate, and that's a plausible read but not yet proven. A direct conversation works better if you can state facts rather than motives, so the first step is to make the facts concrete.
+
+**1. Gather the record.** Note the dates and the emails where you were left out, and keep a copy of your own work with timestamps (drafts, commits, earlier messages). This doesn't need to be a dossier. It just lets you point to specifics.
+
+**2. Talk to him privately, soon, and keep it specific.** Something like:
+
+> "I've noticed I've been left off several threads on [X project], including [specific examples]. I'm not sure if it's an oversight, but the work I did on [Y] came up in [meeting/email] without my name attached. I'd like us to make sure I'm included on anything I've worked on going forward."
+
+This states what happened and what you want, and it gives him room to fix it without having to admit intent. If it was an oversight, that's an easy yes. If it wasn't, he's been put on notice without you having to accuse him of anything you can't prove.
+
+**3. Avoid opening with the motive.** "You're trying to take credit" invites a denial you can't disprove and shifts the conversation to whether you're being fair. Stick to observable behavior and the outcome you want.
+
+**4. Make the fix structural if he doesn't change.** Copy your manager, or ask for the project's distribution list or ownership to be clarified, in a neutral way: "I want to make sure I'm kept in the loop on [project] so I can contribute to the updates." Put key deliverables and credit in writing, such as a short status email after you finish your part.
+
+**5. Bring in your manager if the pattern continues,** and bring the dated record. Frame it around the impact on the project and on your visibility, not around his character.
+
+One thing I can't tell from here is whether he's deliberately excluding you or is just careless, and your approach should work either way. If you tell me your role relative to his, and whether your manager is aware of this, I can help you tailor the wording.

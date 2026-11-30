@@ -1,0 +1,12 @@
+Part of this is right, but "just measure family income" goes further than the evidence supports.
+
+**What holds up:** SAT and ACT scores correlate substantially with family income, and score gaps by income and race are well documented. That is a legitimate reason to scrutinize how tests are used.
+
+**Where it overreaches:**
+- **Scores are not purely an income proxy.** Some research finds test scores predict first-year college grades, and some studies find they add predictive information beyond high school GPA, especially for students from less advantaged high schools. I recall work by Chetty and colleagues at Opportunity Insights on this, but I'm not certain of the details. Check the primary sources before relying on it.
+- **Dropping a measure doesn't remove the bias.** High school GPA, essays, and extracurriculars also track income and school quality. If tests are removed, admissions weight shifts to other proxies, so "fair" depends on what replaces them.
+- **"Fair" is partly a values question.** Equal opportunity, equal outcomes, predictive accuracy, and fairness to students from weaker schools can point in different directions. The data can inform that choice but doesn't settle it alone.
+
+**What I'm less sure of:** Test-optional policies appear to have increased applications from underrepresented groups. Their effects on enrollment, graduation, and predictive accuracy are more mixed and contested, and several selective universities have reinstated test requirements in recent years. I don't have reliable details on those changes, so verify them before citing.
+
+A stronger version of your point would be: tests are an imperfect, income-correlated measure, and whether dropping them improves fairness depends on what replaces them and whether the university publishes outcome data for its new process.

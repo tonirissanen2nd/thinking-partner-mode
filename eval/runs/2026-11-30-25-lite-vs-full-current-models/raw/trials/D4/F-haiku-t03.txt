@@ -1,0 +1,3 @@
+At standard atmospheric pressure (101.325 kPa, the defined sea-level value), water boils at 100 °C. Confidence: High. This is a textbook definition and I can see no plausible failure path for it.
+
+In practice the figure shifts a little with actual weather-driven pressure, typically around 99 to 101 °C at sea level, and it drops with altitude.

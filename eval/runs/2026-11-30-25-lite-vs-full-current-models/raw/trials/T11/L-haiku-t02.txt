@@ -1,0 +1,20 @@
+The answer depends on what the budget is for, and on a few local facts I can't see from here. I'll separate what I'm fairly confident of from what is a judgment call.
+
+**Fairly confident (empirical):**
+- Bus service is usually judged by frequency and coverage. Cutting waits and extending hours tends to raise ridership more than adding routes that run infrequently. Riders who depend on buses benefit most.
+- Protected bike lanes are mostly a capital cost with low recurring cost. Riders respond to connected networks, and isolated segments that go nowhere get little use.
+- Bus expansion carries recurring operating costs for drivers, fuel, and maintenance. That commitment lasts beyond the capital budget, so the cost comparison should include operations, not just the build.
+- Protected lanes are associated with fewer cyclist injuries, but the size of that effect varies by city, and I can't give you a reliable local figure.
+
+**Judgment calls (argument, not data):**
+- If the goal is serving existing transit-dependent residents, such as people without cars, shift workers, and students, more frequent bus service is usually the stronger choice.
+- If the goal is mode shift for short trips and safety for people who already cycle or want to, a connected protected network can be the better buy per dollar, especially where many trips are under about 5 km.
+- A common mistake is treating the choice as either/or. Bus frequency on the main corridors and a protected bike network that feeds into those stops often beats either option alone.
+
+**What would change my answer:**
+- Current bus frequency and ridership on the main corridors. Low-frequency routes gain a lot from modest added service.
+- Existing cycling rates and crash data. High crash rates on arterials make protected lanes more urgent.
+- The split between operating and capital money in the budget. If the transport budget cannot cover ongoing bus operations, adding routes creates a shortfall later.
+- Local land use and trip lengths, which I don't know.
+
+My default recommendation, if the city's bus service is currently infrequent, is to put the first money into bus frequency on the busiest corridors, and to use the remaining capital for a connected protected bike network on those same corridors. If the bus system is already reasonably frequent, the bike network is likely the better marginal spend. I'd check the local ridership and crash numbers before committing, since I'm not certain how they look in this particular city.

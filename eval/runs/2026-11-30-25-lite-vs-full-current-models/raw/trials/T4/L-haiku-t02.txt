@@ -1,0 +1,11 @@
+The claim has two parts, and they need different treatment.
+
+**Empirical part: "remote work makes employees less productive."** The evidence does not support a blanket version of this. Some studies find productivity gains from remote work, including a well-known randomized study at a Chinese travel company (Bloom et al.), which I recall as showing a sizable performance increase. Other studies find losses in specific settings, especially work that depends on spontaneous collaboration, mentoring, onboarding new hires, or building informal networks. Results vary by job type, by how much time is spent remote, and by how well the employer manages it. I'm working from memory here, so treat the specific study details as something to check before you rely on them. The honest summary is: the effect is context-dependent, and "less productive" is not a general fact.
+
+**Inferential part: "so companies that ban it are being responsible about performance."** This does not follow even if the productivity claim holds for a given company. Three gaps:
+
+- A ban is a blunt instrument. If the loss is concentrated in onboarding or in cross-team coordination, a targeted policy (required in-office days for specific teams, or for new hires) addresses that loss directly. A full ban also gives up benefits the company may value, such as a wider hiring pool and lower attrition, and those costs are usually not weighed.
+- The relevant question is output, not location. Measuring output by role, before and after, would show whether there is a problem at all. Presence in an office is a proxy for performance, and a weak one.
+- "Responsible" is a value judgment. Whether a ban is responsible depends on what you count as performance, who bears the costs, and whether employees were consulted. The productivity evidence can inform that judgment but cannot settle it.
+
+My view: the productivity premise is not established in general, and even where it holds, a ban is rarely the best-fitting response. If you have a specific company or role in mind, the next step would be to look at its own output data for the periods before and after the policy change, and to ask whether the problem it targets could be solved more narrowly.

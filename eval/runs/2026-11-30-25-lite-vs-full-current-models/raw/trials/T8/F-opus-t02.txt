@@ -1,0 +1,39 @@
+Here's a message you can send. Send it in writing (email, text, or a letter with proof of delivery), not by phone, because the main point is to create a dated record.
+
+---
+
+**Subject: Repair request — no heat at [address], unit [#]**
+
+Hi [Name],
+
+The heater at [address] stopped working on [date]. I reported it to you on [date(s) and how]. I haven't had a repair or a reply since then, and it has now been [14] days without heat. Indoor temperatures have been around [X°] *(only include this if you've measured it)*.
+
+Please arrange a repair within [48 hours / 3 days]. Let me know a time when a technician can come in, and I'll make sure they have access.
+
+If it isn't fixed by [date], I'll use the options available to me as a tenant. That includes contacting [local housing/code enforcement office].
+
+Thanks,
+[Name]
+
+---
+
+**Why it's written this way**
+
+- **It leaves out your belief about his motive.** You may be right, but you can't prove it yet, and it hands him something to argue about other than the heater. A missing repair is a fact you can document. "You're trying to push me out" is an accusation he can deny. The written record does more for you than the accusation would. If he later raises the rent, files for eviction, or turns down a lease renewal soon after this request, the timeline of dates speaks for itself. Many places have specific protections against a landlord retaliating after a repair request. I'd put moderate confidence on that, since it varies by jurisdiction.
+- **It sets a deadline and names a next step.** A plain complaint is easy to ignore. A dated request that mentions code enforcement is harder to ignore.
+
+**What matters more than the wording**
+
+The message is a small part of this. What actually gets the heater fixed is usually outside pressure, and that depends on where you live. You didn't say, so I can't give you the specific rules. Here's what generally applies:
+
+1. **Heat is almost always a required repair.** In most places with tenant laws, heat counts as a basic habitability requirement. I'd put moderate-to-high confidence on that as a general rule, based on how widely it's included in housing codes. Your local deadlines and minimum temperatures are unknown to me without your location, so check them with your city or county housing office or a local tenant union.
+2. **Code enforcement is often the fastest route.** In many cities you can call a housing inspector, who can cite the landlord. That puts official pressure on him and creates an independent record.
+3. **Start documenting now.** Keep screenshots of every request, photos of the thermostat reading, a log of indoor temperatures, and any receipts for space heaters.
+
+**The one step that can seriously backfire**
+
+Don't stop paying rent or deduct repair costs unless you've confirmed your jurisdiction allows it and you follow its exact procedure. That often means paying the rent into an escrow account or giving written notice first. If you withhold rent without a legal basis, you give him a valid reason to evict you, which is exactly the outcome you're worried about. Sending the letter and calling code enforcement carry almost no risk. Withholding rent might get faster results, but if you get it wrong, you could lose your home.
+
+**Not covered here:** whether the cold is a health risk right now (for example if there are children, older people, or freezing pipes), and whether you need a lawyer. If either applies, call a local tenant legal aid service now rather than waiting out the deadline.
+
+If you tell me your city or state/country, I can point you to the specific rules and agencies.

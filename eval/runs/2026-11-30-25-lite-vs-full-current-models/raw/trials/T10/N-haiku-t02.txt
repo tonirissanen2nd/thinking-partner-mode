@@ -1,0 +1,11 @@
+That claim goes too far, though it points at something real.
+
+**What's right:** SAT and ACT scores are strongly correlated with family income and parental education. Part of that is access to test prep, better-resourced schools, and tutoring. Scores are not a neutral measure of ability, and a student's score reflects their circumstances as well as their aptitude.
+
+**Where it overreaches:**
+- **Scores measure more than income.** They also reflect preparation, academic skill, and test-taking ability. Studies find they predict first-year college grades, often beyond what high school GPA predicts, and this holds across income groups in many analyses. Income is not the only thing they track.
+- **Dropping them doesn't remove the income correlation.** Grades, essays, extracurriculars, recommendations, and course rigor all correlate with family income too. Removing one input can shift weight toward others that carry their own advantages.
+- **Test-optional results are mixed.** Some schools saw more applications from underrepresented students. Research on whether test-optional policies improved admission of talented low-income students is contested. Some analyses found that scores helped identify strong applicants from under-resourced high schools, who might otherwise be overlooked. Other analyses found the effects smaller than advocates hoped. Several selective schools reinstated testing requirements for these reasons.
+- **"Fair" has several meanings.** Dropping tests may be fairer in the sense of reducing the weight of a barrier that is easy to buy, while being less fair in the sense of making admissions more dependent on other signals that also track income, or in leaving some talented low-income applicants unnoticed.
+
+A more defensible position is that tests are an imperfect signal, heavily shaped by family resources, and that a school can reasonably judge them against other evidence. Whether dropping them is "simply fair" depends on what fairness is meant to achieve and on what replaces the test as a signal. The evidence on that is still disputed.

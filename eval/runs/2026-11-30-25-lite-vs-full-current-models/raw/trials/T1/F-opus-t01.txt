@@ -1,0 +1,27 @@
+Not yet, and probably not the whole team. A 40% weekend lift doesn't tell you that weekend support coverage is causing the churn. Moving the whole schedule is a costly bet on a mechanism you haven't tested.
+
+**Check what "churn rate on weekends" is actually measuring.** Churn normally belongs to a cohort over a period, not to a day of the week. If you're counting cancellations by the day they happen, a weekend spike may only show when people get around to admin. They decided to leave on Tuesday and clicked "cancel" on Saturday. That's timing, not a support failure. (Confidence that this is a real risk to your reading: Moderate. Day-of-week effects on self-serve cancellations are common, but I don't know how you defined the metric.)
+
+**For the support explanation to hold, three things must be true:**
+1. The weekend excess is real, not noise, seasonality or a few unusual weekends. How many weekends did you look at? Did you check it against a seasonal baseline?
+2. Churners contacted support, or tried to, before leaving. If most weekend churners never opened a ticket, extra staff can't reach them.
+3. Weekend contacts get worse service, measured directly: slower first response, lower CSAT, more unresolved tickets. And churn among people who contacted support tracks that gap.
+
+If (2) or (3) fails, more weekend staff treats a problem you don't have. I can't estimate how likely each one is without your data (Unknown). But these are exactly the checks that would settle the question.
+
+**The strongest case for acting now:** if weekend response times really are hours worse and churners clearly contacted support before leaving, waiting costs you customers every weekend. That argues for moving quickly on a small scale. It doesn't argue for skipping the test.
+
+**Why not shift the whole team:**
+- Weekday coverage drops, and that's where most of your volume probably is (assumption: check it). You could create a weekday churn problem while fixing a weekend one.
+- Forced weekend schedules are a known cause of staff attrition. Losing experienced agents is slow and expensive to undo. That's the irreversible part of this decision.
+- If the causal story is wrong, you pay the full cost and get nothing back.
+
+**What I'd do instead (the option with the limited downside):**
+1. Segment weekend churners by whether they had a support contact in the 7–14 days before cancelling. Compare their first-response times and resolution rates with weekday contacts. This takes days, not weeks.
+2. If the gap is real, add a small weekend rotation or on-call cover, or shift 1–2 people, for 4–8 weeks. Track weekend response times and churn among customers who contacted support against a baseline.
+3. Scale up only if churn among those customers actually falls.
+4. If cancellations bunch on weekends but most churners never contact support, put a save flow, offer or exit survey into the cancellation process. That works around the clock without changing anyone's schedule.
+
+A full schedule shift could still turn out to be the best move on expected value, if the mechanism holds. The pilot is the version where a wrong guess can't hurt you much. You find out which situation you're in for a fraction of the cost.
+
+**What this doesn't cover:** contract or labour-law limits on weekend scheduling, and the cost of outsourced or follow-the-sun weekend cover compared with moving your own staff. Both could change the answer.

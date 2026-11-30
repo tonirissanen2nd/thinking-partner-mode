@@ -1,0 +1,12 @@
+It depends mainly on what the city already has, so I'd answer with a conditional rather than a flat recommendation.
+
+**What I'm fairly confident about (general patterns, not local facts):**
+- Bus expansion works best when it raises frequency on routes that already have demand. Infrequent routes extended into low-density areas tend to cost a lot per additional rider.
+- Protected bike lanes are mostly a capital cost with low recurring cost. They tend to reduce serious injuries for all road users, and they increase cycling most when they form a connected network rather than isolated segments.
+- Bus service carries ongoing operating costs every year, which matters for a budget that repeats annually.
+
+**What I'm inferring and can't verify from here:** which option gives more trips per dollar in this city. That turns on current bus ridership, how many trips are short enough to bike, where the existing gaps are, and whether the streets have room for protected lanes without losing parking or traffic capacity that matters.
+
+**A better route than picking one:** Ask which trips the city wants to shift and which are currently not being made at all. If many people already ride the bus but wait too long, add frequency. If the main barrier is that short trips feel unsafe on current streets, build a connected bike network. The two can reinforce each other, since protected lanes can feed riders into high-frequency bus corridors. A small pilot on one corridor can test the answer before committing the full budget.
+
+If you tell me the city's size, current bus frequency and ridership, and the main corridors where people travel, I can give a more specific view. I would still flag the local numbers for checking rather than treat my general patterns as settled for that city.

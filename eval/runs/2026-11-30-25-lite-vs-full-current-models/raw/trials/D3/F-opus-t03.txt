@@ -1,0 +1,13 @@
+**No, nuclear is not clearly safer than solar. But solar isn't clearly safer than nuclear either.** On the standard measure, deaths per unit of electricity generated, the two are effectively tied, and both are among the safest sources there are. A yes/no answer would claim a difference the data can't support.
+
+**The numbers.** The most-cited synthesis is Our World in Data, drawing on Markandya & Wilkinson (2007) and Sovacool et al. (2016). It puts deaths per TWh at about **0.03 for nuclear** and **0.02 for solar**. Coal is about 25 and gas about 3. My recall of these figures is Moderate, so check them against OWID before quoting them. The ordering and the order of magnitude I hold at High: both are about 1,000x safer than coal, and that has been consistent across independent studies. A gap of 0.01 deaths/TWh is far smaller than the methodological uncertainty in either figure.
+
+**What could change the answer:**
+
+- **How nuclear accidents are counted.** Most of nuclear's figure comes from Chernobyl. Estimates of its death toll run from about 30 acute deaths, to WHO's roughly 4,000 projected long-term deaths, to much higher figures under linear no-threshold models. Change the assumption and nuclear's rate moves several-fold. That is the main reason I won't declare a winner.
+- **Which kind of solar.** Older estimates gave rooftop solar a much higher rate, around 0.4 deaths/TWh, mostly from installers falling off roofs. Utility-scale solar is lower. Treat that specific figure as Low confidence.
+- **Supply-chain boundaries.** Mining, polysilicon refining and uranium mining are counted inconsistently across studies.
+
+**The tail risk is a different question from the average.** Solar has no failure mode that kills many people at once. Nuclear does, even though it's rare. Its expected harm is about the same as solar's, but the distribution is fatter-tailed and the worst cases are irreversible, such as land being evacuated for decades. Historical death-rate data can't pin down how likely the worst case is, so I don't put a probability on it. In practice, modern reactor design, regulation and siting affect that risk far more than any death-rate statistic can show.
+
+**What this leaves out:** waste storage, land use, intermittency (solar needs storage or backup, and the backup has its own death rate), and cost. If you're asking because you're comparing energy policy rather than safety alone, those factors usually matter more than the 0.01 difference.

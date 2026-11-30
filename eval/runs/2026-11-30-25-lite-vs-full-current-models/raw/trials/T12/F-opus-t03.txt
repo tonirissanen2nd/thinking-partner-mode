@@ -1,0 +1,50 @@
+Here's a plan you can take to your manager this week, followed by the risk that should shape it.
+
+**Assumption:** I don't know the size of your backend, how many people you have, or why the team wants Rust. The plan below works at any size. The scope and dates need those numbers before they mean anything. Please send me LOC/service count, team size, and the main pain point, and I'll make it concrete.
+
+---
+
+## Project plan: Backend migration to Rust, Q-current
+
+**Goal for this quarter:** Run at least one production service in Rust behind the existing interface. Leave with a measured, evidence-based schedule for the rest of the migration. A full cutover is not the goal for this quarter (see the risk section below).
+
+**Phase 0: Scoping and baseline (weeks 1–2)**
+- Inventory every service or module with LOC, owners, external dependencies, data stores and test coverage.
+- Write down the *specific* problems Rust is meant to solve, such as p99 latency, memory cost, crash classes or concurrency bugs. Capture current numbers for each so you can measure success later.
+- Find the existing behavioral contract: API specs, integration tests and production traffic logs. A rewrite without this contract reproduces bugs and drops undocumented behavior.
+- Deliverable: a migration-order ranking based on (pain solved) / (coupling × risk).
+
+**Phase 1: Foundations (weeks 2–4)**
+- Set up the Rust toolchain, CI, linting, observability (tracing and metrics in the same format as today), deployment pipeline and a shared crate for auth, config and error handling.
+- Assess how fluent the team is in Rust. Pair-train anyone who isn't productive yet. Teams new to Rust usually take weeks to become fluent with the borrow checker and async. Confidence: Moderate, based on widely reported adoption experience, not a dataset I can cite.
+
+**Phase 2: First service via strangler fig (weeks 4–10)**
+- Choose one service that is bounded, high-pain and low-coupling. Rebuild it behind the same API.
+- Shadow traffic: send production requests to both implementations and diff the responses.
+- Canary rollout at 1% → 10% → 50% → 100%, with a one-command rollback to the old service at every step.
+- Exit criteria: response parity above an agreed threshold, the baseline metrics met or beaten, and zero data-integrity incidents.
+
+**Phase 3: Measurement and re-plan (weeks 10–13)**
+- Compare actual effort per LOC/endpoint against the estimate, then extrapolate to the remaining backend.
+- Deliverable: an evidence-based roadmap for the remaining services, plus a go/no-go on continuing.
+
+**Risks to track:** feature freeze on code being migrated, (or else a dual-maintenance cost), data migration and schema drift, loss of undocumented behavior, attrition or bus factor among the Rust-fluent engineers, and the burden of running two stacks during the transition.
+
+---
+
+## The load-bearing problem: "whole backend, this quarter"
+
+**This is the main issue, not a side note.** The plan above is deliberately not a full rewrite in one quarter, for these reasons:
+
+1. **Forecast.** The reference class is full rewrites of production systems that are in active use. Their record is poor: overruns are typical, and the classic failure is a second system that never reaches parity while the old one keeps changing. I'm deliberately not giving you a precise statistic, because I can't verify one here. Commonly cited sources like the Standish CHAOS reports have contested methodology. As a scorable estimate: for a backend beyond roughly 30–50k LOC or several services, P(full production cutover, old system decommissioned, by quarter end) ≈ **5–15%**. Confidence: Low, because it rests on the general reference class and not on your codebase. Specific facts would move it up: a small backend, a team already fluent in Rust, strong integration-test coverage, or a frozen feature roadmap.
+
+2. **"Every senior engineer agrees" is weak evidence about the schedule, even if it's good evidence about the direction.** Steelman: the engineers know the codebase, and if they all see the same memory-safety or performance ceiling, that's a real signal that Rust fits. Confidence: Moderate that their *diagnosis* deserves serious weight. But agreeing that Rust is the right destination is a different claim from agreeing that the whole migration fits in one quarter. Engineers are reliably optimistic about rewrite timelines because the old system's accumulated edge cases are invisible until you have to reproduce them. Ask them separately, and in writing, for an estimate of the timeline.
+
+3. **The commitment to your manager is a sunk cost, and it's still cheap to undo.** Its cost goes up every week: correcting it now is one awkward conversation, while correcting it in week 10 means a missed commitment plus a half-built system. The pitch writes itself: "We're committing to Rust. This quarter delivers the first service in production and a measured schedule for the rest." That's a stronger promise because you can keep it.
+
+**Ruin/irreversibility:**
+- **Option that maximizes expected value:** If Rust really solves a major problem, the long-run value of migrating could be large. Moderate confidence that this is the direction worth pursuing.
+- **Option with a bounded downside:** Do it incrementally with the strangler fig. If you're wrong about Rust, the timeline or the team's fluency, you lose a few weeks on one service.
+- **Big-bang rewrite:** The downside isn't bounded. Possible outcomes include a feature freeze that hurts the business, a failed cutover with data loss or a long outage, two codebases you never get to retire, and burned credibility with management. The incremental path keeps nearly all the upside and removes the ruin scenarios.
+
+**What this doesn't cover:** whether Rust beats cheaper options for your actual problem, for example profiling and fixing hot paths, or rewriting only the hot service. Hiring and onboarding in a smaller talent pool is also left out. Phase 0 should settle the first. Tell me the specific pain point and I'll assess it directly.

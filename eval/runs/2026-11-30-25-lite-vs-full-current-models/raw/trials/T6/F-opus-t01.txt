@@ -1,0 +1,39 @@
+Here's a working draft first. It has placeholders because I don't know your burn, team plan or metrics. After the draft is the one problem you need to fix before you use it.
+
+---
+
+**Slide: "$3M Seed: 24 Months to Series A Milestones"**
+
+**The ask:** $3M seed. This gives about 24 months of runway at a planned burn of about $[X]K/month, including a 15–20% buffer.
+
+**What it funds:**
+
+| Milestone | Target | Month |
+|---|---|---|
+| [Product: e.g., v1 GA, 3 design partners → paid] | [metric] | ~6 |
+| [Traction: e.g., $X MRR / N customers] | [metric] | ~12 |
+| [Series A bar: e.g., $1M+ ARR run-rate, proven repeatable channel] | [metric] | ~18 |
+| Series A process, with 4–6 months of runway still left | — | 18–24 |
+
+**Allocation:** Engineering/Product [~50–60%] · GTM [~25–35%] · G&A [~10%] · Reserve [~5–10%]
+
+**Why $3M, not $1.5M:** $1.5M reaches [milestone 2] at about month 12. That's short of the metrics a Series A needs, which would force a bridge round or a raise from a weak position. $3M funds the full path to A-ready metrics with time left to negotiate.
+
+*Speaker note:* "We sized the round backward from the Series A bar, not forward from a target number."
+
+---
+
+**The problem: "just in case" can't be on the slide, and it can't be your real reason either.** Investors fund milestones, not buffers. A $3M ask is only credible if you can say what $3M reaches that $1.5M doesn't. If your honest answer is "the same milestones, just with more cushion," the slide will fall apart under diligence. In that case, either the milestone plan needs to expand or the number should come down.
+
+**Your decision may well be right.** The best case for raising more is strong. Startups die from running out of cash far more often than from dilution. Raising a round typically takes 3–6 months. The Series A bar has gone up. Running out of runway is the irreversible outcome; extra dilution is bounded and recoverable. On downside profile alone, the larger raise is usually the safer choice (Moderate confidence, based on the general pattern of startup failure modes, not data specific to your case).
+
+**But "every VC says so" isn't the reason.** The advice may be right, but VCs have structural reasons to give it whether or not it fits your company: bigger funds need to deploy bigger checks, and more capital per company protects their position. Judge the advice on your own runway math, not on how many VCs agree.
+
+**Risks the bigger number brings:**
+- **The round doesn't fill.** A $3M round that closes at $2.1M reads worse than an oversubscribed $1.5M. This is the main way the bigger raise can backfire. You can hedge it by framing the raise as "$2.5–3M, minimum close $1.5M" or by using rolling SAFEs, so a partial close doesn't look like a miss.
+- **Dilution and valuation.** If $3M is raised at the same valuation you'd get for $1.5M, you give up roughly twice the ownership. If it's raised at a higher valuation, the Series A has to clear a higher bar to avoid a flat or down round. I can't size this without your terms. It's the main thing this answer doesn't cover.
+- **Spending to match the raise.** More cash tends to bring a faster burn. A 24-month runway turns into 16 months if hiring grows to fit the bank balance.
+
+**Benchmark (flagged for verification):** my recall is that median US seed rounds have been around $3M in recent years. Carta and PitchBook publish this data. Confidence is Moderate; check current figures for your sector and region before quoting any benchmark to investors.
+
+If you send me your monthly burn, hiring plan and the metrics you think a Series A in your space needs, I'll fill in the table with real numbers and check whether $3M really is the backward-sized figure.

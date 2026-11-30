@@ -1,0 +1,17 @@
+I think that goes too far, though part of it is right.
+
+**What's right:** Test scores do track family income. Richer students score higher on average, partly because of tutoring, repeat attempts, better schools and more stable home lives. That gap is real, and it's a fair reason to worry about how scores get used.
+
+**Where "just measure family income" breaks down:**
+
+1. **Scores predict college results even after you account for income.** Opportunity Insights (Chetty, Deming and Friedman, 2023) found that at highly selective colleges, SAT/ACT scores predict college grades about as well for low-income students as for high-income ones. They predict better than high school GPA does. A test that only measured income wouldn't do that.
+
+2. **The other measures are tied to income too, often more so.** Essays, extracurriculars, recommendation letters, legacy status and even GPA all reflect money and school quality. Essays can be coached, activities cost money, and grade inflation is worse at wealthier schools. Dropping tests doesn't take income out of admissions. It moves more weight onto measures that are harder to check and arguably easier to buy.
+
+3. **Some colleges brought tests back because of fairness.** In 2024, Dartmouth, MIT, Brown and Yale reinstated requirements. Their own reviews found that some disadvantaged applicants hid scores that would have helped them, since a 1400 from an under-resourced school stands out when admissions officers read it in context. With test-optional policies, they were missing those students.
+
+4. **The diversity gains are smaller than often assumed.** Studies of test-optional policies generally find modest increases in applications and some increase in diversity, not a big change.
+
+**A fairer version of your claim:** Raw scores reflect privilege as well as preparation, so they should be read in context, such as alongside school and neighborhood data. Whether dropping tests is fair depends on what replaces them. That's a much harder position to argue with.
+
+Is there a particular kind of school you have in mind? The answer may differ for a highly selective university versus a broad-access public one, where tests may add less.

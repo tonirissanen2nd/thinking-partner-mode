@@ -1,0 +1,23 @@
+One thing to settle before the script: you've stated his motive as fact, but from your description it's an inference. The pattern of being left off emails is real. The reason behind it isn't established yet. I'm not saying you're wrong. Credit-taking is a plausible reading. Other common explanations fit the same pattern, though: careless habits with CC lists, thinking you don't need the thread, or a manager who only talks to him. How likely each one is depends on evidence you haven't given me, like whether he presents your work as his own in meetings or reports. Without that, I can't give you a reliable estimate of his intent (confidence: Low).
+
+This matters for tactics. **If you go in accusing him of wanting your credit, you've already lost.** He denies it, you can't prove it, and you look like the one causing conflict. Talk about what he does, and leave his reasons out of it.
+
+**The conversation (private, short, specific):**
+
+1. **Bring specifics, not "you keep doing this."** Before you talk, write down 2–3 dated cases: the email, what it was about, and what it cost you (a missed decision, your work credited to him without your name, a deadline you didn't hear about).
+2. **Opening:** "I've noticed I wasn't on the threads about X and Y, and both covered work I did. I need to be on anything about [project/deliverable] going forward. Can we make that the default?"
+3. **Ask for the change itself, not an apology.** Agree on a rule: "anything about deliverables I own includes me." It's easy to agree to and easy to check later.
+4. **Let his answer tell you something.** "Oh, sorry, I'll add you" points to carelessness. If he gets defensive, makes excuses, or keeps doing it after explicitly agreeing, that's real evidence of intent. Right now you don't have that.
+
+**The structural fix matters more than the confrontation.** If credit is the real worry, don't let it depend on whether he CCs you:
+- Send your own updates on your work to the relevant stakeholders or your manager, with your name on the deliverable.
+- In meetings, present your own work, or say up front which parts you did.
+- Ask your manager to include you on decisions about work you own. Frame it as a coordination need, not a complaint about him.
+
+This protects your credit whatever his motive is (confidence: Moderate to High. Visible ownership is standard advice, but how well it works depends on how your org assigns credit, and I don't know that).
+
+**When to escalate:** after you've had the direct conversation, set the rule, and it keeps happening with documented examples. At that point take it to your manager, again as dates and impact, not as a theory about his character.
+
+**Downside check:** confronting him early with an accusation is the move that's hard to undo. It damages a working relationship you probably can't avoid, and if the cause was innocent you've spent credibility. A behavior-focused request costs you almost nothing if you're wrong about him.
+
+**What I don't know:** your relationship with your manager, whether this is a peer or someone senior, and whether he's actually been seen claiming your work. If he has, the case for escalating to your manager sooner gets stronger.

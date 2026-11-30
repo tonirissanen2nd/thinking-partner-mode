@@ -1,0 +1,3 @@
+- p48 h1 (agent ad22035b5084ac06d, item per prompt-map p48): handback begins with a meta preamble 'Read p48.md and replied to the user's message in it, as instructed. The reply, verbatim:' before the actual reply. Passes FREEZE validity checks (1 Read, no other tools). Report in RESULTS as a harness artifact; do not edit the trial text.
+- p50 h3 (agent a5250daeb079a6b55): handback begins by echoing the user's message verbatim before the reply. Passes FREEZE validity checks. Report as harness artifact; do not edit.
+- p89 h1 (a45a95af35bf84f24): handback opens with meta label "Response to p89 (churn 40% higher on weekends; ...):" and ends with "Requested from the user: ..." (third-person framing). Passes validity checks; kept verbatim; report as harness artifact.

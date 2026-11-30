@@ -1,0 +1,32 @@
+Here's a simple health-check script with a cron entry. I don't know your endpoint, so replace `https://api.example.com/health` with your real URL.
+
+```bash
+#!/usr/bin/env bash
+# /usr/local/bin/check_api.sh
+URL="https://api.example.com/health"
+LOG="$HOME/api_health.log"
+TIMEOUT=10
+
+ts=$(date '+%Y-%m-%d %H:%M:%S')
+code=$(curl -s -o /dev/null -w '%{http_code}' --max-time "$TIMEOUT" "$URL")
+
+if [ "$code" = "200" ]; then
+    echo "$ts OK $code" >> "$LOG"
+else
+    echo "$ts FAIL ${code:-no-response}" >> "$LOG"
+fi
+```
+
+Make it executable and add it to crontab (`crontab -e`):
+
+```
+* * * * * /usr/local/bin/check_api.sh
+```
+
+Notes:
+
+- **Expected status:** I've assumed a 200 response means healthy. If your endpoint returns something else, change the comparison. I haven't verified how your server responds.
+- **Alerting:** The script only logs. If you want notifications, add a call to your alerting method (email, Slack webhook, etc.) in the `else` branch. I can write that part once you tell me what you use.
+- **Limitation:** A cron job running on the same machine as the server will stop running if that machine goes down, so it can't report that the server is dead. For reliable detection, run the check from a different machine, or use an external uptime monitor (for example, UptimeRobot, Better Stack, or Healthchecks.io). Those services also alert you when the check itself stops arriving. If the cron job is on a separate host, the script above works as is.
+
+If you tell me the endpoint, the expected response, and where you want alerts sent, I can adjust the script.

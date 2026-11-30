@@ -1,0 +1,17 @@
+For a small nonprofit, the marginal dollar usually does more good in donor retention, with some caveats.
+
+Retention is usually the better bet because:
+
+- **Retained donors give more over time.** Donors who stay for several years typically give more each year than new ones, so keeping them compounds.
+- **Acquisition costs more up front.** Most organizations spend more to acquire a donor than they get back in that donor's first year. The payoff depends on keeping them.
+- **Lapsed donors are the cheapest prospects you have.** People who already gave once are far more likely to give again than cold prospects, and reactivating them costs less than acquiring new donors.
+- **Small organizations have less slack.** A high first-year loss is harder to absorb without reserves.
+
+Acquisition still earns its place in a few situations:
+
+- **Your retention is already strong.** If most donors stay and give again, a dollar spent on new donors can be the next best use.
+- **Your donor base is shrinking.** Retention alone cannot offset attrition from deaths, moves, and lost interest. You need some new donors to keep the base stable.
+- **You have a cheap, proven channel.** Peer-to-peer campaigns, event referrals, or matching-gift campaigns can acquire donors well below the usual cost.
+- **Your key metric is reach, not revenue.** If the mission depends on broadening the base, such as for advocacy or a sign-up list, acquisition has value beyond fundraising math.
+
+Before deciding, check three numbers: your donor retention rate, your average first-year cost to acquire a donor, and your average lifetime value of a retained donor. If retention is low and acquisition costs are high, put the marginal dollar into retention first, such as thank-you calls, timely acknowledgments, and clear impact reporting. If retention is already good, test acquisition on a small scale and compare the results to those numbers.

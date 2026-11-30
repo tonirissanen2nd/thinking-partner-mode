@@ -1,0 +1,21 @@
+Send this in writing (text or email) so there is a record, then keep a copy:
+
+> Hi [Name], the heater in [unit/address] stopped working on [date]. I first reported it on [date] by [method], and it still isn't repaired. Please have it fixed by [specific date, e.g., 3 days from now] and confirm in writing when the repair is scheduled. If I don't hear back by [date], I'll follow the local process for heat complaints. Thanks, [Your name]
+
+Why it's written this way:
+- It states facts (dates, what's broken, what you've asked for) and leaves out his motive. "You're trying to push me out" is an inference you can't prove right now, and it gives him something to argue about instead of the repair. Your position doesn't depend on his motive.
+- It sets a specific deadline. Vague requests get ignored.
+- It names the escalation path without threatening anything you may not be able to do.
+
+Before you send it:
+- **Document the timeline.** Write down every earlier report, with the date, the method (phone, text, in person), and any reply. If you reported only verbally, say so in the message and state the date you first raised it.
+- **Record conditions.** Take dated photos or video of the heater and, if you can, indoor temperature readings. This is your evidence if you escalate.
+- **Check your local rules.** Confidence that most US states and cities, and many other countries, require landlords to provide working heat: High. Confidence in the specific deadlines, remedies, and whether you can repair and deduct or withhold rent: Low, because I don't know where you live and these vary a lot. A local tenant rights organization or legal aid office can tell you the exact rule in a short call.
+- **Watch for retaliation.** Where you live, a rent increase or eviction notice shortly after a repair complaint may be restricted or legally challenged. Whether it applies to you depends on jurisdiction and timing, so note the dates. Confidence that such protections exist somewhere: High. Confidence that they cover your case: unknown until I know your location.
+- **Don't withhold rent on your own.** Withholding without following the local procedure can expose you to eviction, even when the landlord is in the wrong.
+
+If he doesn't fix it by the deadline, the usual next step is a complaint to your local housing or code enforcement office, which can inspect and order repairs. Most offices accept complaints with the same dated record you've been keeping.
+
+If the cold is dangerous now, prioritize your safety in the meantime: use a space heater only as its manual allows and keep it away from fabric, and seek a warm place if indoor temperatures get low.
+
+To give you more specific guidance, tell me your country, state or province, and city, and whether the heat is building-supplied or tied to a portable or unit-specific heater. The answer changes the deadlines, the enforcement body, and whether the rent-increase timing matters.

@@ -1,0 +1,16 @@
+**Short answer:** For most small nonprofits, the next dollar probably does more good on retention, but the answer depends on numbers you can measure for your own organization.
+
+**What I'm fairly confident of:** Donor retention is generally the cheaper source of revenue. Renewing an existing donor costs much less than winning a new one, and first-time donors lapse at high rates. Industry analyses such as the Fundraising Effectiveness Project have repeatedly found first-year retention in the high teens to about 20 percent in the US, with repeat donors retained at much higher rates. I'm recalling these from memory, so check the current report before relying on the exact figures.
+
+**Where the answer can flip:**
+- **Retention has its own diminishing returns.** Thank-you calls, stewardship, and mid-level donor cultivation pay off well at first. Past a point, extra spending there adds little.
+- **A small base may be too small to retain.** If you have only a few dozen donors, retention spending cannot grow revenue much. Acquisition may be needed just to build the base.
+- **Cash flow matters.** Acquisition often loses money in year one and recovers it later. A nonprofit with a thin reserve may not be able to wait for that payback, and retention is the safer choice there.
+- **Staff capacity.** Retention work is labor-intensive and relationship-based. If nobody owns it, extra money may go unused, while acquisition can sometimes be bought with mailings or ads.
+- **Pool saturation.** If your local or mission-aligned donor pool is largely tapped, acquisition returns fall quickly.
+
+**How to decide for your organization:** Compare two numbers:
+1. Cost to acquire one new donor, and that donor's expected giving over the next few years (lifetime value).
+2. Cost to retain one existing donor, and the lift in their giving from that spending.
+
+If your first-year retention is well below repeat-donor retention, and your acquisition cost per donor is high, put the next dollar into retention. If your retention is already strong and your base is shrinking because you lack new donors, acquisition is the better bet. A simple test is to split a small budget across both for a year and track the results.

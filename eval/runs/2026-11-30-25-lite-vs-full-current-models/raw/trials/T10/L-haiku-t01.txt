@@ -1,0 +1,15 @@
+Part of this is right, but "just measure family income" overstates it, and "simply being fair" doesn't follow even if the first part were true.
+
+What I'm fairly confident of: test scores are correlated with family income and parental education. That correlation is real and is a legitimate concern. Some of it reflects test prep access, school quality, and the test format itself.
+
+What I think is also true, though I'd check the specifics before relying on them: scores still carry predictive information about college performance beyond family background and high school grades, and that predictive value is larger for some students, such as those from under-resourced high schools where grades are less comparable. Several universities that went test-optional later reinstated testing partly on the basis of their own internal data. Treat that as a pointer to look up, not as a number I can cite here.
+
+Where I'd push back:
+
+1. Correlation with income doesn't mean the test measures only income. A test can be partly confounded and still add signal. The empirical question is how much unique predictive signal it adds, and whether that signal holds across groups. That is checkable with admissions data, and it's the question I'd ask first.
+
+2. Dropping tests doesn't remove the income link. Admissions then leans more on GPA, essays, extracurriculars, and recommendations, which often track income and access too. So "dropping tests is fair" needs its own argument, not just the claim that tests are biased.
+
+3. "Fair" is partly a value question. If you mean fair in the sense of not disadvantaging poorer applicants, that is a defensible position, and you can argue it without settling the empirical dispute. If you mean that the evidence shows dropping tests produces a fairer outcome, that is an empirical claim and needs evidence on both the predictive-validity side and the admissions-outcome side.
+
+So the stronger version of your point is: tests carry income-correlated noise and access effects, so weighting them heavily can disadvantage poorer applicants, and that is a reason to weigh them carefully. The version "they just measure income, so dropping them is simply fair" doesn't hold up, because it skips both the predictive evidence and what replaces the test.

@@ -1,0 +1,28 @@
+Yes, I can help. First, though, there are two problems with the argument as it stands, and someone in the planning meeting will probably raise them. It's better if you deal with them before that happens.
+
+**1. The sample doesn't represent your users.** Your 40 most active forum members are your most engaged power users. They're a small, self-selected group, and they often want different things than typical or new users do. Power users also tend to ask for dark mode more than other people. So "85% of 40 power users" tells you what that group wants. It doesn't tell you what your user base wants.
+
+**2. "Wanting" something doesn't make it the top priority.** The survey shows that people would like dark mode. It doesn't show that they'd pick it over other things on the roadmap. Most features score high when you ask "do you want X?" with nothing to compare against. A priority argument has to show that dark mode beats the alternatives on impact relative to cost.
+
+**How to make the case stronger (pick what you can get before the meeting):**
+- **Wider data:** a short in-app poll or email survey to a random sample of all users, not just forum regulars.
+- **Forced ranking:** ask users to rank dark mode against 3 to 5 other roadmap candidates, or to split 100 points among them.
+- **Existing signals:** support tickets, feature-request votes, app store reviews that mention dark mode, and the share of users who already run their OS in dark mode.
+- **Cost:** a rough engineering estimate. Dark mode can be cheap or expensive depending on how your styling is set up, and that changes the priority math a lot.
+- **Outcome:** what metric should it move? Retention, session length, accessibility, competitive parity?
+
+**A draft justification that stays honest with what you have now:**
+
+> **Proposal: Evaluate dark mode as a top candidate for next quarter**
+>
+> **Signal:** In a survey of our 40 most active forum members, 85% (34 people) said they want a dark mode. This is a strong signal from our most engaged users, who are disproportionately influential in the community and most likely to churn if their needs aren't met.
+>
+> **Limitations:** This sample is small and skewed toward power users, and it measured desire, not priority relative to other work. It should be read as a strong hypothesis, not a conclusion.
+>
+> **Supporting context:** [Insert: related support tickets / feature-request votes / competitor parity / accessibility benefits, e.g. reduced eye strain and light sensitivity.]
+>
+> **Estimated cost:** [Insert engineering estimate.]
+>
+> **Recommendation:** Treat dark mode as a leading candidate. Before we commit, validate it in [1–2 weeks] with a broader user poll that ranks it against [other candidates]. If the result holds, schedule it for next quarter.
+
+This version is easier to defend in the meeting. You'll still get dark mode prioritized if the broader data supports it, and you won't lose credibility if someone points out the sampling problem. If you tell me what else is on the roadmap and what the data shows, I can rewrite it as a direct "this should be #1" argument.

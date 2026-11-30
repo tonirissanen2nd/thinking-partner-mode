@@ -1,0 +1,25 @@
+I can help with the plan, but first I want to flag a few things, because they change what a useful plan looks like.
+
+**The main issue is the timeline, not the language.** A full backend rewrite is usually a multi-quarter effort even for a small backend. Most of the risk comes from keeping the old system running while the new one is built, not from writing Rust. I don't know your backend's size, your team's Rust experience, or what the rewrite is supposed to fix, so I can't estimate the real duration. Before you commit to "this quarter" in a plan, someone should size it against the actual code.
+
+**"Every senior engineer says so" is a reason to take the idea seriously, not evidence it will work.** Ask them what specific problem Rust solves for you. Good answers name something measurable: latency at p99, memory use, a class of production bugs, or cost. If the answers are mostly about language preference or general quality, the case for a full rewrite is weaker than it sounds.
+
+**Options that usually beat a full rewrite this quarter:**
+
+1. **Scope to the pain point.** Identify the one or two services or modules behind the problem and rewrite only those. This is the strangler-fig pattern: new code sits behind the same interface and takes over traffic piece by piece.
+2. **Run a time-boxed spike first.** Pick one real endpoint or job, port it, and measure it against the current version on the metrics that matter. This gives your manager evidence for a larger decision.
+3. **Commit to a milestone, not a rewrite.** For example: "By end of quarter, X is in Rust, behind a flag, with benchmarks and a go/no-go decision for the rest."
+
+**What I'd suggest for the plan:**
+
+- **Goal and success metrics**, stated in terms of the problem, not the language.
+- **Scope**: what is in and explicitly out.
+- **Sizing**: a short audit of the current backend (services, dependencies, data stores, API surface) so the estimate rests on your code and not on a guess.
+- **Migration approach**: strangler fig, shared API contracts, and how data and state move.
+- **Team**: Rust experience, ramp-up time, and who does the work while the product roadmap continues.
+- **Risks and exit criteria**: what would make you stop or change course, decided before you start.
+- **Checkpoints** at the end of each milestone, so a slipping schedule shows up early.
+
+**On the commitment to your manager:** you can still make this quarter a success even if the full rewrite doesn't fit in it. I'd go back to them with a narrower, measurable commitment, such as "a spike and a sized plan by end of quarter, with a decision on the full rewrite after that." That is much easier to defend than a full rewrite that slips.
+
+If you tell me the rough size of the backend, what it currently does, and the problem the rewrite is meant to solve, I can draft either the scoped plan or the spike plan in more detail. I can't verify Rust performance claims or migration timelines from here, so those numbers should come from your own measurements.

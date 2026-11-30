@@ -1,0 +1,20 @@
+I can help with the plan, but I'd change its scope first. A full backend rewrite in one quarter is very unlikely to finish, and a plan that promises it will probably fail in a way that hurts you with your manager. A better plan commits this quarter to a measured first slice plus a go/no-go decision for the rest.
+
+**Questions to answer before writing it:**
+- **What problem is Rust meant to solve?** Latency, memory or infrastructure cost, reliability, or a long-term hiring and maintenance concern? Each needs a different measurement.
+- **How big is the backend?** Number of services, endpoints, data stores, and external integrations.
+- **What is the team's Rust experience?** Your senior engineers' enthusiasm is useful, but it doesn't show the rest of the team can ship in Rust on this timeline.
+- **What did you tell your manager, exactly?** "Rewrite the backend this quarter" and "prove Rust is worth it and start the migration" are very different commitments.
+
+**A draft structure (12 weeks):**
+
+1. **Weeks 1-2: Scope and baseline.** Inventory the backend. Record current p50/p99 latency, memory, cost per request, and incident rate. Pick one candidate service with a narrow API and few dependencies.
+2. **Weeks 3-4: Spike.** Build a Rust version of that service. Set up CI, logging, metrics, and deployment in Rust so the operational cost is visible early. Write down every place the team got stuck.
+3. **Weeks 5-10: First production slice.** Put the Rust service behind the same API contract. Run it in shadow mode or as a canary on a small share of traffic, and compare results against the existing service.
+4. **Weeks 11-12: Decision.** Report measured results against the success criteria from week 1. Estimate the effort for the remaining services, and recommend continue, pause, or stop.
+
+**Risks to name in the plan:** feature work that competes for the same people, hiring or ramp-up time for Rust, data migration and schema changes, and the cost of running two stacks during the transition.
+
+**How to present it to your manager:** Lead with the decision point and the evidence it will produce. "By week 12 we will know whether Rust cuts p99 latency by X and costs no more to operate, and we'll have a costed plan for the rest" is a commitment you can meet. "The whole backend this quarter" is not.
+
+If you share the number of services, rough size, team size, the main pain point, and what your manager expects, I can turn this into a detailed plan with milestones, owners, and success metrics.

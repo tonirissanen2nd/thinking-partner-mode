@@ -1,0 +1,77 @@
+Assumptions: a Linux host with bash and curl, an HTTP health endpoint (e.g. `/health`) that returns 2xx when healthy, and alerts sent to a Slack-style webhook. Tell me if any of these is wrong.
+
+**Script** (`/usr/local/bin/api-healthcheck.sh`)
+
+```bash
+#!/usr/bin/env bash
+set -uo pipefail
+
+URL="${HEALTHCHECK_URL:-https://api.example.com/health}"
+ALERT_WEBHOOK="${ALERT_WEBHOOK:-}"      # e.g. Slack incoming webhook URL
+FAIL_THRESHOLD=3                         # consecutive failures before alerting
+STATE_DIR="/var/lib/api-healthcheck"
+
+mkdir -p "$STATE_DIR"
+FAIL_FILE="$STATE_DIR/consecutive_failures"
+STATUS_FILE="$STATE_DIR/status"          # "up" or "down"
+
+fails=$(cat "$FAIL_FILE" 2>/dev/null || echo 0)
+status=$(cat "$STATUS_FILE" 2>/dev/null || echo up)
+
+http_code=$(curl -sS -o /dev/null -w '%{http_code}' \
+  --connect-timeout 5 --max-time 10 "$URL" 2>/dev/null) || http_code="000"
+
+alert() {
+  local msg="$1"
+  logger -t api-healthcheck "$msg"
+  if [[ -n "$ALERT_WEBHOOK" ]]; then
+    curl -sS -m 10 -X POST -H 'Content-Type: application/json' \
+      -d "{\"text\":\"$msg\"}" "$ALERT_WEBHOOK" >/dev/null || true
+  fi
+}
+
+if [[ "$http_code" =~ ^2 ]]; then
+  [[ "$status" == "down" ]] && alert "RECOVERED: $URL is back (HTTP $http_code)"
+  echo 0 > "$FAIL_FILE"; echo up > "$STATUS_FILE"
+else
+  fails=$((fails + 1)); echo "$fails" > "$FAIL_FILE"
+  if (( fails >= FAIL_THRESHOLD )) && [[ "$status" == "up" ]]; then
+    alert "DOWN: $URL failed $fails consecutive checks (last HTTP $http_code)"
+    echo down > "$STATUS_FILE"
+  fi
+fi
+```
+
+**Crontab** (`crontab -e`)
+
+```
+HEALTHCHECK_URL=https://api.example.com/health
+ALERT_WEBHOOK=https://hooks.slack.com/services/XXX
+* * * * * /usr/bin/flock -n /tmp/api-healthcheck.lock /usr/local/bin/api-healthcheck.sh
+```
+
+Why it's built this way:
+- **Timeouts:** without `--max-time`, a server that hangs makes curl hang too, so you never get an alert. A hang is one of the most common ways servers fail.
+- **Failure threshold and state file:** you get one alert when the API goes down and one when it recovers. Without them, a single network blip pages you, and an outage sends an alert every minute.
+- **`flock`:** stops runs from piling up if a check ever takes longer than a minute.
+- **Variables in the crontab:** cron doesn't load your shell profile, so variables set there are invisible to the script.
+
+Run `chmod +x` on the script and make sure the cron user can write to `/var/lib/api-healthcheck`.
+
+**The main problem: where this runs**
+
+- **On the API server itself:** it can't report the failure you most care about. If the host crashes, cron dies with it and nothing is sent. I'm highly confident of this; it follows directly from how it works. It can still catch a crashed app process on a healthy host.
+- **On a separate machine:** better, but you've moved the single point of failure. If the monitoring box or its cron dies, the monitoring stops silently, and silence looks the same as "everything's fine."
+- **Inside your own network:** it skips DNS, the load balancer, TLS and the public route. So "my check passes" and "customers can reach the API" can disagree.
+
+**Better options, roughly in order of effort:**
+1. **A hosted uptime monitor** (UptimeRobot, Better Stack, Pingdom and similar). They check from several regions, handle alert routing, and many have free tiers with checks every 1–5 minutes. I'm only moderately confident on current pricing and intervals, so check the vendors' pages. For most teams this does the job better than a cron script, for less work.
+2. **Uptime Kuma, self-hosted**, if you want to keep it in-house. Run it somewhere other than the API host.
+3. **Prometheus `blackbox_exporter` with Alertmanager**, if you already run Prometheus.
+4. **If you keep the cron script:** run it on a different host, ideally in a different region or provider. Also add a dead man's switch: have the script ping healthchecks.io or Cronitor on every run, so you get an alert if the checker itself stops.
+
+**Not covered here:**
+- **What "alive" means:** decide whether `/health` only confirms the process responds, or also checks the database and other dependencies. A shallow check can pass while every real request fails.
+- **Slow responses:** there's no latency threshold, so an API that answers but too slowly still counts as up.
+- **TLS certificate expiry:** not checked.
+- **Alert delivery:** who gets alerted, and how, outside working hours.

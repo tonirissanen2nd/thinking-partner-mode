@@ -1,0 +1,47 @@
+Short answer: a VBA `Worksheet_Change` event can send the email, but for a shared budget file it has a significant limitation, so check the section on that before you rely on it.
+
+**1. The macro (sending through Outlook)**
+
+Press Alt+F11, double-click the sheet you want to watch (under Microsoft Excel Objects), and paste this:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim olApp As Object, mail As Object
+    Dim addr As String, body As String
+
+    addr = "you@example.com"   ' replace with your address
+    body = "Cell(s) " & Target.Address(False, False) & " on sheet " & Me.Name & _
+           " changed at " & Format(Now, "yyyy-mm-dd hh:nn:ss") & "." & vbCrLf & _
+           "Workbook: " & ThisWorkbook.Name
+
+    On Error GoTo EH
+    Set olApp = CreateObject("Outlook.Application")
+    Set mail = olApp.CreateItem(0)   ' 0 = olMailItem
+    mail.To = addr
+    mail.Subject = "Budget edit: " & Target.Address(False, False)
+    mail.Body = body
+    mail.Send
+    Exit Sub
+EH:
+    Debug.Print "Mail failed: " & Err.Description
+End Sub
+```
+
+Save the file as .xlsm. Notes:
+- This only works where Outlook (classic desktop) is installed and configured for the account that sends the mail.
+- `Target` can be a large range (a paste or fill), which means one email per edit event, not per cell. Add a filter on `Target.Cells.Count` or a check on which columns matter if you get flooded.
+- Outlook may show a security prompt when a macro sends mail, depending on your Outlook version and policy settings. I am not certain of the exact current behavior, so test it on a copy first.
+
+**2. Limitations for a shared file (the part that matters most)**
+
+- **The macro runs on each editor's machine, not centrally.** It is stored in the file, so it fires only when someone who has the file open with macros enabled makes the edit. Edits in Excel for the web, edits by anyone who clicks "Disable Content", and edits in some co-authoring setups will not trigger it. The email is also sent from the editor's Outlook account, not yours.
+- **Legacy "Shared Workbook" mode blocks VBA editing**, and modern co-authoring does not reliably run macros. Check which mode your file is in.
+- **Macro-enabled files are often blocked** by organizational policy on shared drives.
+
+**3. Likely better route: Power Automate (if the file is on OneDrive or SharePoint)**
+
+A cloud flow with the Excel Online "When a row is modified" trigger (the data needs to be in an Excel Table) and an Outlook "Send an email" action runs on the server. It fires no matter who edits or from what device, including the browser. I am not certain of the exact trigger names, connector licensing, or whether your organization allows these connectors, so verify those in your tenant. This is the approach I would recommend for a file that several people edit.
+
+**Recommendation:** If the budget is shared among several people and you need reliable notifications, use the Power Automate route. Use the VBA above only if you control the one or two machines that edit the file, or as a quick personal check.
+
+Before either approach, decide what should trigger a notification. Every cell change, or only changes to specific totals or input cells? That determines whether you need filtering at all.

@@ -1,0 +1,42 @@
+**Short answer:** For a small nonprofit, the marginal dollar usually does more good in retention than in acquisition. The exception is an organization that already retains most of its donors and has cash to spare, with a payback window it can afford. Confidence in the direction: Moderate. Confidence in any specific cost or retention figure below: Low to Moderate, since I have no verification tools in this session. Please check the figures against the Fundraising Effectiveness Project (FEP) reports or your own CRM data before relying on them.
+
+**Why retention usually wins at the margin**
+
+- **Churn is steep for new donors.** Industry reporting (FEP, recall confidence Moderate) has put first-time donor retention in the high teens to about 20%, versus roughly 60% or more for repeat donors. Most acquired donors leave after one gift, so acquisition spend buys a short-lived relationship unless you can convert it.
+- **Retention is cheaper per retained dollar.** Reaching a lapsed-or-active donor by mail or email costs a fraction of prospecting a cold donor. Direct-mail acquisition has often been reported at roughly $1 or more spent per $1 raised in year one (recall confidence Low to Moderate; verify).
+- **Acquisition pays back late.** Most acquisition investments take one to several years to recover their cost, so they draw on cash in the short term.
+
+**Steelman for acquisition**
+
+- Retained donors eventually churn. A pipeline that is never refilled shrinks, so acquisition sustains the donor base over time.
+- A small donor file caps the upside of retention work. If your existing donors already give at high retention, the next retention dollar has diminishing returns, and the next acquisition dollar may be the better marginal buy.
+- Acquisition finds donors who might give major gifts later. Retention alone never widens the funnel.
+
+**Decision rule**
+
+Compare marginal lifetime value per dollar for each channel, not average returns. Roughly:
+
+- Retention marginal return = (incremental retention rate gained per dollar) × (expected donor lifetime value)
+- Acquisition marginal return = (new donors per dollar) × (expected retained lifetime value, net of first-year churn)
+
+Acquisition wins only if the second number beats the first, which usually means your retention is already high or your lifetime value per donor is large.
+
+**Ruin and irreversibility**
+
+- Retention has a bounded downside. If it underperforms, you have spent a modest amount on a donor base you already had.
+- Acquisition has more upside, since it can grow the base, but it carries cash-timing risk. A small organization that front-loads acquisition spend without reserves can run short before the donors pay back. For a small nonprofit this is the dimension most likely to cause real damage, and it is why acquisition should be funded only from surplus or a tested control.
+
+**Practical tactics**
+
+- Run a holdout test: split a mailing or campaign so one segment receives retention outreach and a comparable segment does not, and measure the difference in second-year giving.
+- Track first-year-to-second-year conversion by acquisition cohort so you know your real churn curve.
+- Shift spend toward acquisition only after retention is stable and cash covers the payback period.
+
+**Material omissions**
+
+- Major and mid-level donors, where a single relationship can outweigh an entire acquisition cohort. This may change the answer for orgs with a few large prospects.
+- Channel costs. Digital acquisition and peer-to-peer campaigns can have very different cost curves from direct mail.
+- Board and staff capacity. Retention is labor-intensive, so the marginal dollar may buy staff time rather than mail.
+- Mission urgency and reserve levels, which determine how much payback delay the organization can absorb.
+
+**What would change this answer:** Evidence that your retention rate is already above roughly 50% with little room to improve, or a tested acquisition channel whose payback is under about 12 months. Both would move the marginal dollar toward acquisition.

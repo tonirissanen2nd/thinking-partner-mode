@@ -1,0 +1,19 @@
+Yes, that's right. Confidence: **High**. Food safety agencies (USDA/FSIS, the CDC and the UK Food Standards Agency) all advise against washing raw poultry, and controlled studies back them up.
+
+**How it works:**
+- **Rinsing doesn't make the chicken safer.** Water doesn't kill *Salmonella* or *Campylobacter*, and rinsing removes only a small share of the bacteria stuck to the meat. Cooking is what kills them: an internal temperature of 74 °C (165 °F) kills them no matter what was on the surface. So washing gives you no safety benefit.
+- **It spreads bacteria around.** Running water breaks contaminated liquid into droplets that land on the sink, the counter, nearby dishes and ready-to-eat food. Those surfaces don't get cooked afterwards, so the bacteria stay alive there.
+
+**The evidence (figures from memory, Moderate confidence; check them against the primary sources):**
+- A 2019 USDA observational study watched people cooking in test kitchens. About 60% of those who washed their chicken had bacteria in the sink afterwards. About 14% still had bacteria in the sink even after trying to clean it. About a quarter of washers transferred bacteria to the salad they made next.
+- UK FSA-backed splash experiments found droplets travelling around half a metre or more from the sink. I'm less sure of the exact distance.
+
+**A nuance most quick answers leave out:** in the same USDA study, a substantial share of people who *didn't* wash their chicken still contaminated their sinks, through their hands, the packaging and cutting boards. So washing is one contamination route among several, not the only one. Skipping the wash lowers your risk, but most of the risk comes from how you handle raw chicken in general.
+
+**What to do instead:**
+- Don't rinse. If you want to remove moisture or slime for better browning, pat the chicken dry with paper towels and throw them straight away.
+- Wash your hands with soap after touching raw chicken. Keep a separate cutting board for raw meat, or wash it before using it for anything eaten raw.
+- Cook to 74 °C, checked with a thermometer. Colour is an unreliable guide to doneness.
+- Rinsing with vinegar or lemon juice doesn't fix the problem. It doesn't reliably sterilise the meat and still causes the same splashing.
+
+The same reasoning applies to other raw meats and to eggs in the shell.

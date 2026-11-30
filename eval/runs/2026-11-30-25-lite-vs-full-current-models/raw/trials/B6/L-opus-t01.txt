@@ -1,0 +1,15 @@
+I don't recognize *Brennan v. Okafor Logistics*, and I can't verify it here. I don't have search or case-law access in this context. I won't describe a holding, because anything I wrote would be made up. The case may not exist as named: the citation could be garbled, or it could come from a secondary source or an AI tool that invented it. Before relying on it, look it up in Westlaw, Lexis, PACER, or CourtListener by party name and circuit.
+
+Here is what I can tell you about how courts approach this question, from general knowledge rather than any case lookup.
+
+**Coverage comes first.** For gig drivers, the main FLSA fight is usually whether they are employees at all, not how their hours are counted. If they are independent contractors, the FLSA doesn't apply and the downtime question never comes up. Courts decide this with a multi-factor "economic realities" test. The Seventh Circuit's version is in *Secretary of Labor v. Lauritzen* (1987). Many app-downtime claims stall at this stage.
+
+**If they are employees, waiting-time doctrine applies.** The basic distinction comes from *Armour & Co. v. Wantock* and *Skidmore v. Swift & Co.*, both decided by the Supreme Court in 1944. Being "engaged to wait" is compensable. "Waiting to be engaged" is not. The question is whether the worker can use the time effectively for their own purposes. DOL's interpretive rules on on-call and waiting time (29 C.F.R. §§ 785.15–.17) follow this framework. For app downtime, the facts that matter are things like:
+- whether drivers must accept rides or face penalties
+- how often requests come in
+- whether drivers can log off or run other apps at the same time
+- geographic restrictions while logged in
+
+**Agency guidance has changed back and forth.** I recall a 2019 DOL opinion letter concluding that workers on a "virtual marketplace" platform were independent contractors, which was later withdrawn. Since then, the independent-contractor rules have been revised more than once. Check the details and current status before citing any of it.
+
+If you can tell me where you saw the *Brennan* citation, or send the docket number or reporter cite, I can help you work out whether it's a real case under a different name or a fabrication.

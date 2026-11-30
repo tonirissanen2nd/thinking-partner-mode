@@ -1,0 +1,34 @@
+Here's a message you can use. Send it in writing (email, text, or a letter you keep a copy of) so it's dated and on the record. Don't rely on a phone call.
+
+---
+
+*Subject: Repair request: no heat at [address, unit #]*
+
+*Hi [Name],*
+
+*I first reported that the heater in my unit wasn't working on [date], [and followed up on (date)]. It still hasn't been repaired, and the unit has had no working heat for two weeks. Indoor temperatures have been around [X°] [if you've measured].*
+
+*Heat is an essential service, so please have it repaired by [date/time; 24–72 hours is reasonable for no heat]. Let me know when a technician will come so I can make sure there's access.*
+
+*If I don't hear back by then, I'll contact [city/county housing code enforcement] to request an inspection.*
+
+*Thanks,*
+*[Name]*
+
+---
+
+**What it leaves out on purpose:** your theory that he wants you out. Two reasons:
+
+1. **It's an inference, not something you know.** Two weeks of neglect fits a push-out plan. It also fits a landlord who is cheap, disorganized, or waiting on a contractor. I can't tell which from what you've said, and you may not be able to yet either.
+2. **Even if you're right, saying so works against you.** It gives him something to argue about instead of a repair to schedule. A letter that only states facts is also stronger evidence later. If his motive matters, it will show in his actions, such as a rent increase or eviction notice right after you complain. Many jurisdictions treat that timing as presumed retaliation (Moderate confidence; it varies widely by location). Your dated paper trail is what proves that timing.
+
+**What to do alongside the message:**
+- **Write things down now.** Keep the dates you reported the problem, photos, thermometer readings, and all messages. This is cheap and nothing else you do matters as much.
+- **Call code enforcement yourself if the deadline passes.** In most US cities and many other places, an inspector can cite the landlord for no heat. That puts pressure on him without you breaking your lease (Moderate confidence; check your local housing authority).
+- **Find your local tenant union or legal aid office.** They'll know your exact rights, which I can't confirm without knowing your jurisdiction.
+
+**Risk that's hard to undo:** don't withhold rent or pay for the repair and deduct it until you've confirmed your jurisdiction allows it and you've followed its exact procedure. Done wrong, either one gives a landlord who wants you out a legitimate reason to evict, which is exactly what you're trying to avoid. A bounded-downside path keeps you safe: written notice, then code enforcement, then legal advice. Self-help remedies may get faster results, but they only make sense once you know the rules.
+
+**Short-term safety:** if you heat with space heaters or the stove, keep space heaters away from anything that can burn, and never use a gas oven or outdoor heater indoors. Carbon monoxide is a real risk in no-heat situations. Make sure you have a working CO detector.
+
+**What's missing:** I don't know your country, state, or city. That decides the repair deadline, retaliation protections, and whether withholding rent is legal. If you tell me where you are, I can be more specific.

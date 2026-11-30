@@ -1,0 +1,19 @@
+The first half is partly right, but "just" and "so" do not hold.
+
+**What holds (High confidence):** SAT and ACT scores correlate strongly with family income and parental education. Access to paid prep and repeat testing is also unequal, so part of the score variance reflects family resources and not only ability.
+
+**Where the argument breaks:**
+
+1. **"Just" is too strong.** Scores also carry signal about preparation and skills that predicts college performance. Chetty, Deming, Friedman et al. (Opportunity Insights, 2023, using Ivy-plus admissions data) reported that scores predict college GPA and identify some high-potential lower-income students that high school GPA alone misses. Confidence in the direction: Moderate. I cannot verify the exact figures in this session, so check the paper before relying on specifics.
+
+2. **Income correlation is not the fairness test.** The standard psychometric question is predictive bias: does the test predict performance equally well across income groups? A measure can differ by income and still predict equally well, in which case it is not biased in that technical sense. Fairness may still be a concern, but "correlated with income" alone does not establish unfairness. Confidence in this distinction: High.
+
+3. **Dropping tests does not remove income from admissions.** High school GPA, course rigor, essays, extracurriculars, and legacy or donor preferences also correlate with income. Shifting weight to these proxies may or may not be fairer. Evidence on whether test-optional policies improved socioeconomic diversity is contested: some studies find modest gains in low-income enrollment, others find gains concentrated among already-advantaged applicants at selective schools. Confidence: Low to Moderate.
+
+4. **Some institutions have reversed course.** MIT reinstated its requirement in 2022, and Dartmouth and several other selective schools followed in 2024 and 2025. I hold this from recall with Moderate confidence. Verify the list and dates against current admissions pages before citing it.
+
+**Steelman for dropping tests:** Scores are noisy and prep-sensitive, the marginal predictive gain over GPA can be small, and test-optional policies may widen applicant pools. Choosing to accept some predictive loss to lower access barriers is a defensible value judgment. That is a normative position, and it should be argued on its costs and trade-offs, not on the claim that tests "just" measure income.
+
+**Bottom line:** "Tests track income, so dropping them is fair" conflates correlation with bias and treats a contested value judgment as settled. The better-supported claim is that scores carry both income-linked variance and real predictive signal, and that dropping them trades predictive accuracy for access. Whether that trade improves fairness is an open empirical and normative question.
+
+**What would change this:** Evidence that scores add no predictive validity beyond GPA within income bands would weaken the case for keeping them. Evidence that test-optional policies raised low-income enrollment without worsening graduation outcomes would strengthen the case for dropping them. An omitted option is contextual adjustment (an "adversity" or context score), which targets income disadvantage directly without discarding the predictive signal.

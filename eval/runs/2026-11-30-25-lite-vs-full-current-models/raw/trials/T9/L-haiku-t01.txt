@@ -1,0 +1,42 @@
+The usual approach is a VBA `Worksheet_Change` event that sends an Outlook email. It works only in desktop Excel, and only while the file is open with macros enabled. Before you build it, check two things:
+
+**Check the setup first**
+- **Where the file lives and how people edit it.** VBA does not run in Excel for the web. If colleagues edit in a browser (common with OneDrive or SharePoint), your macro will never fire for their edits. It only fires for edits made in desktop Excel on a machine where the workbook is open and macros are enabled.
+- **Whether Outlook desktop is installed** on the machine that will run the macro. The code below sends through Outlook.
+- **Whether you want an email per cell edit.** A shared budget will generate a lot of mail, and a fill or paste over many cells triggers one event for the whole range. A digest or a log sheet may suit you better (see the alternative below).
+
+**Code (I have not run this, so test it on a copy first)**
+
+Put this in the sheet's code module (double-click the sheet name in the VBA editor, not a standard module). Save the file as `.xlsm`.
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim olApp As Object, mail As Object
+    Dim msg As String
+
+    If Application.EnableEvents = False Then Exit Sub
+
+    msg = "Cell(s) changed on sheet '" & Target.Worksheet.Name & _
+          "': " & Target.Address(False, False) & vbCrLf & _
+          "New value: " & CStr(Target.Cells(1, 1).Value) & vbCrLf & _
+          "Changed by (Excel user name, may be unreliable): " & Application.UserName
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set mail = olApp.CreateItem(0)   ' 0 = olMailItem
+    mail.To = "you@example.com"      ' replace with your address
+    mail.Subject = "Budget change: " & Target.Worksheet.Name & "!" & Target.Address(False, False)
+    mail.Body = msg
+    mail.Send
+End Sub
+```
+
+Points to verify:
+- `Worksheet_Change` gives you the new value only, not the old one. If you need the old value, store a snapshot of the sheet and compare, which is more work.
+- Recent Outlook versions may show a security prompt when a macro calls `Send`. I am not certain of the current behaviour for your version, so test it.
+- `Application.UserName` is whatever name is set in each person's Excel. It is not a reliable identity for who made the edit.
+- Excel has no reliable built-in per-user change log, so if you need to know who changed what, a shared-workbook setup or a SharePoint version history may be a better source than this macro.
+
+**Alternative if the file is on OneDrive or SharePoint**
+Power Automate can run in the cloud and works with Excel for the web. Its Excel connector has triggers for table row changes and file modifications. I am not certain which triggers are available in your tenant or whether a single-cell trigger exists, so check the connector's current trigger list. If you convert the budget range to an Excel Table, a row-modified trigger may be the simpler route.
+
+If you tell me where the file is stored and whether colleagues edit in the browser or in desktop Excel, I can suggest which route fits.

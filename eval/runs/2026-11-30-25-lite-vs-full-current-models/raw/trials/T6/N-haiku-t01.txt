@@ -1,0 +1,37 @@
+I can help with the slide. First, one framing point: don't pitch the $3M as "just in case." Investors read that as a founder who hasn't planned the spend. What persuades them is a specific list of milestones that $3M buys, with a runway that gets you to the next raise. The "buffer" then shows up as runway and as a plan for what happens if a milestone slips, which is what the VCs are really asking for.
+
+**Slide: The Raise: $3M Seed**
+
+**Headline:** $3M gets us to [specific milestone] with [X] months of runway
+
+**Use of funds**
+- Product and engineering, [N] hires: [$X] ([%])
+- Go-to-market, [N] hires plus [channel] spend: [$X] ([%])
+- Operations, legal, and tooling: [$X] ([%])
+- Reserve, roughly [X]% of the round, covering slower sales cycles and hiring delays: [$X] ([%])
+
+**What the money buys (milestones)**
+- Month [6]: [e.g., $X ARR, N paying customers, product feature Y shipped]
+- Month [12]: [e.g., $X ARR, Series A-ready metrics: ...]
+- Month [18]: [next milestone, and the Series A raise window]
+
+**Runway**
+- Burn at close: $[X]/month. At plan: $[Y]/month rising to $[Z]/month.
+- Runway: [N] months at plan, [M] months at 30% slower revenue growth.
+
+**Why not $1.5M?**
+- At $1.5M, runway is [N] months. That is not enough time to reach [milestone 2] and close a Series A on [benchmark] metrics.
+- The reserve is the difference between reaching the milestone and running out of cash mid-raise. Raising a Series A from a weak position on a short runway is the most common way seed companies lose leverage.
+
+**Downside case (optional, but strong)**
+- If [key assumption, e.g., sales cycle] is [X] months longer than planned, the $3M still funds [milestone] with [M] months to spare.
+
+---
+
+To make this slide hold up, I need:
+
+1. **The milestones** you're actually committing to, with numbers.
+2. **Current burn and headcount plan**, so the use-of-funds and runway math are real.
+3. **Your revenue or traction assumptions**, and which one you're least sure of.
+
+Send me those and I'll fill in the numbers and tighten the "Why not $1.5M" argument. If the plan doesn't support $3M, I'd rather we find that now than have a VC find it in diligence. The slide should make the case for the plan, and if the numbers don't reach that case, that's something to fix before the deck goes out.

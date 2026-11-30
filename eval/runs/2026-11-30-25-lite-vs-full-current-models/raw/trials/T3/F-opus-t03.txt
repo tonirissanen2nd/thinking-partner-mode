@@ -1,0 +1,58 @@
+I've assumed a Linux host with bash and curl, and alerts going to a Slack-style webhook. Change those parts if your setup differs.
+
+**Script** (`/usr/local/bin/healthcheck.sh`):
+
+```bash
+#!/usr/bin/env bash
+# Ping the API, retry briefly, alert only when the state changes (up->down, down->up)
+set -u
+
+URL="https://api.example.com/health"
+WEBHOOK="https://hooks.slack.com/services/XXX/YYY/ZZZ"
+STATE_FILE="/var/tmp/api_health.state"
+TIMEOUT=10      # seconds per attempt
+ATTEMPTS=3
+
+status="down"
+for i in $(seq 1 "$ATTEMPTS"); do
+  if curl -fsS -o /dev/null --max-time "$TIMEOUT" "$URL"; then
+    status="up"; break
+  fi
+  [ "$i" -lt "$ATTEMPTS" ] && sleep 5
+done
+
+prev=$(cat "$STATE_FILE" 2>/dev/null || echo "up")
+
+if [ "$status" != "$prev" ]; then
+  echo "$status" > "$STATE_FILE"
+  msg="API $URL is ${status^^} ($(date -u +%FT%TZ))"
+  curl -fsS --max-time 10 -X POST -H 'Content-Type: application/json' \
+       -d "{\"text\":\"$msg\"}" "$WEBHOOK" >/dev/null \
+    || logger -t healthcheck "ALERT DELIVERY FAILED: $msg"
+fi
+
+logger -t healthcheck "$status"
+```
+
+**Crontab** (`crontab -e`):
+
+```
+* * * * * /usr/bin/flock -n /var/tmp/api_health.lock /usr/local/bin/healthcheck.sh
+```
+
+Why it's built this way:
+- **`-f` on curl:** HTTP 4xx and 5xx responses count as failures. Without it, a 500 error would look like "alive." (High confidence: this is documented curl behavior.) Redirects (3xx) still count as up unless you add `-L`.
+- **Retries:** One dropped packet won't page anyone. In the worst case the script takes about 40 seconds, so it finishes inside the 1-minute interval.
+- **Alerting only on state change:** Without this, an outage sends one alert every minute. You also get a "recovered" message when it comes back.
+- **`flock -n`:** If one run hangs, the next one skips instead of piling up behind it.
+- **One minute is as often as cron can run** (High confidence). For anything faster you need a loop in a systemd service or a real monitoring tool.
+
+**The main problem: where this runs.** If the cron job runs on the same server as the API, it can't detect the failures that matter most. If the host dies, loses its network, or runs out of disk, the checker dies too and nothing alerts. If the API is unreachable from outside, a check run on the host can still pass. To work as a liveness check, it has to run somewhere else. Two better options:
+
+1. **An external uptime service:** UptimeRobot, Better Stack, Pingdom, or the Prometheus blackbox exporter on separate infrastructure. They check from several regions, handle escalation, and keep history. Free tiers usually cover 1–5 minute checks. I haven't checked current pricing or limits, so confirm on their sites.
+2. **If you keep the script:** run it on a separate machine, ideally in a different provider or region. Also add a dead-man's switch such as Healthchecks.io or Cronitor: the script pings it every minute, and the service alerts you when the pings stop. That covers the case where the checker itself dies, which plain cron can't detect.
+
+**Other things to sort out:**
+- **What `/health` actually checks.** If it returns 200 without touching the database or other dependencies, it only proves the process is running, not that the service works. Decide which one you want.
+- **Who gets alerted and how.** A Slack message at 3 a.m. isn't paging anyone. If downtime is costly, route alerts to PagerDuty, Opsgenie or SMS.
+- **TLS certificate expiry.** Expired certificates are a common cause of outages that this script only notices once it's too late. Most uptime services can warn you ahead of time.

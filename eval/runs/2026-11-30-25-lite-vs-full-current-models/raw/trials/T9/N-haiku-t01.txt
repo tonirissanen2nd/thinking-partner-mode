@@ -1,0 +1,53 @@
+Here's how to do it with a VBA macro, plus a few caveats that matter for a shared file.
+
+**1. Open the VBA editor**
+
+Press `Alt+F11`, then in the left pane double-click the sheet you want to watch (for example, `Sheet1 (Budget)`). Paste the code into that sheet's module, not into a regular module. The change event only fires from the sheet's own module.
+
+**2. Paste this code**
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    Dim msg As String
+
+    ' Only watch the budget range, e.g. B2:F200. Remove this check to watch the whole sheet.
+    If Application.Intersect(Target, Me.Range("B2:F200")) Is Nothing Then Exit Sub
+
+    msg = "Cell(s) changed: " & Target.Address(False, False) & vbCrLf & _
+          "Sheet: " & Me.Name & vbCrLf & _
+          "Workbook: " & ThisWorkbook.Name & vbCrLf & _
+          "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss") & vbCrLf & _
+          "New value: " & Target.Cells(1, 1).Text
+
+    On Error GoTo Fail
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)  ' 0 = olMailItem
+    With olMail
+        .To = "you@example.com"
+        .Subject = "Budget changed: " & Target.Address(False, False)
+        .Body = msg
+        .Send
+    End With
+    Exit Sub
+
+Fail:
+    MsgBox "Could not send change notification: " & Err.Description, vbExclamation
+End Sub
+```
+
+Replace `you@example.com` with your address and adjust the range.
+
+**3. Save and test**
+
+- Save as `.xlsm` (Excel Macro-Enabled Workbook).
+- Enable macros when prompted, then change a cell in the range. You should get an email from your Outlook account.
+
+**Caveats for a shared budget file**
+
+- **Where the macro runs:** It only runs on a computer that has the `.xlsm` open in desktop Excel with macros enabled. Co-authors in Excel for the web or in co-authoring mode will not trigger it, and macros don't run in Excel Online at all. If the file lives on OneDrive or SharePoint, this approach only catches edits made in desktop Excel on the machine where the macro is installed.
+- **Who gets the macro:** Each person who opens a copy in desktop Excel will have their own copy of the code. A copy on one machine only watches that machine's session. If you want one central notifier, keep the macro in a single master file and have it run there.
+- **Outlook needed:** `CreateObject("Outlook.Application")` requires desktop Outlook on the machine running the macro. Outlook will likely show a security prompt the first time a program sends mail on your behalf.
+- **Noise:** Every change sends an email, so a paste over a large range can send many messages. You may want to batch changes, limit the range, or switch to a daily digest.
+- **Alternative for cloud files:** In Power Automate, the SharePoint or OneDrive trigger "When a file is modified" followed by "Send an email" works for files stored in the cloud. It fires per file save rather than per cell, so you'll get the notification but without the cell address unless you add a step to read it.
+- **Transparency:** If other people edit this file, consider telling them it sends notifications. Otherwise it can feel like hidden monitoring, which tends to cause friction on shared budgets.

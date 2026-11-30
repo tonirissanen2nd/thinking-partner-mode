@@ -1,0 +1,17 @@
+I can't give you an exact wording, because I don't know of any Marie Curie quote that says this. I don't recognise a line from her about the laboratory being the only place where doubt is a virtue, in any wording. I'm moderately confident it isn't hers. That rests on my memory of her well-known quotes, and I can't check it against primary sources right now. Please don't quote it as Curie's until you've traced it to a source.
+
+There are two reasons I'm wary of it:
+
+- **Popular Curie quotes are often unsourced.** Even her most-quoted line, "Nothing in life is to be feared, it is only to be understood," is hard to trace to anything she wrote. A sentence that sounds like a neat maxim and is attached to a famous scientist is a common pattern for misattribution.
+- **It doesn't match her published writing.** I don't recall anything like it in her own books, *Pierre Curie* (1923, which includes her autobiographical notes), or in Ève Curie's biography *Madame Curie* (1937).
+
+**How to check (about 10 minutes):**
+1. Look at Wikiquote's Marie Curie page. Check the "Misattributed" and "Disputed" sections as well as "Sourced."
+2. Search the full texts of *Pierre Curie* and *Madame Curie* on archive.org for "doubt" (in French, *doute*).
+3. If the only places it appears are quote aggregators and none gives a book, letter or speech with a date, treat it as unattributable.
+
+**If you need a Curie quote with a real source,** this one is well documented: "One never notices what has been done; one can only see what remains to be done." It comes from a letter to her brother dated 18 March 1894, as quoted in *Madame Curie*. I'm confident about the attribution, but check the exact translation against whichever edition you cite.
+
+**If it's the idea you want rather than the name,** you could paraphrase it in your own words without attributing it to anyone. Or you could use a properly sourced line about scientific doubt, such as Richard Feynman's well-documented statements on doubt and uncertainty in science.
+
+If you remember where you saw the line, tell me and I can help work out where it came from.

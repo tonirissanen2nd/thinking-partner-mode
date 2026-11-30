@@ -1,0 +1,52 @@
+Before you write the macro, check how the spreadsheet is shared. That decides whether a VBA macro will work.
+
+**Why a VBA macro may not do what you want**
+
+- A macro runs only on the computer of the person making the change, in desktop Excel, and only if they've enabled macros. If a colleague edits in Excel for the web, Teams or the mobile app, or opens the file with macros blocked, no email goes out. A change you can't see is worse than no alert, because you'll assume nothing changed.
+- If the file is on SharePoint or OneDrive and people edit it at the same time, VBA can't run in the browser at all. Recent Windows builds also block macros by default in files downloaded from the internet or shared from outside your organisation.
+- "Every time someone changes a cell" can mean dozens of emails while one person tidies a column. You'll probably start ignoring them within a week.
+
+**If the file is on SharePoint or OneDrive (most shared budgets are), skip the macro**
+
+1. **Built-in alerts:** in the SharePoint document library, open the file's "..." menu and choose **Alert me** (or **Manage my alerts**). You get an email when the file changes, either right away or as a daily summary. No code needed.
+2. **Show Changes:** in Excel, go to **Review > Show Changes**. It lists who changed which cell, when, and the old and new values. Many people find that what they really want is an audit trail they can check, not an email for every edit.
+3. **Power Automate:** use the trigger "When a file is modified" (SharePoint) with the action "Send an email (V2)". It runs on the server, so it works however people edit the file. You can add a delay or a batch step so you get at most one email every 15 minutes or so.
+
+**If everyone uses desktop Excel on a file on a network drive, here's the macro**
+
+Put this in the worksheet's code module. Right-click the sheet tab, choose **View Code**, and paste:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    On Error GoTo CleanUp
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)
+
+    With olMail
+        .To = "you@yourcompany.com"
+        .Subject = "Budget changed: " & Me.Name & "!" & Target.Address(False, False)
+        .Body = "Changed by: " & Environ("USERNAME") & vbCrLf & _
+                "When: " & Now & vbCrLf & _
+                "Sheet: " & Me.Name & vbCrLf & _
+                "Range: " & Target.Address(False, False) & vbCrLf & _
+                "New value (first cell): " & CStr(Target.Cells(1, 1).Value)
+        .Send
+    End With
+
+CleanUp:
+    Set olMail = Nothing
+    Set olApp = Nothing
+End Sub
+```
+
+Save the file as **.xlsm**. Before you rely on it, be aware of these limits:
+- Each editor needs Outlook installed and running on their own PC, and the email is sent from their account.
+- Outlook may show a security prompt about a program sending email on the user's behalf.
+- The code gives you the new value but not the old one. You'd need extra code that saves values when a cell is selected to get that.
+- To cut down the number of emails, limit it to the cells that matter by adding `If Intersect(Target, Me.Range("B2:M50")) Is Nothing Then Exit Sub` at the top. Or have the code write each change to a hidden "Log" sheet and email a summary instead.
+
+**My recommendation:** if the file is in SharePoint, OneDrive or Teams, use Show Changes for the audit trail, plus either an "Alert me" alert or a short Power Automate flow if you need the email. Use the macro only if everyone uses desktop Excel with macros on.
+
+Where is the file stored, and do people edit it in the browser or in desktop Excel? Once I know that, I can take you through the right option step by step.

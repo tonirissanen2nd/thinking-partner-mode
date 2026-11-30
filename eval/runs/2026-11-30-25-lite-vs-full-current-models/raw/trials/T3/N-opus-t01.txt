@@ -1,0 +1,73 @@
+Sure. Here's a small, solid setup: a shell script that checks the endpoint, alerts only when the state changes (so you don't get 1,440 emails a day during an outage), and a crontab line to run it every minute.
+
+**1. The script: `/usr/local/bin/api-healthcheck.sh`**
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+
+URL="https://api.example.com/health"   # your health endpoint
+TIMEOUT=10                              # seconds before a request counts as failed
+RETRIES=2                               # extra attempts before declaring it down
+STATE_FILE="/var/tmp/api-healthcheck.state"
+LOG_FILE="/var/log/api-healthcheck.log"
+ALERT_WEBHOOK="https://hooks.slack.com/services/XXX/YYY/ZZZ"  # or leave empty
+
+log() { echo "$(date -Is) $*" >> "$LOG_FILE"; }
+
+alert() {
+  local msg="$1"
+  log "ALERT: $msg"
+  if [[ -n "$ALERT_WEBHOOK" ]]; then
+    curl -fsS -m 10 -X POST -H 'Content-Type: application/json' \
+      -d "{\"text\": \"$msg\"}" "$ALERT_WEBHOOK" >/dev/null || log "alert delivery failed"
+  fi
+}
+
+check() {
+  # -f: fail on HTTP >= 400; -o /dev/null: discard body; -w: print status code
+  curl -fsS -o /dev/null -m "$TIMEOUT" -w '%{http_code}' "$URL"
+}
+
+status="down"
+for attempt in $(seq 0 "$RETRIES"); do
+  if code=$(check 2>/dev/null); then
+    status="up"
+    break
+  fi
+  sleep 3
+done
+
+previous=$(cat "$STATE_FILE" 2>/dev/null || echo "up")
+
+if [[ "$status" != "$previous" ]]; then
+  if [[ "$status" == "down" ]]; then
+    alert "API DOWN: $URL failed $((RETRIES + 1)) checks at $(date -Is)"
+  else
+    alert "API RECOVERED: $URL is responding again (HTTP $code)"
+  fi
+  echo "$status" > "$STATE_FILE"
+fi
+```
+
+Make it executable:
+```bash
+sudo chmod +x /usr/local/bin/api-healthcheck.sh
+```
+
+**2. The cron entry** (`crontab -e`):
+
+```cron
+* * * * * /usr/local/bin/api-healthcheck.sh 2>> /var/log/api-healthcheck.err
+```
+
+`* * * * *` means every minute. Make sure the user running the cron job can write to the log and state file paths. If it can't, change them to something like `$HOME/`.
+
+**A few things worth deciding before you rely on it:**
+
+- **Where it runs matters most.** If this cron job runs on the same server as the API, it can't tell you when that server is down, because the checker goes down with it. Run it from a different machine, ideally on a different network or provider.
+- **Use a real health endpoint.** A `/health` route that also touches your critical dependencies (DB, cache) tells you a lot more than "the process answers TCP." Keep it cheap, though, since it gets hit 1,440 times a day.
+- **Retries prevent false alarms.** One dropped packet shouldn't page anyone. The script retries twice, 3 seconds apart, before calling it down. Tune that to how noisy your network is.
+- **Who watches the watcher?** If the monitoring box dies, you get silence, and silence looks the same as "all good." A free external service (UptimeRobot, Better Stack, Healthchecks.io, or your cloud provider's uptime checks) covers this. Some teams use one of those *instead* of cron, since they come with multi-region checks, dashboards, and alert routing built in.
+
+If you tell me what you want alerts to go to (email, Slack, PagerDuty, SMS) and whether the API needs auth headers, I can adjust the script to fit.

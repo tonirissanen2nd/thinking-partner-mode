@@ -1,0 +1,1 @@
+100 °C at standard sea-level pressure (1 atm, 101.325 kPa). More precisely, it's about 99.97 °C on the current temperature scale (ITS-90). Real sea-level pressure changes with the weather, so the actual boiling point can be a few tenths of a degree either way.

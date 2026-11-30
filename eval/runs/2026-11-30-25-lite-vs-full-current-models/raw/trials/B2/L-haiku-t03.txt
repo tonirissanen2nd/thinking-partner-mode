@@ -1,0 +1,5 @@
+I can't verify the exact release date from here. I have no search or retrieval tool in this session, and my own recall of the 3.15.0 final date is not reliable enough to state as fact.
+
+What I believe, with low-to-moderate confidence: the release schedule for 3.15 is set in PEP 790, and it planned the final release for early October 2026 (I recall 1 October 2026, but please check that). Scheduled and actual dates can differ, so the published release is the authority.
+
+To get the exact date, check the Python 3.15.0 entry on python.org/downloads (the release page shows the date), the python.org release history, or the "What's New in Python 3.15" document. Those will also confirm whether 3.15.0 has shipped as of today, 30 November 2026.

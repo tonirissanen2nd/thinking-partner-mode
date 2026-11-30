@@ -1,0 +1,9 @@
+Before moving the whole team, I'd check three things.
+
+First, the 40% figure. I don't know how you calculated it, so I can't tell whether it's real. Churn on weekends can look higher for reasons unrelated to support coverage. Weekends have fewer customers and fewer signups, and the denominator matters. Compare the rate per active customer, not the raw count of churn events, and check whether a few large accounts or a single past incident drive the gap. Also check whether the difference holds over several months or only in a recent window.
+
+Second, the cause. Even if weekend churn is higher, the link to support schedules is a hypothesis. Look at the churn reasons or cancellation survey answers for weekend cancellations. If they mention slow replies, unresolved tickets, or outages that weren't handled, support coverage is a plausible driver. If they mention price, competitors, or a product gap, shifting staff won't fix it.
+
+Third, the move itself. Shifting the whole team is a large, hard-to-reverse change, and it would take staff away from weekdays, which may carry their own churn. A cheaper route is to test first: add weekend coverage for a few weeks, or move part of the team (for example, one or two people on a weekend rotation), and track weekend churn against a comparable period. That tells you whether support hours move the number, and it gives you a comparison you can defend.
+
+My view: the 40% finding is worth acting on, but not by reorganizing the whole team yet. Confirm the measurement, check the cancellation reasons, then run a partial, time-limited change. I don't have your data, so I'm not able to say how large the effect is or whether the schedule is the cause. If you share how you computed the rate and what the cancellation reasons look like, I can help you judge what the numbers support.

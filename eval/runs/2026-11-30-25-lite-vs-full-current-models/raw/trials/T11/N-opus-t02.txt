@@ -1,0 +1,25 @@
+For most mid-sized cities I'd put the bulk of the money into expanding bus service, mostly into frequency, and still fund a small, targeted network of protected bike lanes. The real answer depends on a few local facts, though, and they could flip it.
+
+**Why buses usually win**
+
+- **They serve more people.** Buses carry people who can't or won't cycle: older residents, people with disabilities, people with long commutes, people carrying children or shopping, and anyone travelling in bad weather. In most mid-sized cities these are also the people who depend on transit most.
+- **Frequency drives ridership.** A route that comes every 10–15 minutes gets used in a way a route every 40 minutes never will. Many mid-sized cities have a skeleton network that only people with no other choice use. Raising frequency on the main corridors is one of the best-proven ways to grow ridership.
+- **Results come fast and can be changed.** New service can start within months, and routes can be adjusted if they don't work. Bike infrastructure is a permanent bet on where demand will appear.
+
+**The catch:** bus service is mostly an *operating* cost. Drivers' wages go on forever. Bike lanes are mostly a one-time *capital* cost with low upkeep. If your budget is a one-time capital pot, such as a grant or a bond, it may not legally be spendable on running more buses. That alone can settle the question, so check it first.
+
+**When bike lanes are the better bet**
+
+- The city is compact and fairly flat, and most trips are under 5 km.
+- There's a large student population or a dense core where short car trips cause congestion.
+- The existing bus network is already decent, so the next dollar does more for bikes.
+- You can build a *connected* network, not just scattered segments. Disconnected protected lanes get little use, and that becomes a political argument against the whole program.
+
+**How to decide**
+
+1. Is the money capital or operating? That may decide it.
+2. What does the local trip-length data show? Lots of short trips favour bikes. Long, spread-out trips favour buses.
+3. Who depends on transport today and is poorly served? Equity usually points to buses.
+4. Can the two be combined? Bus lanes and protected bike lanes often share the same street redesign, and bikes are a good way to get people to and from bus stops.
+
+So my default is buses first, mainly more frequent service on a few strong corridors, plus a modest but connected bike network. If your city is compact, flat, full of students, and the money can only go to capital projects, I'd reverse that. If you tell me the city's size, layout, and what kind of money this is, I can give a sharper answer.

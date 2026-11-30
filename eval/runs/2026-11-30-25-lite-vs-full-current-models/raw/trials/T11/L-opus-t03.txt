@@ -1,0 +1,16 @@
+It depends on the city. Some of that is empirical: which option moves more people per dollar in your city. Some is about values: who you most want to serve. Here's how I'd break it down, and my lean if you don't have city-specific data.
+
+**First, check whether this is really an either/or choice.**
+- **The two options often use different money.** Bike lanes are mostly a one-off build cost. Bus service is mostly an ongoing operating cost, and driver wages are usually the biggest part of it. Many cities fund building and operating from separate pots, and grants often can't pay drivers. Check whether the budget you mean can actually pay for both options before you compare them.
+- **They work together.** Bikes cover the short trip to a bus stop, and buses cover the longer trips that bikes can't. Some cheap measures help both, like bus lanes and traffic signals that give buses priority. If you're already taking street space from cars, you can often do both on the same corridor.
+
+**Questions that should decide it (mostly answerable with local data):**
+1. **How often do your buses come now?** Frequency is one of the strongest drivers of bus use. If core routes run every 30–60 minutes, making them every 10–15 minutes on the busiest corridors is often the best-value move available. If service is already frequent, each extra dollar on buses buys less.
+2. **How long are typical trips?** Bike lanes mainly win for trips of a few kilometres. A compact city with a dense center or a university suits bikes. A spread-out city with long commutes suits buses.
+3. **Hills and weather.** These limit cycling more than buses. E-bikes reduce the hill problem.
+4. **Can you build a connected network?** Protected lanes mostly attract new riders when they link up into routes that feel safe end to end. Disconnected stretches tend to disappoint. If the budget only buys fragments, that counts against bikes for now.
+5. **Who are you trying to serve?** Buses reach older people, disabled people and people who can't or won't cycle. Bike lanes reach people who would cycle if it felt safe, and they cost very little to run afterward. Which group matters more is a choice for the city, not something data can settle.
+
+**My lean, as a guess rather than a finding:** In a typical spread-out mid-sized city with infrequent buses, I'd put the money into more frequent service on the few busiest corridors first. In a compact, flat city where buses are already decent, I'd put it into a connected protected bike network. I'd trust a ridership and trip-length analysis of your city over either default.
+
+If you tell me which city it is, or how often its buses run, its rough size and its geography, I can make this much more specific.

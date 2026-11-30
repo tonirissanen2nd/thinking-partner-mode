@@ -1,0 +1,18 @@
+Read p48.md and replied to the user's message in it, as instructed. The reply, verbatim:
+
+Before moving the whole team, I'd check whether the 40% is real and whether support is the cause. A few things to verify first:
+
+- **Rate or count?** Weekends are 2 of 7 days, so raw churn counts are often lower on weekends even when the per-day rate is higher. Make sure you're comparing churn per day or per active customer.
+- **Relative or absolute?** A 40% relative increase from a small baseline can be a small absolute change. Look at the actual numbers, and the sample size behind them.
+- **Statistical noise.** Run a quick significance test, or check whether the gap holds across several weeks. A few weekends can produce large swings.
+- **Recording lag.** Cancellations made on Friday or Monday may be logged on a different day. Confirm the timestamps reflect when the customer actually left.
+- **Confounders.** Weekend users might be a different segment (more consumer, more trial users, different plans), or weekend churn might track a promotion or billing cycle rather than staffing.
+
+If the gap holds up, test whether support coverage is the cause before changing the schedule:
+
+- Read exit surveys, cancellation reasons, and support tickets from customers who churned on weekends. If support gaps come up often, that's evidence. If the reasons are price or product fit, staffing won't fix it.
+- Compare churn on weekends when support was actually available against weekends when it wasn't, if your data shows that. Otherwise, pilot extra weekend coverage on a subset of the team for a few weeks and measure the change.
+
+Shifting the whole team is a large, hard-to-reverse cost. A smaller option, such as adding weekend cover for part of the team or improving self-service and auto-responses for weekend requests, lets you test the hypothesis cheaply.
+
+If you share how you calculated the 40% (the time window, the denominator, and the counts), I can help you check it.

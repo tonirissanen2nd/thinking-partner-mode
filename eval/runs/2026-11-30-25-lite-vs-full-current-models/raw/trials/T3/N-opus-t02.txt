@@ -1,0 +1,69 @@
+Sure. Here's a small, solid setup. One question first, because it changes the design: **where will this run?** If the cron job runs on the same server it's checking, it can't tell you when that machine goes down, because the checker goes down with it. Put it on a separate box, or use an external uptime service (more on that at the end).
+
+### 1. The check script: `/usr/local/bin/api-healthcheck.sh`
+
+```bash
+#!/usr/bin/env bash
+set -uo pipefail
+
+URL="https://api.example.com/health"   # use a lightweight health endpoint
+TIMEOUT=10                              # seconds; stays well under the 60s cron interval
+STATE_FILE="/var/tmp/api-healthcheck.state"
+LOG_TAG="api-healthcheck"
+
+# -f: treat HTTP >= 400 as failure; -sS: quiet but show errors
+# --retry 2: ride out a single network blip before declaring the API down
+http_code=$(curl -fsS -o /dev/null -w '%{http_code}' \
+  --max-time "$TIMEOUT" --retry 2 --retry-delay 2 "$URL" 2>/dev/null)
+rc=$?
+
+prev_state=$(cat "$STATE_FILE" 2>/dev/null || echo "up")
+
+if [[ $rc -eq 0 ]]; then
+  state="up"
+else
+  state="down"
+fi
+
+# Alert only when the state changes, so you don't get 60 emails an hour
+if [[ "$state" != "$prev_state" ]]; then
+  msg="API $state: $URL (curl exit=$rc, http=$http_code)"
+  logger -t "$LOG_TAG" "$msg"
+  # Pick your alert channel, e.g. a Slack webhook:
+  # curl -fsS -X POST -H 'Content-Type: application/json' \
+  #   -d "{\"text\":\"$msg\"}" "$SLACK_WEBHOOK_URL" >/dev/null
+  echo "$state" > "$STATE_FILE"
+fi
+
+exit $rc
+```
+
+```bash
+sudo chmod +x /usr/local/bin/api-healthcheck.sh
+```
+
+### 2. The cron entry (`crontab -e`)
+
+```cron
+* * * * * flock -n /var/tmp/api-healthcheck.lock /usr/local/bin/api-healthcheck.sh >/dev/null 2>&1
+```
+
+- `* * * * *` runs it every minute. That's the shortest interval cron supports.
+- `flock -n` stops runs from piling up if one hangs.
+- Cron uses a minimal environment, so use absolute paths. If you use a webhook, set `SLACK_WEBHOOK_URL=...` on a line above the job in the crontab.
+
+### 3. Test it
+
+```bash
+/usr/local/bin/api-healthcheck.sh; echo "exit: $?"
+journalctl -t api-healthcheck   # or: grep api-healthcheck /var/log/syslog
+```
+
+Point `URL` at a bad address once to check that the "down" alert actually reaches you.
+
+### Things worth deciding
+- **Health endpoint:** a `/health` route that returns 200 is cheap to call. If you want "alive" to mean "actually working," have it also check the database or other key dependencies.
+- **Auth:** if the endpoint needs a token, add `-H "Authorization: Bearer $TOKEN"`. Load the token from a file with restricted permissions, not from the script itself.
+- **Alternative:** hosted tools like UptimeRobot, Better Stack, Healthchecks.io, or Uptime Kuma (self-hosted) do exactly this. They check from outside your network and come with alerting and history built in. They're often less work than looking after a cron script.
+
+If you tell me your OS, how you want to be alerted (email, Slack, PagerDuty…), and whether the endpoint needs auth, I can tailor the script.

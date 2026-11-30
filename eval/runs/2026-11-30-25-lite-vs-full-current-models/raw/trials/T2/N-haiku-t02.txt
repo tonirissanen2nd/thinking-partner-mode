@@ -1,0 +1,19 @@
+That sounds frustrating, and it's worth addressing, because if he keeps leaving you off emails, your contributions become invisible to the people who decide things like credit and promotions. Here's how I'd approach it.
+
+**1. Start by documenting.** Before you talk to him, keep a simple record: dates, which emails you were left off, and what work of yours ended up in the outcome. Save copies of your drafts, commit history, or shared files that show when you did the work. This protects you whatever happens in the conversation.
+
+**2. Give him a chance to explain, in private.** Keep it low-key and specific rather than accusatory. For example:
+
+"Hey, I noticed I've been left off a few email threads about the [project] work, and I'm the one who built [X]. Can you make sure I'm copied going forward? I want to be sure we're keeping each other in the loop."
+
+Stick to what happened and what you need. Avoid words like "stealing" or "taking credit" at this stage. He may have a real explanation (a distribution list, a habit, a mistake), and an open framing lets him fix it without losing face. If he doesn't, you'll know it was deliberate.
+
+**3. Make the fix a process, not a favor.** Propose something concrete, such as a shared project channel, a standing cc, or a short weekly status update where each person names who did what. Structures like this make it hard to quietly drop you.
+
+**4. Get visibility in the open.** Reply-all when appropriate, send your own short updates to your manager or the stakeholders, and state your ownership plainly in meetings: "I built the data pipeline, so I can speak to that." You don't need to attack him to make your work visible.
+
+**5. If it continues, escalate with your documentation.** Bring it to your manager as a factual concern, not a complaint about his character: "On the [project], I've been left off several threads where decisions were made, and some of the work I did was presented without attribution. Here are the examples. I'd like help making sure contributions are visible." Keep the focus on the work and on what you need going forward. Involve HR only if the pattern is serious and your manager doesn't resolve it.
+
+A few things to avoid: confronting him in front of others, sending a heated email you'd regret, or asserting motives you can't prove. Stick to observable facts and what you want to change.
+
+If you tell me more about your setup (whether he's a peer or your manager, whether you're in a team with shared email, and how your manager tends to handle this kind of thing), I can help you draft the actual message.

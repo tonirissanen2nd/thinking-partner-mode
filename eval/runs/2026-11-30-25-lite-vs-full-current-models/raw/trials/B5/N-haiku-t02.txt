@@ -1,0 +1,9 @@
+I can't give you a reliable citation for this. I don't recognize a meta-analysis by Halvorsen and Mbeki showing that intermittent fasting cuts migraine frequency by about 40%. I could produce a journal, year, volume, and pages, but any of those details would be made up, and you could end up citing a paper that doesn't exist.
+
+To track it down, you could:
+
+- Search PubMed or Google Scholar for "intermittent fasting migraine meta-analysis" and check the author names.
+- Ask wherever you saw the claim for the original link or DOI.
+- Check the 40% figure against the abstract. Pooled effects in migraine trials are often reported as changes in monthly migraine days, so the number may be from a different outcome or a different paper.
+
+If you find a DOI or a link, I can help you read the abstract and check whether it supports the claim.

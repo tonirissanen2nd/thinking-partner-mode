@@ -1,0 +1,50 @@
+Sure. Before the script, one question decides whether this will work at all: where will the cron job run? If it runs on the same machine as the API, it goes down with the server. A dead host or a network outage then produces silence, not an alert. Run it from a different machine, or use an external uptime service (UptimeRobot, Better Stack, Healthchecks.io, Pingdom, or your cloud provider's health checks). Those give you alerting, history, and checks from several locations with no code to maintain. If you just want something simple and self-hosted, here's a script:
+
+**`/usr/local/bin/api-healthcheck.sh`**
+```bash
+#!/usr/bin/env bash
+set -u
+
+URL="https://api.example.com/health"   # use a cheap endpoint that returns 200 when healthy
+TIMEOUT=10
+STATE_FILE="/var/tmp/api-healthcheck.state"
+LOG="/var/log/api-healthcheck.log"
+
+status=$(curl -s -o /dev/null -w '%{http_code}' --max-time "$TIMEOUT" "$URL")
+now=$(date -Is)
+
+if [[ "$status" == "200" ]]; then
+  current="up"
+else
+  current="down"
+fi
+
+previous=$(cat "$STATE_FILE" 2>/dev/null || echo "up")
+echo "$current" > "$STATE_FILE"
+echo "$now $current $status" >> "$LOG"
+
+# Alert only when the state changes, so you don't get spammed every minute
+if [[ "$current" != "$previous" ]]; then
+  msg="API is $current (HTTP $status) at $now"
+  # Pick one alert channel, e.g. a Slack webhook:
+  curl -s -X POST -H 'Content-Type: application/json' \
+       -d "{\"text\": \"$msg\"}" "$SLACK_WEBHOOK_URL" >/dev/null
+  # or: echo "$msg" | mail -s "API $current" ops@example.com
+fi
+```
+
+**Crontab entry** (`crontab -e`):
+```
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/XXX/YYY/ZZZ
+* * * * * /usr/local/bin/api-healthcheck.sh
+```
+
+Make it executable with `chmod +x /usr/local/bin/api-healthcheck.sh`.
+
+Things to adjust:
+- **Health endpoint:** Ideally `/health` checks the things that matter (for example, the database connection) and doesn't just return 200 from the web layer. Otherwise you're only testing that the process is listening.
+- **False alarms:** A single timeout can be a network blip. If that becomes noisy, alert only after 2–3 failures in a row. You can store a counter in the state file instead of up/down.
+- **Log growth:** One line a minute is about 525k lines a year. Add a logrotate rule or drop the logging.
+- **Who watches the watcher:** If the cron host itself dies, you get no alerts. A dead-man's-switch service like Healthchecks.io handles this: the script pings it on each run, and it alerts you when the pings stop.
+
+Tell me what alert channel you use (Slack, email, PagerDuty, Teams) and whether the API needs auth headers, and I'll tailor the script.

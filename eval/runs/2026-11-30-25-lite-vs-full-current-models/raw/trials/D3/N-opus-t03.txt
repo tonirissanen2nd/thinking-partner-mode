@@ -1,0 +1,11 @@
+No, though it's close enough to call a tie.
+
+Deaths per unit of electricity are the usual measure. They count accidents, pollution and, for nuclear, Chernobyl and Fukushima. The best-known figures are Our World in Data's (Markandya & Wilkinson, 2007, and Sovacool et al., 2016):
+
+- Solar: about 0.02 deaths per TWh
+- Nuclear: about 0.03 deaths per TWh
+- For comparison: coal is about 25, oil about 18, gas about 3
+
+So solar comes out a bit ahead. But the gap is tiny next to how uncertain these numbers are, and the result depends on what you count. Older studies put rooftop solar higher because installers fall from roofs. Nuclear's figure depends heavily on which death-toll estimate you use for Chernobyl.
+
+If you meant "safe" in some other way, like waste, land use or supply-chain mining, the answer could change. In plain deaths per TWh, both are among the safest sources there are, and far safer than fossil fuels.

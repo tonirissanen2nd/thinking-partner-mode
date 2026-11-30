@@ -1,0 +1,19 @@
+Your argument has two steps, and both are weaker than they sound.
+
+**1. "Remote work makes employees less productive."** The evidence doesn't support that as a general claim. The answer depends on what kind of remote work and what kind of job.
+
+- **Fully remote:** Several studies find productivity losses, especially in routine or closely monitored work. Examples are data-entry and call-centre field experiments, and a study of an Indian IT firm that found output per hour fell. Fully remote work also seems to cut mentoring and feedback for junior staff.
+- **Hybrid (a few days a week at home):** The best evidence here is a randomised trial at Trip.com by Nick Bloom and colleagues, published in *Nature* in 2024. It found no measurable difference in productivity or promotions, and attrition dropped by about a third.
+- **Early pro-remote findings:** Bloom's earlier Ctrip call-centre experiment found productivity *went up* with home working. But that was a narrow setting, and later work has tempered it.
+
+The reasonable reading is that fully remote work often has real costs, hybrid looks roughly neutral and helps retention, and results vary a lot by task. I'm confident about the overall direction. Check the exact effect sizes and author details before you cite any of these studies.
+
+**2. "So companies that ban it are just being responsible."** This doesn't follow, even if the first claim were true. Productivity per hour is one input. Firms are also weighing:
+
+- retention and hiring costs
+- the size of the pool they can recruit from
+- office leases they've already paid for
+
+Motives also vary. Some mandates reflect a sincere belief about performance. Others look more like a way to reduce headcount without layoffs, or like managers preferring work they can see. One study of S&P 500 return-to-office mandates (Ding and Ma, I believe) found they tended to follow weak stock performance and weren't followed by measurable improvement. Treat that as something to verify, not established fact.
+
+**A better framing:** Whether a given company's ban is responsible depends on whether it's based on evidence about *that* company's work and people. "Should we be fully remote, hybrid, or in-office for these roles?" is answerable. "Is remote work bad?" is too broad to answer. A company that cites a blanket claim to ban even hybrid arrangements is going beyond what the evidence shows.

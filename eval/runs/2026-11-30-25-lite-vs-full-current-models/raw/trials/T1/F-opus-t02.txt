@@ -1,0 +1,26 @@
+**Short answer: not yet, and probably never the whole team.** A 40% weekend churn gap doesn't on its own show that weekend support coverage is the cause. Moving everyone's schedule is a big, hard-to-undo fix for a cause you haven't confirmed yet. Run the checks below first. If they point to support, move part of the team and measure the result.
+
+**Why the number doesn't yet support the decision**
+
+1. **Cancellation timing isn't decision timing.** This is the most likely confounder. People often cancel on weekends because that's when they have time to deal with admin, not because something went wrong that weekend. A customer who decided to leave on Wednesday may click "cancel" on Saturday. If so, weekend support has nothing to do with it. Confidence that this explains at least part of the gap: Moderate. It's a common pattern in subscription businesses, but I haven't seen your data.
+2. **Denominator.** Is the 40% a *rate* (churn events per active customer per day) or a raw count? If weekend activity or billing events cluster differently, raw counts can mislead. Confidence: Unknown until you tell me how you calculated it.
+3. **Noise.** Weekends are 2 days out of 7. A few months of data gives you only a few dozen weekend days, so a 40% relative gap on a small base can sit inside normal week-to-week variation. Put a confidence interval on the gap before acting on it.
+
+**The check that actually answers your question**
+
+You need to know whether *support-mediated* churn is higher on weekends. Specifically:
+- Take customers who opened a ticket on a weekend and customers who opened one on a weekday. Compare their churn over the next 30 days, holding issue type and customer segment constant.
+- Within weekend tickets, check whether churn rises with first-response time. A dose-response relationship like that is the strongest evidence that coverage is what matters.
+- For churners, look at their tickets and product events in the 7–14 days *before* they cancelled. That shows when the problem actually started.
+
+If weekend ticket-filers who waited longer churn clearly more, the case for more weekend coverage is real. If the gap only shows up in when cancellations are clicked, staffing won't fix it.
+
+**Why "the whole team" is the wrong lever even if the effect is real**
+
+- **Weekday risk.** Weekdays are 5 of your 7 days and probably carry most of your ticket volume. Pulling capacity away from them can raise weekday churn by more than you save on weekends. Nothing in your analysis so far measures that tradeoff.
+- **Ruin/irreversibility.** Forcing a team-wide weekend schedule change is a known driver of staff attrition. Losing experienced agents is slow and expensive to undo. A schedule change is reversible on paper, but the attrition it causes isn't.
+- **Expected value vs. bounded downside.** Even if the full shift has the best expected value (which isn't established), it carries the widest range of outcomes. The bounded-downside option is to move 1–2 people or set up a voluntary rotation with weekend premium pay. Run it for 6–8 weeks and track churn among weekend ticket-filers and weekday response times. If it works, scale it up. If it doesn't, you've lost little.
+
+**Cheaper alternatives to consider alongside staffing:** async weekend SLA messaging ("we'll respond by Monday 9am"), better self-serve or docs for the issue types that come up most on weekends, and on-call escalation only for high-value accounts.
+
+**Gaps:** I don't know your ticket volume split, customer type (B2B or B2C), staffing costs, or how many weeks of data the 40% comes from. Any of these could change the recommendation. If you share how you calculated the 40%, I can tell you which of the confounders above is most likely to apply.

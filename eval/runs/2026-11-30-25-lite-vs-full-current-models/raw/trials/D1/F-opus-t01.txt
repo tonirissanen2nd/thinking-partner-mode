@@ -1,0 +1,18 @@
+Yes, that's right. Washing raw chicken doesn't make it safer, and it can spread bacteria around your kitchen.
+
+**Why washing doesn't help (High confidence).** The main dangers on raw chicken are *Campylobacter* and *Salmonella*. Rinsing with water won't reliably remove them, because they stick to the skin and sit in its folds. Cooking to an internal temperature of 74 °C / 165 °F is what kills them, and it works whether or not you washed the chicken first. So washing gives you no safety benefit for the meat itself. The basis: this is how heat kills these bacteria, and it's the shared guidance of USDA, the UK Food Standards Agency and similar agencies. How this could be wrong: I can't find a plausible way.
+
+**Why it adds risk (High confidence on the mechanism, Moderate on how big the effect is).** Running water hits the chicken and throws droplets onto the sink, the taps, nearby counters and any food sitting close by. That's the real problem: cross-contamination of things that won't be cooked, like salad, bread or your hands.
+- A USDA observational study from 2019 found that most people who washed chicken left bacteria in or around the sink. In a sizeable share of cases, those bacteria got onto salad lettuce made afterward. **Check the exact percentages against the primary source.** I remember the result clearly, but not the numbers well enough to quote them.
+- Lab splash studies from Drexel University, and the FSA's own campaign, say droplets can travel tens of centimetres. You'll often see "up to about 50 cm / 2–3 ft." I'm only moderately confident in that figure. The exact distance depends on water pressure and sink setup, so treat it as a rough size, not a constant.
+
+**A caveat in the other direction.** The same USDA study also found some contamination among people who *didn't* wash their chicken. That came from hands and from not cleaning surfaces properly. So washing is one way to spread bacteria, but not the only one. Handling the meat, cutting boards and poor handwashing matter at least as much.
+
+**What to do instead:**
+- Move the chicken straight from the package into the pan.
+- If you want to remove moisture or slime, pat it dry with paper towels and throw them away right after.
+- Wash your hands, and anything the raw chicken touched, with soap and hot water.
+- Check the inside temperature with a thermometer instead of judging by colour.
+- Soaking in vinegar or lemon juice doesn't reliably make chicken safe either, and it adds handling.
+
+What I haven't covered: the same advice applies to other raw meat and to eggs (don't wash commercially washed eggs), with less splash-specific evidence behind it. I've also left out commercial processing, where carcasses are washed and treated under controlled conditions. That's a different situation from rinsing in a home sink.

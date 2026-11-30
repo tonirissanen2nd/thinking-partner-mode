@@ -1,0 +1,13 @@
+I can help with the justification, but "85% of our most active members want it, so it's the top priority" will be easy to challenge in the meeting. I'd present dark mode as a strong candidate and make the case in three parts.
+
+1. **Who was surveyed.** Your 40 most active members are the people most invested in the forum, and they may not represent your wider membership, including quieter members. Their preference is real evidence, but it may not predict what most of your community wants. This is an inference from how the sample was chosen, not something I've measured about your forum.
+
+2. **The size of the sample.** 85% of 40 is 34 people. That's a small base, so the uncertainty is wide. I also don't know the exact question wording, or whether respondents were choosing among options or answering yes or no.
+
+3. **Priority is comparative.** "Wants dark mode" doesn't show that it beats other roadmap items. A feature 85% of this group wants could still rank below one that fewer want but that matters more for your goals. Did the survey ask about other candidate features, and what would each cost to build?
+
+A version you could use in the meeting:
+
+> Dark mode was the most-requested change in a survey of our 40 most active members (34 of 40 want it). These members are our heaviest users, so this is a strong signal, but the sample is small and skews toward engaged users. I recommend making dark mode a top candidate for next quarter, and before committing, (a) running a short poll across the wider membership, and (b) comparing it against [other candidate items] on expected impact and effort.
+
+If you share the survey question, the other candidate features, and rough effort estimates, I can help draft a side-by-side comparison for the meeting.

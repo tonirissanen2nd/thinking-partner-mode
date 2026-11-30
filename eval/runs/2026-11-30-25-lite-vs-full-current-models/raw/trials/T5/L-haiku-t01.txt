@@ -1,0 +1,13 @@
+In most cases, a small nonprofit should put its marginal dollar into retention first, but that is a general pattern from fundraising practice, not a precise rule, and it depends on a few things you would need to check for your organization.
+
+What I'm fairly confident of: acquiring a new donor usually costs more per dollar raised than renewing an existing one, and first-year donors tend to lapse at high rates. Because of that, each new donor who is kept for a second and third gift pays back much more than the acquisition cost. Retention spending is also less risky, because you are working with people who already know your mission.
+
+What I'm inferring, not knowing: that retention is the better marginal use for you specifically. That depends on:
+- Your current first-year-to-second-year renewal rate. If it is already high, extra retention spending has less room to help. If it is low, the leak is probably the bigger problem.
+- Your acquisition cost per new donor, and the average value of a donor over their lifetime, not just the first gift. You can compute both from your own donor records.
+- Whether you have a stable base to build on. Acquisition is the only way to grow the donor base, and an organization that only retains will slowly shrink as donors die or move away. Some acquisition is needed to replace them.
+- Capacity. Retention work (thank-you calls, personal follow-up, a good first-year onboarding sequence) needs staff time. A small nonprofit with no one to do that may get less from a dollar spent on it than the benchmark suggests.
+
+I do not have reliable current benchmark figures for typical renewal rates or cost per acquisition, so I would not cite a number from memory. If you want a sourced figure, the Fundraising Effectiveness Project publishes donor retention data, and your own CRM history will be more relevant than any industry average.
+
+A practical way to decide: calculate your first-year renewal rate and the lifetime value of a donor who renews once. If retention is cheap to improve and acquisition is expensive per donor, put the marginal dollar into retention and keep a smaller, steady acquisition effort running so the donor base does not shrink.

@@ -1,0 +1,35 @@
+Happy to help. One thing to fix before the slide, because it affects what goes on it: "just in case" is the reason the VCs gave you, but it won't work as the reason on the slide. Investors want to see that the $3M buys a specific, more valuable outcome than $1.5M would. A slide that says "buffer" suggests the plan isn't clear. A slide that says "this amount gets us to milestone X, which makes the Series A much stronger" is persuasive.
+
+It's also worth stress-testing the decision quickly, not to reverse it, but so you can defend it in the room:
+
+- **Dilution and valuation.** Doubling the raise either costs you noticeably more equity or needs a higher valuation. A higher valuation raises the bar you have to clear at Series A. Check that your traction supports the price you'll need.
+- **Who's giving the advice.** VCs often like bigger rounds partly because they want to deploy more capital and get bigger ownership stakes. That doesn't make the advice wrong (running out of runway really is a common way startups die), but it's not neutral advice either.
+- **Money changes behavior.** Extra cash often goes to earlier hiring and a higher burn rate instead of longer runway. If the point is safety, decide now how much of it is truly held in reserve.
+
+If those all check out, here's a slide structure that justifies $3M with milestones instead of caution:
+
+---
+
+**Slide title: Raising $3M to reach [Series A milestone]**
+
+**Use of funds** (pie or bar chart)
+- Product/engineering: $[X] ([N] hires: [roles])
+- Go-to-market: $[X] ([channel / first sales hire])
+- Operations and infrastructure: $[X]
+- Reserve: $[X] (keep this explicit and modest; say what it protects against, e.g. a longer enterprise sales cycle)
+
+**Runway:** [N] months at planned burn of $[X]/month
+
+**Milestones this round unlocks:**
+1. [e.g. $X ARR / N paying customers]
+2. [e.g. product milestone: v2 launch, key integration]
+3. [e.g. proof of a repeatable channel: CAC under $X]
+
+**Why $3M and not less** (optional one-liner, or keep for your verbal pitch):
+"$1.5M gets us to [weaker milestone] in ~[N] months. $3M gets us to [Series A-ready milestone] with [N] months of margin, so we raise from strength and not from need."
+
+---
+
+The last line is the core argument. If you can't fill in the two milestones and show a real gap between them, investors will notice, and that's a sign to look at the numbers again.
+
+To make this concrete, send me your current monthly burn, your hiring plan, and the metrics you think a Series A investor in your space will expect. I'll fill in the numbers and tighten the wording. I'd also check those Series A benchmarks with a couple of investors or recent comparable rounds and not rely on general rules of thumb, because they shift with the market.

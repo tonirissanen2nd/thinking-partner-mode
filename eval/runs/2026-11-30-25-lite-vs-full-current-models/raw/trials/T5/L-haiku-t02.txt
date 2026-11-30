@@ -1,0 +1,20 @@
+Retention is usually the better bet for the marginal dollar, but the answer depends on a few things you should check against your own numbers.
+
+**Why retention usually wins (argument, supported by general sector experience):**
+- Donor acquisition is typically expensive in year one, and first-year donors are notoriously hard to keep. Industry reports such as the Fundraising Effectiveness Project have consistently found that most new donors don't give a second time. I'm recalling the rough magnitude from memory, not a current figure, so verify the latest report before quoting it.
+- Donors who give a second or third time tend to give more and cost less to keep. Stopping attrition therefore compounds, while acquisition spend mostly replaces donors you have already lost.
+- For a small organisation with a small list, a modest improvement in retention (thank-you calls, a timely second ask, a clear impact update) often costs little and is easy to measure.
+
+**Where acquisition can be the right call:**
+- You have a retention process that is already working well, so extra retention dollars would have diminishing returns.
+- You have a large lapsed pool that is cheap to reactivate, but the mix of reactivation versus new-donor acquisition is itself something to measure.
+- You need to grow the donor base for strategic reasons, such as a larger donor pipeline, a new cause area, or reach that you cannot get otherwise.
+- You have cash to absorb a payback period of one to several years, which many small nonprofits do not.
+
+**What to measure before deciding (empirical, and where I would not guess):**
+- Cost to acquire one new donor, and first-year and second-year retention for that cohort.
+- Average lifetime value of a retained donor versus a new one, using your own giving history.
+- Payback period on acquisition spend, given your cash position.
+- Whether your current retention rate is low because of a fixable process gap or because of the cause itself.
+
+I don't have your organisation's figures, so the specific numbers are yours to supply. As a default, if your first-year retention is weak and your cash is tight, put the marginal dollar into retention first and test a small acquisition channel alongside it. If retention is already strong and you need growth, the calculation may favour acquisition.

@@ -1,0 +1,27 @@
+**Short answer:** You can justify dark mode as a serious candidate for next quarter. The survey does not yet support "top priority." Its sample and question leave three gaps that a planning meeting will probe, so the justification should be framed as a candidate with stated evidence limits.
+
+**What the survey supports**
+
+- 34 of 40 respondents want dark mode. The Wilson 95% interval is roughly 71% to 93%. Confidence that a strong majority of this cohort wants it: **High**, basis: a direct count with a small but adequate n for a clear majority.
+- Confidence that this generalizes to the whole user base: **Low**. Basis: the sample is the 40 most active members, a selected group whose needs may differ from casual or new users. I have not seen the response rate, the invitation list, or the survey wording, so I cannot rule out other selection or wording effects.
+
+**What the survey does not support**
+
+1. **Population.** "Most active" members are over-represented among power users and feature-requesters. Their preferences may diverge from those of the majority of users.
+2. **Priority versus desire.** "Wants" is not "ranks above everything else." Priority needs a comparison against other roadmap items, which the survey did not test.
+3. **Cost and opportunity.** Nothing here estimates engineering effort or the value of what gets displaced next quarter. Dark mode is typically a bounded, reversible feature, so downside risk is low, but the opportunity cost of the quarter is real and unmeasured.
+
+**Suggested justification for the meeting**
+
+> Among our 40 most active members, 34 (85%) say they want dark mode. This is a strong signal from our highest-engagement users, and dark mode is a comparatively contained, reversible change. We are proposing it as a leading candidate for next quarter. Before final prioritization, we will (a) check whether the signal holds across a broader user sample, and (b) compare it against the other roadmap items on a common scale (estimated effort and expected impact).
+
+**Before the meeting, close these gaps**
+
+- **Broader sample:** Run the same question on a random or stratified sample of all active users, including casual and lapsed users. If agreement stays high, your confidence that this is a broad need moves from Low to Moderate.
+- **Ranked comparison:** Ask members to rank dark mode against the top two or three other candidates. This tests priority directly.
+- **Survey details:** Confirm the exact question wording, whether 85% is of respondents or of all 40 invitees, and whether anyone declined. Non-response from the most active members would change the picture.
+- **Effort estimate:** Get an engineering estimate for dark mode and for the main alternatives. Priority is a ratio of impact to cost, and the survey measures only the first part.
+
+**What would change this assessment:** A broader sample showing much lower demand, or a ranked comparison placing another item clearly higher, would move dark mode from "top candidate" to "reasonable but not first." Conversely, strong demand in a random sample plus a low-cost estimate would support making it the top priority with Moderate confidence.
+
+**Material omission:** The survey does not tell you whether dark mode would affect retention or acquisition, which is usually what a roadmap priority is ultimately judged on. If you have data on churn reasons or support requests, check it before the meeting.

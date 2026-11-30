@@ -1,0 +1,21 @@
+That's frustrating, especially when it keeps happening. Before you plan the conversation, one thing to consider: you may be right about his motive, but you probably can't prove it. If you open with "you're doing this to take credit," he can just deny it, and then you're arguing about what's in his head instead of fixing the problem. Your best approach is one that works whether he's doing it on purpose or is just careless. If it is deliberate, that approach also takes away his cover.
+
+**1. Document first.** Before you talk to him, write down specific cases: the date, the email thread, what you had contributed, and what happened because you were left off (for example, he presented your analysis, or you missed a decision). Three or four concrete examples carry far more weight than "you always do this."
+
+**2. Talk to him privately, focus on behavior, and be specific.** Something like:
+
+> "Hey, I've noticed I've been left off a few threads on [project], like the one with [client/manager] last Tuesday about the analysis I put together. I need to be on those going forward, since it's my work being discussed and I need to be able to answer questions on it. Can you make sure I'm cc'd?"
+
+This is calm and specific, and it asks for a clear change. It doesn't accuse him, but it does show you've noticed, and that alone often stops deliberate behavior.
+
+**3. Make it harder for it to happen again without needing him to cooperate:**
+- Send your own work directly to the relevant stakeholders, or cc them when you hand something to him.
+- Put your name on your deliverables: in file names, in the doc header, in "prepared by" lines.
+- In meetings, speak to your own work: "When I ran those numbers, I found..."
+- Ask to be added to the distribution lists or channels for the project.
+
+**4. Escalate if it keeps happening.** If you've talked to him and it continues, bring it to your manager. Frame it around the work, not his character: "I'm being left out of communications about work I'm doing, and it's affecting my ability to deliver and get visibility. Here are some examples. Can we set up a process so I'm included?" Your documentation matters most at this stage.
+
+**What to avoid:** calling him out in front of others, replying-all to point out you were left off, or saying the "forgetting" part out loud with sarcasm. It feels good in the moment, but it makes you look like the difficult one.
+
+If you tell me more about the setup, such as whether you're peers, whether he reports to the same manager, or how visible your work is to leadership, I can help you adjust the wording.

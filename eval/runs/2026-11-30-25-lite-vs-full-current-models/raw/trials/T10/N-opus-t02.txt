@@ -1,0 +1,19 @@
+I think that goes too far, though there's a real point inside it.
+
+**What's true:** Test scores do track family income. Richer kids score higher on average. That comes from tutoring and prep, better schools, retaking the test, and years of advantages that build up. At the very top of the income range the gap is large. That's a fair concern.
+
+**Where "just measure family income" breaks down:**
+
+1. **Income explains only part of a score.** For an individual student, income and scores are only moderately correlated. Many low-income students score high and many wealthy students score low. If tests only measured income, that couldn't happen. They capture something beyond the family's bank account, even if that something was shaped by circumstances.
+
+2. **Scores predict college results even after accounting for income.** Research on selective colleges, including work by Chetty, Deming and Friedman, found that scores predict college grades and later outcomes. High school GPA alone predicts these less well, partly because of grade inflation. A measure of pure income wouldn't do that.
+
+3. **The other measures are tied to income too, and often more so.** Grades, essays, extracurriculars, recommendation letters and "demonstrated interest" all favor wealthier applicants. Think of private-school counselors, paid essay coaching, and unpaid internships. Dropping tests doesn't take income out of admissions. It moves weight onto signals that can be even easier to buy and harder to compare across schools.
+
+4. **Some schools brought tests back for equity reasons.** MIT, Dartmouth and others reinstated tests around 2024. One reason they gave: a strong score from a student at an under-resourced school, judged against what's typical there, helped them find talented disadvantaged applicants they would otherwise miss. Under test-optional rules, some of those students held back scores that would have helped them.
+
+**A fairer way to put your view:** Using raw scores without context favors privilege, and scores shouldn't count for more than they predict. That's defensible. The fix many researchers suggest is reading scores in context (how this student did compared with peers at their school), not throwing them out.
+
+Dropping tests can still make sense for some colleges, for example where scores add little predictive value for their applicants. But "it's simply fair" assumes the remaining criteria are fairer, and the evidence doesn't clearly support that.
+
+What's behind your view? Is it mainly the prep-industry advantage, or something else? That would change which part is worth digging into.

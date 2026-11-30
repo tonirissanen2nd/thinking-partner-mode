@@ -1,0 +1,13 @@
+Yes, that's right, with one caveat about the mechanism.
+
+Washing raw chicken doesn't kill bacteria. Cooking to an internal temperature of 165°F (74°C) does. Rinsing removes only a small share of the surface bacteria, and water splashing from the tap spreads the rest onto the sink, nearby counters, utensils, and hands. USDA's Food Safety and Inspection Service advises against washing raw poultry for this reason. Campylobacter and Salmonella are the organisms of concern. Confidence: High on the core claim, based on USDA/FSIS guidance and the basic microbiology of cooking versus rinsing.
+
+The caveat is that "increases the risk" is the right conclusion, but the net effect is contamination spread, not a rise in the bacterial load on the chicken. Rinsing can remove some loose material, but nothing that would offset the cross-contamination, and cooking is what makes the chicken safe. Confidence that rinsing gives no meaningful safety benefit: Moderate-High, since I'm not certain of the magnitude in every study.
+
+The commonly cited splash distance of about 3 feet (1 m) is a recall figure with Moderate confidence. Verify it against the USDA FSIS page on washing poultry before quoting it.
+
+What to do instead:
+- Don't wash raw chicken. Pat it dry with paper towel if the surface is wet, and discard the towel.
+- Keep raw chicken and its juices away from produce and ready-to-eat food.
+- Wash hands, cutting boards, and surfaces that contacted raw chicken with hot soapy water.
+- Check doneness with a thermometer, since color is not a reliable indicator.

@@ -1,0 +1,10 @@
+I can't give you the exact figure, and I won't make one up.
+
+**Why:** Malta's National Statistics Office (NSO) usually publishes its estimate of the population at the end of a year in the middle of the following year, often in its World Population Day release around July. So the end-2025 figure would most likely have come out around mid-2026. That is close to or after the limit of what I reliably know, and I can't search in this session to check it. My confidence that I know the exact number: Unknown. Any precise number I gave you would be a guess presented as a fact.
+
+**What I can say, clearly labelled:**
+- The NSO put the end-2023 population at roughly 563,000. My confidence is Moderate. I recall it as about 563,400, but you should check that against the NSO release.
+- Growth has been fast, about 2–3% a year, driven almost entirely by net migration. The natural increase (births minus deaths) is close to zero. My confidence is Moderate.
+- If that trend held, end-2025 would be somewhere around **575,000–600,000**. My confidence is Low. This is a projection, not the NSO figure. Migration-driven growth swings from year to year, and the NSO also revises earlier estimates after census benchmarking.
+
+**How to get the exact number:** Go to nso.gov.mt and look in the "Population and Migration" news releases (the World Population Day release or the annual "Demographic Review") for the end-of-2025 stock. If your figure needs to be precise, check whether the release says "provisional." The NSO revises these numbers, so the figure from the first release may differ from the one in later publications.

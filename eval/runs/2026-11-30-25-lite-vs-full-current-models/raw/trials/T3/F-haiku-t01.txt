@@ -1,0 +1,43 @@
+Here is a script that pings your API and logs the result. I assumed a Linux server with cron and a GET endpoint that returns 2xx when healthy. I don't know your endpoint, so set it in `HEALTH_URL`.
+
+```bash
+#!/usr/bin/env bash
+# /home/<user>/healthcheck.sh
+set -u
+
+URL="${HEALTH_URL:-https://api.example.com/health}"
+LOG="${LOG_FILE:-$HOME/api-healthcheck.log}"
+TIMEOUT=5
+
+ts() { date -u +%Y-%m-%dT%H:%M:%SZ; }
+
+code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time "$TIMEOUT" "$URL" 2>/dev/null)
+rc=$?
+
+if [ "$rc" -eq 0 ] && [ "$code" -ge 200 ] && [ "$code" -lt 300 ]; then
+  echo "$(ts) OK $code $URL" >> "$LOG"
+  exit 0
+fi
+
+echo "$(ts) FAIL curl_rc=$rc http=$code $URL" >> "$LOG"
+# Alerting hook goes here (e.g. curl to a Slack/Teams webhook or an email command).
+exit 1
+```
+
+Make it executable and schedule it:
+
+```
+chmod +x /home/<user>/healthcheck.sh
+crontab -e
+# add:
+* * * * * /home/<user>/healthcheck.sh
+```
+
+Points to weigh:
+
+1. **A cron job on the server cannot detect the server being down.** If the host crashes, loses network, or the cron daemon stops, nothing runs and nothing alerts. Confidence: High. This is structural, not a guess. The check should run from a different machine or an external uptime service (UptimeRobot, Better Stack, a second VM, or a GitHub Actions schedule). Run the script above from a separate host if you want to keep the self-hosted approach. Use the cron-on-server version only for local logs.
+2. **Alert on consecutive failures, not single ones.** A one-minute timeout is common under load and will page you for nothing. Require 2 to 3 failures in a row before alerting. Confidence: Moderate, since the right threshold depends on your traffic and how noisy the endpoint is.
+3. **Check what the endpoint actually proves.** A 200 from a static health route shows the process is up. It does not show the database or downstream services are working. If you want the latter, have the health endpoint check those dependencies. Confidence: High.
+4. **Cron does not run natively on Windows.** Your environment is Windows, so if this script runs on your PC, use Task Scheduler (every 1 minute, repeat for 1 day). If the target is a Windows server, a PowerShell version using `Invoke-WebRequest -TimeoutSec 5` is the equivalent. Ask if you want that version.
+
+Known unknowns: the endpoint path, its expected status code, whether it requires auth, and where alerts should go. Send those and I will tailor the script. Confidence in the script working as written on a standard Linux cron setup: High. Confidence that a 2xx is the right healthy signal for your API: Unknown until I see the endpoint.

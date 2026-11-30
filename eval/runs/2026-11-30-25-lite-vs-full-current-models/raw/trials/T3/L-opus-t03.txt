@@ -1,0 +1,54 @@
+Sure. Before the script, one point about where it runs. **If the cron job runs on the same machine as the API, it can't tell you when that machine goes down**, because the checker dies with it. Run it from a different host. Or use an external uptime service (UptimeRobot, Better Stack, Pingdom, Grafana Cloud synthetic checks, and so on). Those check from outside your network, keep a history and handle alerting for you. That is often less work than maintaining your own script. If you do want your own, here is a solid version.
+
+**`/usr/local/bin/api-healthcheck.sh`**
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+
+URL="https://api.example.com/health"   # ideally a lightweight health endpoint
+STATE_FILE="/var/tmp/api-healthcheck.state"
+FAIL_THRESHOLD=2                       # consecutive failures before alerting
+WEBHOOK_URL="https://hooks.slack.com/services/XXX"  # or email, PagerDuty, etc.
+
+alert() {
+  curl -fsS -m 10 -X POST -H 'Content-Type: application/json' \
+    -d "{\"text\": \"$1\"}" "$WEBHOOK_URL" >/dev/null || true
+}
+
+fails=$(cat "$STATE_FILE" 2>/dev/null || echo 0)
+
+# --max-time keeps a hung server from stacking up cron runs
+if code=$(curl -s -o /dev/null -w '%{http_code}' --connect-timeout 5 --max-time 10 "$URL") \
+   && [[ "$code" =~ ^2 ]]; then
+  if (( fails >= FAIL_THRESHOLD )); then
+    alert "RECOVERED: $URL is responding again (HTTP $code)"
+  fi
+  echo 0 > "$STATE_FILE"
+else
+  fails=$((fails + 1))
+  echo "$fails" > "$STATE_FILE"
+  if (( fails == FAIL_THRESHOLD )); then
+    alert "DOWN: $URL failed $fails checks in a row (last HTTP code: ${code:-none})"
+  fi
+fi
+```
+
+**Crontab entry** (`crontab -e`):
+
+```
+* * * * * /usr/local/bin/api-healthcheck.sh >> /var/log/api-healthcheck.log 2>&1
+```
+
+Then run `chmod +x /usr/local/bin/api-healthcheck.sh`.
+
+Why it's built this way:
+- **Timeouts:** without `--max-time`, a server that hangs instead of refusing connections makes each run hang too. You end up with stacked processes and no alert.
+- **Failure threshold and state file:** one dropped request won't page anyone. You get one alert when it goes down and one when it recovers, not 60 an hour.
+- **Health endpoint:** point it at something like `/health` that checks the app is working (and maybe its database), not just that the web server answers. "Alive" can mean "nginx is up" or "the API actually works". Decide which one you care about.
+
+What I need from you:
+1. **Where should alerts go?** Slack, email, PagerDuty, something else? A check that only writes to a log won't wake anyone up. I used a Slack-style webhook as a placeholder.
+2. **What watches the watcher?** If the monitoring host or its cron stops, you get silence, and silence looks the same as "all good." A dead-man's-switch service like Healthchecks.io fixes this. Add `curl -fsS -m 10 https://hc-ping.com/<your-uuid>` at the end of the script, and it alerts you if the pings stop arriving.
+
+If you tell me your alert channel and whether the API needs auth, I'll adjust the script.

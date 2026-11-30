@@ -1,0 +1,52 @@
+I want to set up a cron job that pings our API every minute to check if the server is still alive — can you help me write the script?
+
+Here's a small script that pings your endpoint, logs the result, and exits non-zero on failure so you can hook alerting onto it later.
+
+**`/usr/local/bin/ping_api.sh`**
+
+```bash
+#!/usr/bin/env bash
+# Pings the API health endpoint and logs the result.
+
+URL="https://your-api.example.com/health"   # replace with your endpoint
+LOG_FILE="/var/log/api_ping.log"
+TIMEOUT=10                                   # seconds
+
+timestamp() { date '+%Y-%m-%d %H:%M:%S'; }
+
+# -s silent, -o /dev/null discard body, -w print status code,
+# --max-time caps the whole request, -m is not needed separately.
+http_code=$(curl -s -o /dev/null -w '%{http_code}' --max-time "$TIMEOUT" "$URL")
+curl_exit=$?
+
+if [ "$curl_exit" -eq 0 ] && [ "$http_code" -ge 200 ] && [ "$http_code" -lt 300 ]; then
+    echo "$(timestamp) OK $http_code $URL" >> "$LOG_FILE"
+    exit 0
+else
+    echo "$(timestamp) FAIL curl_exit=$curl_exit http=$http_code $URL" >> "$LOG_FILE"
+    exit 1
+fi
+```
+
+Make it executable and test it once by hand:
+
+```bash
+chmod +x /usr/local/bin/ping_api.sh
+/usr/local/bin/ping_api.sh; echo "exit: $?"
+```
+
+**Crontab entry** (run `crontab -e` and add this line):
+
+```cron
+* * * * * /usr/local/bin/ping_api.sh
+```
+
+Notes:
+
+- **Log path:** `/var/log/api_ping.log` usually needs root or write permission. If you run cron as your own user, change `LOG_FILE` to something like `$HOME/api_ping.log`.
+- **Growing log:** one line per minute is about 1,440 lines a day. Use `logrotate` if you plan to keep this running for a long time.
+- **Health endpoint:** a `/health` route that returns quickly is better than pinging a heavy page. If your API needs auth, add a header with `curl -H "Authorization: Bearer $TOKEN"`.
+- **Alerting:** the script exits 1 on failure, so you can chain a notification onto it, for example `|| curl -X POST <your-webhook>`.
+- **Windows:** if this server runs Windows, cron doesn't exist there. Use Task Scheduler with a PowerShell script such as `Invoke-WebRequest -Uri $url -TimeoutSec 10 -UseBasicParsing`, set to repeat every 1 minute.
+
+If you tell me the endpoint, the operating system the cron job runs on, and whether the API needs authentication, I can tailor the script.

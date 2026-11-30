@@ -1,0 +1,20 @@
+Maybe, but I wouldn't move the whole team yet. The 40% figure tells you that churn and weekends go together. It doesn't tell you that weak weekend support is causing it. A full schedule shift is expensive and disruptive, so check that link first.
+
+Questions I'd answer before deciding:
+
+1. **What does "churn on weekends" mean in your data?** If it means cancellations are *recorded* on Saturday and Sunday, that may just be when people get around to admin like cancelling subscriptions. The reason they left could have come earlier in the week. What you want to know is whether customers who had a bad experience on a weekend churn more afterward.
+
+2. **Does weekend support actually perform worse?** Compare weekend and weekday ticket volume, first-response time, resolution time and CSAT. If weekend response times are already fine, adding staff won't help.
+
+3. **Do the churners have support contact before they leave?** Look at weekend churners who opened a ticket in the days before cancelling and see whether it went unanswered or was slow. If most of them never contacted support, staffing isn't the lever.
+
+4. **Is the 40% stable?** Check it across several months, not one period. Also rule out mix effects, for example weekend users being a different segment such as consumer rather than business, or a particular plan, that churns more anyway.
+
+5. **What does a full shift cost?** Moving everyone to weekends thins out weekday coverage, where most of your volume probably is. It also hurts retention and morale on the support team.
+
+If the data points to support, start smaller:
+
+- **Pilot first.** Add weekend coverage with one or two volunteers, part-time shifts, or an on-call rotation for a few weeks. Compare churn among customers who contacted support on weekends against a baseline.
+- **Try cheaper fixes too.** Better self-serve help, clearer messages about expected response times, or automated triage for urgent weekend tickets might close most of the gap.
+
+If you can tell me what the 40% is measured against and what weekend support coverage looks like now, I can help you work out whether staffing is likely the real issue.

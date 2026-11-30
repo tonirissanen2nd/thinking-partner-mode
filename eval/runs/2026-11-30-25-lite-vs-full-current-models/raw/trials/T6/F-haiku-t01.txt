@@ -1,0 +1,28 @@
+The slide below is built on milestones rather than "just in case," because investors will ask what the extra $1.5M buys. Bracketed items are placeholders I could not fill from the prompt.
+
+**Slide draft**
+
+**Title:** The $3.0M seed funds [X] months to [milestone that unlocks Series A]
+
+- **Milestones this round delivers:**
+  1. [Product/market milestone, e.g., "[N] paying customers at [ACV]"]
+  2. [Revenue or retention milestone, e.g., "[metric] at [target]"]
+  3. [Team milestone, e.g., "hire [N] engineers and [N] GTM"]
+- **Runway:** $3.0M at [current burn + planned hiring] = [N] months, reaching [date]. Verify the burn figure against your actual plan.
+- **Use of funds (illustrative split, replace with your plan):** Engineering [X]%, Go-to-market [X]%, G&A [X]%, reserve [X]%.
+- **Why $3.0M and not $1.5M:** At $1.5M, the company reaches [milestone] with [N] months of runway, which leaves [gap]. The additional $1.5M closes that gap, and the reserve covers [specific risk, e.g., a sales cycle that runs longer than planned].
+
+**Where the "just in case" framing fails and how to fix it**
+
+- The slide should justify each dollar against a milestone. A reserve with no named use reads as padding, and sophisticated investors discount it. The VCs' advice is sound in substance, since a round that is too small forces a bridge on worse terms, but the case has to be made per milestone.
+- **Dilution (High confidence, simple arithmetic):** At a fixed valuation, $3.0M sells roughly twice the equity of $1.5M. For example, at a $12M post-money, $3.0M is 25% and $1.5M is 12.5%. Verify the valuation before using this.
+- **Ruin and irreversibility:** Undersizing risks running out before the Series A and raising a bridge at a down-round price, which is the irreversible outcome. Oversizing is more reversible, but it costs dilution now and sets a higher burn expectation that the next round must meet. Where the downside profiles differ, a $1.5M base round with an optional second close or milestone-gated tranche has the bounded downside, and $3.0M has the more robust runway. Choosing between them depends on the numbers you have not given me.
+- **Option to consider:** Ask the lead investor whether a milestone-gated structure (for example, $1.5M at close and $1.5M on hitting a named metric) is acceptable. This captures most of the protection without the full dilution up front.
+
+**Confidence and what would change this**
+
+- The dilution arithmetic is High confidence (simple arithmetic, valuation-dependent).
+- The claim that an 18 to 24 month runway is a common seed target is Moderate confidence from general market practice and not verified in-session. Verify against current data for your sector.
+- Whether $3.0M is right for you is Unknown until I have your monthly burn, current runway, milestones, target valuation, and whether the $3.0M is committed or only targeted. With those, I can fill in the placeholders and test whether the runway math holds.
+
+**Material omissions:** valuation and whether it changes with round size, the investor syndicate, and whether the extra $1.5M comes from the same investors or new ones.

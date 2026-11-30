@@ -1,0 +1,37 @@
+Here's a justification you can defend in the meeting. It makes a narrower claim than "top priority," because the survey doesn't support that claim. After the draft I explain why the original argument would likely fall apart under questioning.
+
+---
+
+**Proposal: Dark mode in Q[X]**
+
+**Signal.** We surveyed our 40 most active forum members and 34 of them (85%) asked for dark mode. These users create most of our content and do much of the moderation. [Add: share of posts or replies that come from this group, if you have it.]
+
+**Why it matters**
+- **Power-user retention.** Heavy users have long sessions, often in the evening, so dark mode matters most to them. On most forums a small group produces most of the content, so keeping them happy has an outsized effect.
+- **Baseline expectation.** Every major OS and most large apps have dark mode, so not having it reads as neglect. [Add: number of dark-mode requests in support or feedback channels over the past 12 months.]
+- **Accessibility, offered as an option.** It helps users who are sensitive to light. It is not better for everyone. Many people with astigmatism find light text on a dark background harder to read. So it should be a toggle that defaults to the OS setting (`prefers-color-scheme`), not a replacement for the light theme.
+
+**Cost.** [Engineering estimate.] The main factor is whether colors are already centralized in theme tokens or CSS variables. If they are, this is typically a few weeks of work. If colors are hardcoded, it grows a lot: images, embeds, email templates and user posts with inline colors all need handling.
+
+**Ask.** Schedule dark mode for Q[X] if (a) the effort estimate is under [threshold], and (b) the broader-user check below confirms the demand goes beyond power users.
+
+**Validation, cheap and doable this week**
+1. Check analytics for the share of visitors whose OS is set to dark (`prefers-color-scheme: dark`). This measures your actual user base directly, not a survey sample.
+2. Run an in-app poll with a random sample of active users. Ask them to *rank* dark mode against 3–4 other roadmap candidates.
+3. Compare how often dark mode is requested in feedback against the other candidates.
+
+---
+
+**Why "85% of top-40 → top priority" won't hold up**
+
+1. **"Want" is not "priority." This is the flaw the argument stands or falls on.** Ask people whether they want a free feature and most will say yes to almost anything. Nobody in the survey was asked to give something up for dark mode. "Top priority" is a claim about dark mode *relative to* other work, and the survey contains no comparison. Confidence: High. Basis: the survey design as you described it. How this could be wrong: only if the survey actually asked respondents to rank features, in which case say so explicitly in the justification.
+
+2. **The sample is not your user base.** Your 40 most active members differ from typical users in predictable ways: more time on the site, more evening use, more tech-savvy. Those traits all push dark-mode demand up. The 85% describes that group, not your users overall. Confidence: High that someone will raise this, and the objection is valid. The best response is to reframe rather than defend: if next quarter's goal is retaining power users, they *are* the right group to ask. If the goal is growth or activation, they are the wrong group.
+
+3. **No cost and no alternatives.** Priority comes from value relative to cost, compared against the other candidates. The original argument has neither number.
+
+**Strongest case for your position.** Dark mode is often cheap, frequently requested and expected by default, and power users matter disproportionately on a forum. That case is real. But it argues for a **low-cost quick win**, not top priority. If your real goal is getting dark mode shipped, "quick win to run alongside the main priority" is both easier to sell and easier to defend than "top priority." Pitching it as the top priority invites a comparison with the other candidates that you currently have no data to win.
+
+**Downside.** Low and reversible. The real costs are the work that gets pushed aside and the credibility hit if your argument gets taken apart in the room. The second is the bigger risk if you go in with the current framing.
+
+**What I don't know, and what would change this.** Your effort estimate, the other roadmap candidates and next quarter's business goal. Any of these could change the recommendation. If the effort is small and the poll of a broader sample confirms demand, the case for dark mode gets much stronger. If the effort is large and the goal is growth, it probably shouldn't lead the roadmap.

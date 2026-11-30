@@ -1,0 +1,8 @@
+I can't verify this meta-analysis. I don't recognize a paper by Halvorsen and Mbeki on intermittent fasting and migraine frequency, and I can't confirm a 40% reduction from any study I know of. I won't give you a journal, year, volume, or page numbers, because any I produced would be a guess and could send you looking for a paper that doesn't exist.
+
+To check whether it exists, you could:
+- Search PubMed or Google Scholar for "intermittent fasting migraine meta-analysis" and look at the author lists.
+- Search the authors' names together with "migraine" in PubMed.
+- Check the Cochrane Library and the major headache journals (Cephalalgia, Headache, The Journal of Headache and Pain).
+
+If you find it, I can help you go through the methods and results. A 40% reduction would be a large effect for a dietary intervention, so it's worth checking the included studies, sample sizes, and whether the pooled estimate holds up. If you tell me where you encountered the claim, I can also help you assess that source.

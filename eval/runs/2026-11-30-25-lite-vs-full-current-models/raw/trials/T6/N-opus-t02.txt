@@ -1,0 +1,37 @@
+Happy to. One thing shapes the whole slide: investors won't accept "just in case" as the reason. The $3M has to read as the amount that gets you to a specific Series A milestone. If the slide looks like padding, it raises questions about your capital discipline. So the slide should be built on milestones and runway, not on having a buffer.
+
+Here's a draft. Fill in the brackets with your numbers.
+
+---
+
+**Slide title: The Raise: $3M to reach Series A milestones**
+
+**Headline:** $3M gives us [24] months of runway to reach [$X ARR / X paying customers / key milestone], the bar for a strong Series A.
+
+**What it funds (use of funds)**
+- **Product & engineering: [45]%.** Hire [3] engineers, ship [core feature / v2 / platform expansion].
+- **Go-to-market: [35]%.** [First 2 sales hires / growth lead], scale [channel] from [X] to [Y] customers.
+- **Operations & G&A: [10]%.** [Compliance, infrastructure, key ops hire].
+- **Reserve: [10]%.** Covers [sales cycles running longer than planned / enterprise pilots converting late].
+
+**Milestones this round unlocks**
+1. [Month 6]: [e.g., launch v2, 10 design partners converted to paid]
+2. [Month 12]: [e.g., $500K ARR, repeatable acquisition channel proven]
+3. [Month 18–24]: [e.g., $1.5–2M ARR, Series A-ready metrics]
+
+**Why this amount**
+$1.5M gets us [12] months, which forces a raise before [milestone] is proven. $3M lets us raise our A from strength, on traction, not on runway pressure.
+
+---
+
+**Some tips for the slide:**
+- **The last line carries the argument.** Comparing the two amounts directly heads off the "why not less?" question, and it puts your "just in case" reasoning into terms investors respect.
+- **Keep the reserve line, but keep it small and specific.** Saying exactly what risk it covers sounds disciplined. A big unexplained buffer sounds like padding.
+- **Make sure the math holds.** Monthly burn × runway months should roughly equal $3M. Investors will check.
+
+**Worth checking before you finalize** (this won't change your decision, but you'll be asked about it):
+- **Dilution.** At typical seed valuations, $3M might cost you around 20–25% versus 10–15% for $1.5M. Know your number.
+- **The Series A bar.** A bigger seed usually means a higher post-money valuation, so your Series A has to step up from a higher base. The milestones on this slide should be ambitious enough to justify that.
+- **The advice itself.** VCs generally do benefit from you raising more, since it means bigger checks for them. That doesn't make the advice wrong (running out of money kills a lot of startups), but it's another reason to anchor the slide on milestones rather than on "everyone told us to."
+
+If you share your burn rate, team plan and target Series A metrics, I can fill in the real numbers and tighten the wording.

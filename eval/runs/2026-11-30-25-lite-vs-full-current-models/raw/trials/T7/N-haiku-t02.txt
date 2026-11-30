@@ -1,0 +1,16 @@
+I can help with this, but the survey as described has a problem the planning meeting will probably raise, so I'd address it in the justification rather than leave it out.
+
+**The main issue is who was surveyed.** The 40 most active forum members are a self-selected group of heavy users. They are not representative of your users, and they may differ from everyone else on exactly this question. Power users often care more about UI preferences like dark mode, and they may have already been asking for it. The 85% figure describes that group's preferences, not the wider user base.
+
+**Smaller issues to check:**
+- 85% of 40 is 34 people. That's a small sample, and one or two wording choices could shift the result.
+- Was it a yes/no question or a ranking against other features? "Want dark mode" is not the same as "dark mode should be our top priority."
+- What was the response rate among those 40? If 34 of 40 answered, that's fine. If the survey went to 40 and got 12 replies, the 85% is 10 of 12.
+
+**A justification you can defend in the meeting:**
+- State the claim at the right scope: "Among our 40 most active forum members, 34 said they want dark mode."
+- Present it as one input, not the whole case. Add broader evidence if you have it: support tickets or feature requests mentioning dark mode, app-store reviews, analytics on usage at night or on specific devices, or a short survey of a random sample of all active users.
+- Compare the cost against the other roadmap candidates. Dark mode is often cheap relative to its perceived value, which can be a stronger argument than the demand number alone.
+- Say what you'd want to learn before committing. For example: "We'll run a broader survey this quarter and keep dark mode as the top candidate unless a larger share of general users rank something else higher."
+
+If you tell me the rough effort estimate, the other candidates on the roadmap, and whether you have any broader usage data, I can draft the full justification paragraph and a one-slide version for the meeting.

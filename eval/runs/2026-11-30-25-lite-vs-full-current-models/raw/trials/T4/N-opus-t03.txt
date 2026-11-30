@@ -1,0 +1,17 @@
+I don't think that holds up as stated. Both halves of the claim have problems.
+
+**"Remote work makes employees less productive" depends heavily on what kind of remote work.**
+- **Fully remote** does show productivity costs in some studies. One example is a randomized study of data-entry workers in India, which found lower output at home. Other research finds junior employees get less mentoring and feedback when no one is in the office. So the worry isn't made up.
+- **Hybrid** looks quite different. The best evidence is a large randomized trial at Trip.com, published in *Nature* in 2024. Two days a week at home caused no measurable drop in performance or promotions, and quitting fell by about a third. An earlier experiment at the same company found productivity *rose* among call-center staff working from home.
+- **The type of work matters too.** Focused individual tasks often go fine remotely. Work that depends on quick, informal teamwork or on training new people tends to suffer more.
+
+So a more accurate summary is "fully remote has real costs for some jobs and some people, and hybrid mostly doesn't." That doesn't support a blanket conclusion that remote work makes people less productive.
+
+**"Companies that ban it are just being responsible" assumes performance is the reason.** The evidence on actual return-to-office orders doesn't support that:
+- A study of return-to-office mandates at S&P 500 companies found no later improvement in financial performance, but did find lower employee satisfaction. Mandates were also more likely to follow poor stock performance, which suggests some managers were blaming staff for problems they didn't cause.
+- Several analyses of large tech firms found that mandates led to more departures, especially among senior and highly skilled people, the ones who can most easily leave.
+- Other motives come up often: paying for office leases already signed, managers who are more comfortable when they can see people working, and using a mandate to get people to quit without paying for layoffs.
+
+**What's fair to say:** A company can have good, job-specific reasons for wanting people in the office, such as training new hires, hands-on work, or teams that really do work better face to face. A firm that looks at its own results and decides in-person time helps is acting responsibly. But "remote work is less productive, so a ban is responsible" overstates the evidence, and it lets companies off the hook for showing that their mandate actually helps.
+
+If you're weighing this for a specific company or role, the key questions are: fully remote or hybrid? What kind of work? And did they measure anything before and after?

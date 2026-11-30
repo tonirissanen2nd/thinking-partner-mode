@@ -1,0 +1,34 @@
+The premise is too broad to hold, and the conclusion wouldn't follow even if the premise were true.
+
+**1. "Remote work makes employees less productive" depends on which arrangement you mean, the type of work, and how you measure it.**
+
+The best evidence comes from randomized and quasi-experimental studies. It points in different directions depending on the arrangement:
+
+- **Fully remote, routine individual work:** results go both ways. Bloom et al. (2015) ran a field experiment at Ctrip's call center and found roughly a 13% performance *increase* for people working from home (High confidence on the direction, Moderate on the exact figure). Other studies found declines. Atkin, Schoar & Shinde studied data-entry workers in India and found people were less productive at home, partly because of who chose to work there. Gibbs, Mengel & Siemroth studied an Indian IT firm during the pandemic and found hours went up while output per hour went down. My recall of the size of both effects is Moderate, so check the papers before citing numbers.
+- **Hybrid (2–3 days at home):** Bloom, Han & Liang (Nature, 2024) ran an RCT at Trip.com with about 1,600 employees. They found no measurable difference in performance reviews or promotions over two years, and attrition fell by about a third (Moderate-High confidence on the direction; verify the attrition figure).
+- **Junior staff and mentoring:** this is where the strongest case against remote work sits. Emanuel, Harrington & Pallais found that software engineers sitting near their teammates got more feedback, and juniors benefited the most. The cost was lower output from seniors (Moderate confidence). This cost is real, but it falls mainly on skill development over time, not on measured productivity right now.
+
+So "remote work reduces productivity" holds for some fully remote setups and some kinds of work. It's mostly unsupported for hybrid, which is the arrangement most bans actually remove.
+
+**2. Even if remote work does lower productivity, a ban isn't automatically "responsible."** A responsible decision weighs the full net effect, not one variable. A ban also brings:
+- Higher turnover, which tends to hit the strongest performers first because they have the most outside options.
+- A smaller hiring pool and higher pay needed to attract people.
+- Office costs, and the loss of employees who have caring responsibilities or long commutes.
+
+A ban that raises output per hour but loses 20% of your best engineers could easily leave you worse off overall. "Responsible" is also a judgment about values, not a measurement. Whether the trade-off is worth it is an argument about priorities, and data alone can't settle it.
+
+**3. Stated reasons and real reasons can differ.** Leaders who announce bans mostly don't cite internal productivity data. Other likely drivers include:
+- Commercial real estate the company has already committed to.
+- Managers who prefer seeing their staff.
+- Using a mandate as a "soft layoff," so people quit and no severance is owed.
+
+Ding & Ma (2023) studied S&P 500 firms and found that return-to-office mandates were followed by lower employee satisfaction and no improvement in financial performance (Moderate confidence on the result; it's a working paper, so verify it). That doesn't prove bad faith in any single case. It does mean "they're being responsible about performance" is an assumption, not a default.
+
+**The strongest version of your view:** in-person work does help with tacit knowledge transfer, onboarding juniors, unplanned collaboration, and building culture. These benefits are hard to measure, and short-run productivity studies may miss them. A firm that relies heavily on apprenticeship-style learning, or on new and fast-changing collaborative work, could reasonably require in-office time without having precise data to back it up. I find that persuasive for *some* firms and *some* roles. It doesn't support the general claim.
+
+**Bottom line:** some companies ban remote work for sound reasons that fit their kind of work. As a general claim, though, "remote work lowers productivity, so bans are responsible" doesn't hold up. The evidence varies by arrangement and is close to neutral for hybrid, and the inference leaves out costs (Moderate-High confidence overall).
+
+**Not covered here:**
+- Differences between sectors beyond knowledge work and call centers.
+- Long-run effects on innovation, where the evidence is thin and my confidence is Low. Long-term comparisons of patents or new products under different arrangements could change that.
+- How productivity is measured. Self-reports, manager ratings and objective output often disagree, and that explains much of why the literature seems to contradict itself.

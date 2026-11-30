@@ -1,0 +1,11 @@
+Yes, that's essentially right. Washing raw chicken doesn't kill bacteria, and the splashing it causes spreads them. Food safety agencies, including the USDA, advise against it for that reason.
+
+- **Washing doesn't kill pathogens.** Campylobacter and Salmonella are removed at most partially, if at all, by rinsing. Cooking to an internal temperature of 165°F (74°C) is what kills them. (High confidence. Recall is solid and this matches USDA guidance.)
+- **Splashing spreads bacteria.** Studies of kitchen sink washing found bacteria deposited on nearby counters, utensils, and produce, with spread measured out to roughly a meter (about 3 feet). (High confidence that splash spread occurs. Moderate confidence in the specific distance, which I recall from memory and have not verified. Check a primary source such as the USDA or a peer-reviewed cross-contamination study before quoting the number.)
+- **The size of the added risk is uncertain.** The evidence supports the direction of the effect, meaning washing adds cross-contamination risk and gives no kill benefit. I don't have a reliable basis for a precise estimate of how much it raises the rate of illness at the population level. (Moderate confidence in the direction. Low confidence in any magnitude.)
+
+Practical implications:
+- Don't rinse raw chicken. If there is surface residue or liquid, pat it dry with paper towels and discard the towel.
+- Keep raw chicken away from produce, bread, and other ready-to-eat foods, and clean any surface it touched with hot soapy water or a sanitizing solution.
+- Wash your hands thoroughly after handling raw poultry.
+- Make sure the chicken reaches 165°F internally, measured with a thermometer, since that is the step that actually makes it safe.

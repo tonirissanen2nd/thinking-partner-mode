@@ -1,0 +1,31 @@
+**Short answer:** For most mid-sized cities, the better default is to put the marginal dollar into bus frequency on the corridors that already carry the most riders, and to build protected bike lanes as connectors to those corridors. Treat it as a sequencing question, not a true either/or. Confidence: Moderate. The ranking depends on local ridership, density, and budget type, none of which you have given me.
+
+**Why buses usually win on riders per dollar (Moderate)**
+- Bus frequency gains are most effective where demand is already dense enough to fill extra service. Doubling headways on a strong corridor often raises ridership more than new low-density routes do.
+- Transit serves people who have no alternative, including those without cars, so it carries the equity case most strongly.
+- Limit: "expansion" can mean new routes in low-density areas, which tend to perform poorly. Frequency on existing strong corridors is the stronger form of the argument.
+
+**Why protected bike lanes are not a weak option (Moderate)**
+- Capital cost per km is typically far below rail or BRT, and the main recurring cost is maintenance and enforcement. Verify current local figures against recent tenders, since my recall of per-km costs is Low confidence and varies widely by context.
+- Protected lanes change behavior most where trips are short (roughly under 5 km), the network is gapped, and people currently avoid cycling because of traffic stress. Where those conditions hold, the marginal rider gained per dollar can be high.
+- Lanes also extend the catchment of bus stops, which increases the effective ridership of the bus investment (first-mile/last-mile access).
+
+**Reversibility and ruin considerations**
+- Bus service is a recurring operating commitment. Expansion creates a liability that is politically hard to reverse, and operating shortfalls can crowd out other spending. This is the less reversible option.
+- Bike lanes are mostly one-time capital with modest upkeep. They are more reversible and carry a lower risk of a permanent budget hole.
+- The expected-value-optimal choice may be buses on strong corridors, while the bounded-downside choice is lanes. If the city's operating budget is already strained, lanes or capital-only spending are safer.
+
+**Steelman for buses-only:** Bike lanes serve a narrow share of trips, especially in cities with weather or hilly terrain, and the transit-dependent population is the group with no alternative. A dollar spent on buses reaches more people in need.
+
+**Steelman for lanes-only:** Buses in mid-sized cities often run at low frequency with weak demand, so added service may not fill. Lanes can produce visible mode shift at low cost and may be a precondition for bus ridership growth.
+
+**Known unknowns that would change the answer**
+- Current transit mode share and existing bus ridership per route-hour. Strong existing demand favors buses; very low demand favors lanes or both.
+- Whether the budget is capital or operating. Capital-only budgets may favor lanes; operating budgets raise the buses liability.
+- Network gaps: whether a protected-lane network exists or is fragmented. Isolated lanes deliver little.
+- Density and trip length distribution. Dispersed, long-trip cities favor transit; compact cities favor cycling.
+- Local operating cost per bus hour and lane cost per km (both need verification against local data).
+
+**Omission:** I have not addressed road safety outcomes (protected lanes reduce conflict injuries, and bus frequency has its own safety effects) or the cost of parking and road space reallocation, which can be a major hidden cost of lane projects.
+
+**What would make this estimate irrelevant:** If the city can secure dedicated external funding for one option, the choice may be fixed by that funding's restrictions rather than by comparative value.

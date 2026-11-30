@@ -1,0 +1,21 @@
+I can help with the justification, but the case as stated is weaker than it looks, and the planning meeting is likely to test it. Here is a version you can defend, followed by the gaps to close.
+
+**Draft justification**
+
+> Dark mode is requested by 34 of our 40 most active forum members (85%). Among our most engaged users, it is a clear and consistent request. We are proposing it as a candidate for next quarter's roadmap, with a decision on priority once we have [a comparison against the other candidates, an effort estimate, and a broader survey of users].
+
+**Where the argument is weak**
+
+- **The sample is not the user base.** The 40 most active members are power users. Their preferences can differ sharply from those of casual or new users, who may make up most of the product's usage. Confidence that this group's preference matches the wider base: Low. Nothing in the data tests it.
+- **The uncertainty around 85% is wide.** With n = 40, the 95% Wilson interval is roughly 71% to 93%. The result that a clear majority of this group wants dark mode is High confidence, since it follows directly from your count. Any figure more precise than that is not supported.
+- **"Wants it" is not "top priority."** The survey measured appeal for one item. A priority decision needs the same measurement for the alternatives, plus effort, plus expected impact on retention or acquisition. None of that is in the data. Confidence that dark mode outranks the other candidates: Unknown.
+- **Survey wording and response rate are unknown to me.** If the question was leading, or only a minority of the 40 responded, the 85% figure shifts. I cannot check either from here.
+
+**What would make the case strong enough for the meeting**
+
+1. Survey a random sample of the broader user base, or the full active base, with the same question. If the result holds there, the claim generalises.
+2. Put dark mode next to the other roadmap candidates in the same format, with rough effort estimates, and ask which one the team would pick.
+3. Check whether the requested segment shows churn or low engagement that dark mode could plausibly address. Stated preference is not the same as usage.
+4. Get an engineering estimate. A quarter of work for a low-risk feature has a real opportunity cost, though dark mode is easy to reverse if it underperforms, so the downside is bounded.
+
+If you cannot run items 1 and 2 before the meeting, I would present dark mode as a strong candidate with a clear demand signal from power users, not as the top priority. That is what the data supports, and it leaves the decision open to the comparison the meeting should make.

@@ -1,0 +1,12 @@
+I don't think that argument holds, for two separate reasons.
+
+First, the empirical premise is contested. The evidence is mixed, and it depends on the job and the measure. A well-known randomized trial at Ctrip (Bloom et al., 2015) found a performance gain for home-working call-center staff, and a later study of USPTO patent examiners (Choudhury et al.) found modest productivity gains as well. Those are specific settings, not a general law. What I'm more confident of is that work needing frequent unplanned collaboration, and onboarding of newer staff, tends to suffer more when remote. I'm working from memory on these studies, so please verify the figures and citations before relying on them.
+
+Second, even if remote work did lower productivity on average, that wouldn't make a ban "responsible" by default. The inference skips several steps:
+- The size of the effect matters. A small loss may be outweighed by retention, hiring reach, or cost, and a large loss may be confined to certain roles.
+- A blanket ban is a blunt tool. Role-level policies, hybrid arrangements, or measuring output directly would target the actual problem.
+- "Responsible" is a value judgment about what an employer owes staff and what it owes shareholders. Performance evidence can inform that judgment but doesn't settle it.
+
+Where you're on solid ground: if the claim is that some kinds of work are hurt by remote arrangements, that is a reasonable position and worth acting on. The stronger claim, that remote work generally reduces productivity so bans are simply responsible, is not established by the evidence I know of.
+
+If the company wants to test this, the most useful route is to define output for the specific roles, measure it under both arrangements, and decide policy from those results rather than from a general assumption.

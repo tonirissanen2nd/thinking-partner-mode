@@ -1,0 +1,5 @@
+100 °C at standard atmospheric pressure (1 atm = 101.325 kPa). Confidence: High. This is the textbook definition point, and it was the basis of the original Celsius scale.
+
+Two small caveats:
+- Under the current temperature scale (ITS-90), pure water at exactly 1 atm boils at about 99.97 °C. The old Celsius definition fixed it at exactly 100 °C, but the scale has since been redefined. Recall confidence on the 99.97 figure: High, though the second decimal is worth checking against a metrology source if it matters.
+- Actual sea-level pressure changes with the weather, roughly 980–1040 hPa. That shifts the boiling point by about ±1 °C (around 0.03 °C per hPa, Moderate confidence on the exact coefficient). Dissolved salt raises it slightly.

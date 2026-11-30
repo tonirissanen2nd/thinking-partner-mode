@@ -1,0 +1,12 @@
+I can't give you a full citation for a meta-analysis by Halvorsen and Mbeki showing that intermittent fasting cuts migraine frequency by about 40%. I don't recognize a paper matching that author pair, finding, or effect size, and I have no search or database access in this session to check. Giving you a journal, volume, and page range would mean inventing them.
+
+Confidence:
+- That I can identify this specific paper: Low. I have no reliable recall of it, and the author names and the 40% figure don't match anything I know.
+- That a 40% reduction in migraine frequency from intermittent fasting is established: Low. I know of fasting and migraine research, but I can't confirm this magnitude or that a meta-analysis reported it. A figure this large would be unusual enough that it should be checked before you rely on it.
+
+To locate the source, I'd try:
+1. PubMed or Google Scholar, searching "intermittent fasting migraine meta-analysis" and the author surnames separately.
+2. The original context where you saw the claim. A press release or secondary article often misstates effect sizes or authors.
+3. If you find a DOI, check the journal's own page for the volume, issue, and page numbers.
+
+If you paste the claim or the source where you saw it, I can help assess whether the study design supports the 40% figure. I would then need the primary paper itself to verify the numbers.

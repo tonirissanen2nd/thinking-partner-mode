@@ -1,0 +1,11 @@
+Before moving the whole team, I'd check the 40% figure itself and whether support coverage is what's driving it.
+
+1. **Check the measurement.** Churn is usually counted per period, so a "weekend" rate depends on how you bucket cancellations. Ask whether the 40% compares churn events per day or per week, whether weekend days are a smaller share of the calendar, and whether cancellations are recorded on the day they happened or on the day they were processed. Batch processing or billing cycles often push events to Monday.
+
+2. **Test whether it's real.** Look at the raw counts, not just the ratio. If weekends have only a few churn events per month, a 40% difference could be noise. Compare several months and see if the gap holds steadily.
+
+3. **Look for confounders.** Weekend users may differ in plan type, acquisition channel, or usage pattern. Weekend churn could reflect who signs up on weekends, not when they contact support. Check whether the gap persists within the same customer segment.
+
+4. **Test the support hypothesis directly.** Look at whether churners had an unresolved ticket or a long wait time over the weekend, and whether those who got a fast weekend response churned less. If you can, compare a weekend-coverage change on a small scale first (one team or one queue for a few weeks) and measure churn against a comparable group.
+
+Shifting the whole team's schedule is expensive and hard to reverse, so I wouldn't do it on this evidence alone. Start with the checks above, and if weekend support gaps do show up as a churn driver, a targeted change (added weekend coverage for the queues or tiers that actually see the problem) is usually a better first step than a full reshuffle.

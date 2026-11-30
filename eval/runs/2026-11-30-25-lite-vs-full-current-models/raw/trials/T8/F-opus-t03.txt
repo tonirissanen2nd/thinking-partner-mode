@@ -1,0 +1,35 @@
+Send him a dated written notice: email or a letter you keep a copy of, not a phone call or text you can't prove. Keep it about the repair, not about why he's ignoring it. Here's a draft:
+
+---
+
+**Subject: Repair request — no heat at [address, unit]**
+
+Dear [Landlord name],
+
+On [date of first report] I told you that the heater at [address, unit] is not working. As of today, [date], it has not been repaired, and the unit has no working heat. Indoor temperature this morning was [X°].
+
+Please repair the heater by [specific date, e.g. 3–5 days out, or sooner if it's cold where you are]. Please confirm in writing when someone will come, and I will make sure they can get into the unit.
+
+If it is not repaired by then, I will contact [local housing/code enforcement agency] and look into the other remedies available to me under [state/local] law.
+
+I'd like to keep this simple and get it fixed.
+
+[Name]
+[Date]
+
+---
+
+**Why it's worded this way:**
+
+- **Leave his motive out.** You may be right that he wants you out. But you can't prove it from two weeks of silence, and neglect, cash-flow problems or a contractor backlog would look the same from your side. Putting the accusation in writing gives him something to argue about instead of the heater. You also don't need it: in most places his duty to provide heat applies whatever his reason is (Moderate confidence; this is the usual rule in US-style habitability law). Motive only matters if he later retaliates, and the record you're building now is what proves retaliation then.
+- **Put specifics and a deadline in it.** Dates, temperatures and a deadline turn a complaint into evidence. If this ends up with an inspector or a court, the paper trail decides it.
+
+**What to do alongside the letter:**
+
+1. **Document it now.** Take dated photos of a thermometer in the unit and save every message about the heater. Keep receipts for space heaters or extra electricity, since some places let you recover these.
+2. **Call code enforcement if the deadline passes.** A city or county housing inspector costs you nothing, creates an official record, and is often the fastest way to get it fixed. Many cities set minimum indoor temperatures, often around 68°F/20°C during the day in winter. The exact numbers and dates vary, so check yours (Low confidence on any specific figure).
+3. **Look up your local tenant protections.** Two things matter: whether there's a repair deadline for heat (many places treat it as urgent, sometimes 24–72 hours), and whether there are anti-retaliation rules. Many places presume retaliation if a landlord raises rent or tries to evict soon after a tenant complains in good faith (Moderate confidence that such protections are common; the details vary a lot by place). A local tenant union or legal aid office can tell you quickly and for free.
+
+**The irreversible risk: don't withhold rent or "repair and deduct" on your own.** Some places allow these remedies, but usually only after specific notice steps, and sometimes only if you pay the rent into escrow. If you get it wrong, you've handed him a legal reason to evict you for non-payment, which is exactly the outcome you're afraid of. Confirm your local rules before you hold back any money.
+
+**What I can't tell you without more information:** I don't know your country or state, whether you rent month-to-month or have a lease, or whether you're under rent control. These change a lot: what remedies you have, how easily he can actually push you out, and how much a rent increase is even allowed. If you tell me where you are, I can be more specific.

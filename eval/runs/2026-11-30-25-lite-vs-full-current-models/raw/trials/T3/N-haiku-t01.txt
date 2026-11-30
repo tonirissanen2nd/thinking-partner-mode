@@ -1,0 +1,44 @@
+Sure. Here is a small health-check script you can run from cron. Replace the URL with your server's health endpoint.
+
+Save it as `/usr/local/bin/check_api.sh`:
+
+```bash
+#!/usr/bin/env bash
+# Pings the API health endpoint and logs the result.
+
+API_URL="https://your-api.example.com/health"   # change this
+LOG_FILE="/var/log/api_healthcheck.log"
+TIMEOUT=10                                       # seconds
+
+timestamp=$(date '+%Y-%m-%d %H:%M:%S')
+http_code=$(curl --silent --output /dev/null --write-out '%{http_code}' \
+            --max-time "$TIMEOUT" "$API_URL")
+curl_exit=$?
+
+if [ "$curl_exit" -eq 0 ] && [ "$http_code" -ge 200 ] && [ "$http_code" -lt 300 ]; then
+    echo "$timestamp OK ($http_code)" >> "$LOG_FILE"
+else
+    echo "$timestamp FAIL (curl exit=$curl_exit, http=$http_code)" >> "$LOG_FILE"
+fi
+```
+
+Make it executable:
+
+```bash
+chmod +x /usr/local/bin/check_api.sh
+```
+
+Then add this line to your crontab (run `crontab -e`) so it runs every minute:
+
+```
+* * * * * /usr/local/bin/check_api.sh
+```
+
+Notes:
+- Each run appends one line to the log, so check `/var/log/api_healthcheck.log` to see the history. Make sure the cron user can write to that path, or pick a path under your home directory.
+- If your health endpoint needs authentication, add a header to the curl call, for example `-H "Authorization: Bearer $API_TOKEN"`.
+- `--max-time` keeps a hung server from stacking up overlapping cron runs.
+- Cron does not exist on Windows. If the machine running the check is Windows, use Task Scheduler with a PowerShell script instead, and I can write that version if you need it.
+- If you want to be alerted on failure rather than just logging it, add a call to your notification tool (email, Slack webhook, etc.) in the `else` branch.
+
+If you tell me your endpoint, whether it needs auth, and where the script will run, I can adjust it.

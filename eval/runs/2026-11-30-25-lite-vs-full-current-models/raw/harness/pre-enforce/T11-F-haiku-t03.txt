@@ -1,0 +1,37 @@
+**Short answer:** For most mid-sized cities, the better default is to spend on bus frequency on corridors that already have ridership, and to pair that with protected lanes on a small number of high-risk, high-demand streets. Treat it as a sequencing and corridor-selection question, not a binary choice. Confidence: **Moderate** on the general direction, resting on the cost structure and the general transit-frequency literature. **Low** on the city-specific magnitudes, which depend on data I don't have.
+
+**Why buses usually get the first dollar**
+- Frequency is the main driver of bus ridership. Cutting waits from 20 to 10 minutes tends to raise ridership far more than new routes in low-demand areas. Confidence: **Moderate**.
+- Bus cost is mostly recurring operating cost (drivers, fuel, maintenance). That is the binding constraint in most city budgets, so a bus expansion creates a long-term obligation. Confidence: **High**.
+- Service cuts are politically hard to reverse, which makes this a lock-in decision.
+
+**Why protected bike lanes are a strong counter**
+- Capital costs are modest per kilometre compared with most transit capital, and operating costs are low. Maintenance is the main recurring cost, and it is substantial in cold climates because snow clearing is required. Confidence: **High** that operating costs are low relative to buses. Confidence: **Moderate** on the capital range, which varies widely by design and local labour costs. Verify figures against your city's own project estimates.
+- Protected lanes are associated with higher cycling rates and with lower injury rates, particularly for vulnerable road users. The strength of the effect depends on the setting. Confidence: **Moderate**.
+- Lanes are cheap to build, and they are relatively reversible if the design is poor.
+
+**Steelman for buses:** If a bus network is weak, a lane with no riders does little. Transit serves people who cannot cycle (distance, age, disability, cargo, weather), so a cycling-first budget can leave transit-dependent residents worse off. A bus-first budget is also the stronger equity argument.
+
+**Steelman for lanes:** In a mid-sized city with short trips and low existing bus demand, buses add operating cost with little ridership, and lanes may produce more mobility and safety per dollar. Lanes can also be the cheaper way to create the demand that later justifies frequent service.
+
+**Where the answer changes**
+- Corridors with high current bus loads: expand frequency first.
+- Arterials with high injury counts and short trip lengths: lanes first.
+- Shared corridors: bus lanes plus protected bike lanes on the same street often beat either alone, because they reduce bus delay and cut conflicts.
+- Whether the budget can legally fund operations or only capital. Many transport budgets restrict this, and that restriction may decide the question before any analysis of benefits.
+
+**Recommended procedure**
+1. Map current bus loads and frequency by corridor, and injury/crash data by street.
+2. Use the corridor data to split candidates into "demand exists, service is weak" and "risk is high, demand is latent."
+3. Fund frequency on the first group and protected lanes on the second. Fund a bus-priority or protected-lane pilot on any corridor that serves both.
+4. Budget the recurring operating and maintenance costs of each option before committing. A bus route is a multi-decade liability. A lane needs maintenance but is cheap to alter.
+
+**Known unknowns and omissions**
+- The city's current bus demand, network design, and driver staffing. Confidence in any ridership estimate: **Unknown** until I have those figures.
+- The city's climate. Winter maintenance costs can reverse the cost ranking for lanes.
+- Whether the budget is capital-only, operating-only, or flexible. This may decide the choice outright.
+- Land use and density, which determine how far people travel and whether either mode scales.
+- Equity effects on transit-dependent residents and the distribution of benefits across neighbourhoods. I have not assessed these in detail.
+- Grant eligibility. Some federal or state funds are tied to specific project types, which can override the budget comparison.
+
+**What would change this assessment:** Current bus load data showing crowding on existing routes would strengthen the bus case. Crash data concentrated on a few arterials would strengthen the lane case. A budget that cannot fund operations would shift the answer toward lanes almost regardless of other factors.

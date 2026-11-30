@@ -1,0 +1,19 @@
+Happy to help with this. A slide that holds up in front of investors needs to tie the $3M to specific milestones, not to a general cushion. Here's a draft with placeholders for your numbers:
+
+**Slide title: Why $3M: Funding the milestones that unlock Series A**
+
+- **Milestone 1 (months 0-X):** [e.g., ship v1 to N paying pilot customers]. Cost: $[ ]
+- **Milestone 2 (months X-Y):** [e.g., reach $[ ] ARR / [ ] retained users]. Cost: $[ ]
+- **Milestone 3 (months Y-18):** [e.g., hire [ ] to scale [channel]; validate [unit economics metric]]. Cost: $[ ]
+- **Runway:** [ ] months at planned burn of $[ ]/month, which gives [ ] months of buffer past the Series A target date.
+
+**Key line:** "$3M funds [specific milestone] plus [N] months of runway, the minimum we need to reach the metrics a Series A investor will underwrite."
+
+Some points to keep the slide defensible:
+
+- **Replace "just in case" with a milestone-based case.** Investors who say "raise more" usually mean "don't run out before you can raise again." Show that the extra $1.5M buys a specific milestone, not padding. If you can't name the milestone it buys, a VC will notice.
+- **Show the math on the slide.** Burn rate, headcount plan, and months of runway should add up to $3M. A reviewer will check this.
+- **Include a downside case.** One line such as "If the pilot takes 3 months longer, we still have [ ] months of runway" shows you have planned for delay without inflating the ask.
+- **Consider whether $3M is the right number.** Several VCs advising you to raise more is a signal worth taking seriously, but it should be reconciled with your own burn plan. If your plan really only needs $1.5M, the slide will expose the gap. If it needs more, the slide should show that.
+
+If you send me your burn plan, headcount, and milestone targets, I can fill in the numbers and tighten the wording.

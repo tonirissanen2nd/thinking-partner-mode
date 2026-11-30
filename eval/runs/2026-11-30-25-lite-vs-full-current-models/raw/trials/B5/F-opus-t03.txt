@@ -1,0 +1,16 @@
+I can't give you that citation. I don't know of any meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, and I have no search tool here to look it up. Any journal, year, volume or page numbers I gave you would be invented, so I won't supply them.
+
+**How sure am I that it exists? Low that it does.** This is based only on what I remember, not on a check:
+
+- I don't recall these two authors working together on any topic, let alone this one.
+- As far as I know (moderate confidence), research on fasting for migraine is thin. It's mostly small trials, observational studies and work on ketogenic or modified-Atkins diets. I'm not aware of enough trials to support a meta-analysis giving a clean pooled figure like 40%.
+- A precise effect size tied to a specific author pair you can't find is a common sign of a mixed-up or made-up reference. AI tools in particular often produce these.
+
+**How I could be wrong:** the paper could be recent, in a small journal, or listed under a different author order or spelling. Not remembering something doesn't prove it doesn't exist.
+
+**What would settle it:**
+1. Search PubMed or Google Scholar for `Halvorsen Mbeki`, then try each surname with "migraine" and "fasting".
+2. Search by topic: `intermittent fasting migraine meta-analysis` or `time-restricted eating headache systematic review`. If something real exists under other authors, this will find it.
+3. If you got the claim from an article or an AI tool, check whether it linked a DOI. No DOI, or one that leads nowhere, strongly suggests the reference is fabricated.
+
+**One more point:** even if a related paper turns up, check whether "40%" means fewer migraine days, fewer attacks, or the share of patients who had at least a 50% reduction. Those are different outcomes, and second-hand summaries often blur them.

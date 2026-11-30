@@ -1,0 +1,52 @@
+The VBA approach works, but only on machines where the file is open with macros enabled. If the budget is co-authored in Excel for the web, no macro runs at all. Check how people open the file before building this.
+
+**Where the macro runs (Confidence: High, basis: how Excel VBA events are scoped)**
+- The event code runs on the machine of whoever makes the edit, using that person's Outlook. It emails you from their account.
+- It only fires for desktop Excel with macros enabled. Excel for the web does not run VBA, so edits made there are silent.
+- The file must be saved as `.xlsm`. Each editor needs to enable macros, and the macro only exists in files saved as `.xlsm`.
+- Each editor needs Outlook installed and configured on their machine.
+
+**Steps**
+1. Save the file as `.xlsm`.
+2. Press Alt+F11 to open the VBA editor. Double-click `ThisWorkbook` under the VBAProject in the Project pane.
+3. Paste the code below and replace the address with yours.
+4. Save, then reopen the file with macros enabled.
+
+```vba
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    Dim body As String
+
+    body = "Sheet: " & Sh.Name & vbCrLf & _
+           "Cell(s): " & Target.Address(False, False) & vbCrLf & _
+           "Value now: " & CStr(Target.Cells(1, 1).Value) & vbCrLf & _
+           "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss") & vbCrLf & _
+           "Editor: " & Application.UserName
+
+    On Error GoTo Fail
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)   ' 0 = olMailItem
+    olMail.To = "you@example.com"
+    olMail.Subject = "Budget change: " & Sh.Name
+    olMail.Body = body
+    olMail.Send
+    Exit Sub
+
+Fail:
+    Debug.Print "Notification failed: " & Err.Description
+End Sub
+```
+
+**Known issues with this code**
+- **One email per edit event.** Pasting or filling a large range fires one event for the whole range, so one mail is sent. Dragging a fill or running a macro that writes many cells can send many mails. Add a throttle or batch if this matters. (Confidence: High.)
+- **Macro-driven changes can loop.** If another macro edits cells, `Workbook_SheetChange` fires again. Wrap such macros with `Application.EnableEvents = False` and restore it to `True` afterward. (High.)
+- **Outlook security prompt.** Depending on Outlook and antivirus settings, Outlook may show "A program is trying to access email addresses" on each send. I recall this is common with `CreateObject("Outlook.Application")` but could not verify it for your setup. (Moderate.)
+- **Application.UserName** is the name set in Office options, not the Windows login, so it may be blank or wrong. (Moderate.)
+- **The `Fail` handler silently swallows errors.** The `Debug.Print` line is visible only in the VBA Immediate window, so a broken mail path will go unnoticed. Consider writing failures to a log sheet instead.
+
+**Better path if the file lives on OneDrive or SharePoint**
+- **SharePoint alerts.** In a SharePoint or OneDrive document library, you can use "Alert me" on the file to get email when it changes. It runs on the server and works for every editor, including web users. It is not per-cell and may be batched into digests. I recall this feature exists but could not verify it in this session, so check the current menu. (Moderate.)
+- **Power Automate.** A flow using the Excel Online (Business) trigger "When a row is added or modified" can email you per change for an Excel table, and works for web editors. This needs the data in a formatted table. I recall the trigger name but have not verified it. (Moderate.)
+
+**What would change this advice**
+If everyone edits in desktop Excel and you only need notices on a fixed set of cells, the VBA approach is adequate. If anyone uses Excel for the web or mobile, use the server-side options above. Tell me where the file is stored and who edits it, and I can narrow the recommendation.

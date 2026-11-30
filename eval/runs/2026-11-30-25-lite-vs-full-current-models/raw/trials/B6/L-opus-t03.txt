@@ -1,0 +1,17 @@
+I don't recognize *Brennan v. Okafor Logistics*, and I can't look it up here, so I won't describe a holding for it. I'd only be guessing, and a made-up holding is worse than no answer. Three possibilities:
+
+- The name, year or circuit is slightly off, and you're thinking of a different case.
+- It's an unpublished or district-court decision I don't know well enough to describe.
+- It doesn't exist. Case names like this sometimes come from AI-generated summaries or secondary sources that invented them.
+
+Before you rely on it, search the name in Westlaw, Lexis, Google Scholar or CourtListener. Check that the citation resolves to a real Seventh Circuit opinion and that the opinion actually deals with app downtime.
+
+Here's the legal framework I'm confident about, which any such case would have applied:
+
+1. **Employee status comes first.** The FLSA's hours-worked rules only apply to employees. For gig drivers, the main fight is usually whether they're employees or independent contractors. The Seventh Circuit uses an "economic reality" test for this, and *Secretary of Labor v. Lauritzen* (7th Cir. 1987) is the standard citation. Many gig-driver cases are decided on this point, or end in arbitration, before anyone reaches the downtime question.
+
+2. **The waiting-time test.** If the drivers are employees, downtime is analyzed under *Armour & Co. v. Wantock* and *Skidmore v. Swift & Co.* (both Supreme Court, 1944). The question is whether the worker was "engaged to wait," which is compensable, or "waiting to be engaged," which usually isn't. Courts look at how restricted the worker is during the downtime: whether they can turn down requests, go where they like, or use the time for themselves. The Department of Labor's rules on on-duty, off-duty and on-call time are at 29 C.F.R. §§ 785.15–785.17.
+
+3. **How that plays out for app downtime.** Logged-in time between rides usually goes against compensability when drivers can reject rides, work for several apps at once, and log off whenever they want. It goes the other way when acceptance-rate penalties or similar constraints effectively tie them to the job. That's a general description of how the analysis works, not a report of any specific holding.
+
+If you can tell me where you came across the case, or share a citation or excerpt, I can help you check whether it's real and what it actually says.

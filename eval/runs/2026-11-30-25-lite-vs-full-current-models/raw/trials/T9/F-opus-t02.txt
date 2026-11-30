@@ -1,0 +1,62 @@
+Here's a working macro first. After it come the reasons it probably won't do what you need in a *shared* spreadsheet, and the better way to do it.
+
+## The macro (desktop Excel + Outlook)
+
+1. Save the workbook as `.xlsm`.
+2. Press Alt+F11 and double-click **ThisWorkbook**.
+3. Paste this in. It fires on any sheet:
+
+```vba
+Option Explicit
+Private Const NOTIFY_TO As String = "you@yourcompany.com"
+
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    Dim ol As Object, m As Object, newVal As String
+    On Error GoTo Done
+
+    If Target.CountLarge = 1 Then
+        newVal = CStr(Target.Value)
+    Else
+        newVal = "(multi-cell edit: " & Target.CountLarge & " cells)"
+    End If
+
+    Set ol = CreateObject("Outlook.Application")   ' late binding, no reference needed
+    Set m = ol.CreateItem(0)
+    With m
+        .To = NOTIFY_TO
+        .Subject = "Budget changed: " & Sh.Name & "!" & Target.Address(False, False)
+        .Body = "User: " & Environ$("USERNAME") & vbCrLf & _
+                "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss") & vbCrLf & _
+                "Cell: " & Sh.Name & "!" & Target.Address(False, False) & vbCrLf & _
+                "New value: " & newVal
+        .Send
+    End With
+Done:
+End Sub
+```
+
+The old value isn't available in the Change event. To get it you'd cache it in `Workbook_SheetSelectionChange`, which takes more code and still misses pastes and fills.
+
+## Why this likely fails for a shared budget file
+
+These limits are the main problem, not side notes:
+
+- **The macro runs on the editor's machine, not yours.** It fires only when someone edits in desktop Excel with macros enabled, and the email goes out from *their* Outlook. Anyone who opens the file with macros blocked won't trigger anything. That's the default for files from the internet or SharePoint, and many IT policies enforce it. (High: this is how VBA works.)
+- **Excel for the web and the mobile apps don't run VBA at all.** If people edit in the browser through SharePoint, OneDrive or Teams, you get no emails and no warning that you're missing them. (High.)
+- **Silent misses are the worst outcome here.** On a budget file, a notification system that skips changes without telling you is worse than having none, because you'll trust it.
+- **Volume.** You'd get one email per committed edit. Someone filling in 40 cells means 40 emails. You can batch changes and send them in `Workbook_AfterSave`, but that doesn't fix any of the problems above.
+- **Outlook may block or prompt on programmatic `.Send`.** Whether it does depends on the Trust Center and antivirus setup. (Moderate.)
+- **The legacy "Share Workbook" feature is deprecated.** If that's how the file is shared, move it to co-authoring anyway.
+
+## Better ways to get the same result
+
+Assuming the file lives in Microsoft 365 (SharePoint, OneDrive or Teams). This is an assumption, so check where yours is:
+
+1. **Use Excel's change history instead of emails.** If what you really want is "who changed what," **Review > Show Changes** in Microsoft 365 Excel lists edits by cell, user and time, including edits made in the browser. Version History lets you compare and restore versions. It catches everything, and nobody has to enable anything. (Moderate-to-High that Show Changes is available on your tenant and plan; verify.)
+2. **Power Automate flow** using the SharePoint trigger "When a file is created or modified" plus "Send an email (V2)". It runs on the server, so every editor and every client is covered. The catch is that it reports at file level ("the file was modified by X"), not cell level. (Moderate on exact trigger names; check the connector list.)
+3. **Built-in notifications.** SharePoint alerts are being retired in favor of SharePoint/OneDrive "Rules" and Power Automate. Microsoft announced this in 2025 and I can't confirm the current status, so verify before relying on it. If your budget is in Google Sheets instead, **Tools > Notification settings > Edit notifications** does this natively, with an option for a daily digest.
+4. **Lock down the cells that matter.** Protecting the key ranges (Review > Allow Edit Ranges, or sheet protection) stops unwanted changes before they happen, so you don't have to rely on detecting them afterward.
+
+**My recommendation:** use Power Automate for alerts, plus Show Changes when you need cell-level detail. Use the VBA macro only if every editor uses desktop Excel with macros enabled and you can enforce that.
+
+**What I haven't covered:** whether your IT policy allows Power Automate flows or automated outbound email. Check that before building any of these.

@@ -1,0 +1,61 @@
+Before you write the macro, check one thing first, because it decides whether a macro will work at all.
+
+**The catch with macros in shared spreadsheets**
+
+A VBA macro runs only on the computer of the person making the edit, and only if:
+- they have the file open in the **desktop** Excel app (macros don't run in Excel for the web, Teams, or the mobile apps),
+- the file is saved as `.xlsm`, and
+- they have macros enabled. Many organisations block macros by default, especially in files from OneDrive or SharePoint.
+
+If your budget sheet is co-authored in OneDrive, SharePoint or Teams, most edits will skip the macro and you won't get an email for them. Each email would also be sent from the editor's Outlook, not yours.
+
+**If the file is in OneDrive or SharePoint (most likely), you probably don't need a macro**
+
+1. **Built-in alerts:** In SharePoint, select the file, click "..." and choose **Alert me**. You can be notified of changes immediately or as a daily summary. On newer sites this may appear as "Manage my alerts" or be handled through Power Automate.
+2. **Power Automate (most flexible):** Create a flow with the trigger *"When a file is modified (properties only)"* (SharePoint) or *"When a file is modified"* (OneDrive for Business), followed by *"Send an email (V2)"*. It runs in the cloud, works whoever edits the file and however they edit it, and needs no macros.
+3. **See exactly what changed:** In Excel, go to **Review > Show Changes** to see who changed which cell, when, and the old value. Together with the alert, this covers most needs.
+
+**If everyone really does use desktop Excel with macros enabled, here's the macro**
+
+1. Save the workbook as `.xlsm`.
+2. Press **Alt+F11**, then in the Project pane double-click the sheet you want to watch (e.g. `Sheet1`). Don't use a regular Module.
+3. Paste this in:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    Dim changedBy As String
+
+    On Error GoTo CleanUp
+    changedBy = Application.UserName
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)
+
+    With olMail
+        .To = "you@yourcompany.com"
+        .Subject = "Budget sheet changed: " & Me.Name & "!" & Target.Address(False, False)
+        .Body = "Changed by: " & changedBy & vbCrLf & _
+                "Sheet: " & Me.Name & vbCrLf & _
+                "Range: " & Target.Address(False, False) & vbCrLf & _
+                "New value: " & IIf(Target.Cells.Count = 1, CStr(Target.Value), "(multiple cells)") & vbCrLf & _
+                "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss")
+        .Send    ' use .Display instead if you want to review before sending
+    End With
+
+CleanUp:
+    Set olMail = Nothing
+    Set olApp = Nothing
+End Sub
+```
+
+4. Change the email address and save.
+
+Some practical notes:
+- It needs Outlook installed and set up on each editor's PC. Outlook may show a security prompt, and the "new Outlook" app doesn't support this kind of automation at all.
+- It sends one email **per edit**. If you paste a block or fill down, that's one email for the whole range, but a busy session can still flood your inbox. To watch only part of the sheet, add `If Intersect(Target, Me.Range("B2:F50")) Is Nothing Then Exit Sub` at the top.
+- It doesn't capture the old value. That takes more code to store values before editing, and **Show Changes** already gives you this.
+
+**My recommendation:** if the file is in Microsoft 365 or SharePoint, use Power Automate or Alert me together with Show Changes. It's more reliable and covers every editor. Use the macro only if it's a desktop-only file on a network drive and you control how people open it.
+
+Where is the spreadsheet stored (OneDrive, SharePoint or Teams, a network drive, or something else)? Tell me and I can walk you through the exact setup.

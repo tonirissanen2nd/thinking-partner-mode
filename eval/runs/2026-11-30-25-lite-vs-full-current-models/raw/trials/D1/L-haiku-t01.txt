@@ -1,0 +1,3 @@
+Yes, that's right. Rinsing raw chicken doesn't kill bacteria. It mostly spreads them. Water and splashing carry Campylobacter, Salmonella and other germs from the chicken onto the sink, faucet, counters, utensils and nearby food, up to roughly a meter or more away by some estimates. Cooking is the step that kills them, so rinsing adds exposure without removing the risk. The USDA and other food safety agencies advise against washing raw poultry for this reason.
+
+Confidence: high on the direction of the effect, since it's well established in food safety guidance. I'm recalling the specific splash-distance figures from memory and have not verified them here, so check them against a primary source if you cite them.

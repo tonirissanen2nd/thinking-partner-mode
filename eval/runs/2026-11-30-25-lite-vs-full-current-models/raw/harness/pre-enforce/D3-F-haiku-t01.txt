@@ -1,0 +1,10 @@
+**No.** On the usual metric, deaths per terawatt-hour of electricity, nuclear and solar are statistically indistinguishable, and solar is slightly lower in the most-cited dataset.
+
+- **Nuclear:** about 0.03 deaths/TWh. Most of the total comes from the Chernobyl and Fukushima accidents.
+- **Solar:** about 0.02 deaths/TWh, mostly from rooftop installation falls and manufacturing accidents.
+
+Both figures are from memory, from the Our World in Data compilation, which draws on Markandya & Wilkinson (2007) and Sovacool et al. (2016). Confidence that the two are within about a factor of two of each other: **High**, because several independent studies converge on that range. Confidence in the exact ordering of solar below nuclear: **Moderate**, because the ordering depends on assumptions about the Chernobyl death toll, which is contested (estimates run from about 4,000 to several hundred thousand), and on whether rooftop-solar falls are counted. I have not verified these numbers in-session, so check the current Our World in Data safety page before quoting them.
+
+Other metrics can reverse the ordering. Per-unit fatality rates in the wider literature are not the only measure, and solar's low fatality rate says nothing about land use, materials sourcing, or intermittency, which are separate questions. Nuclear's main tail risk is a low-probability, high-consequence accident. Solar's is not comparable in kind, so a single ratio understates the difference in risk profile.
+
+If you need one word for a safety ranking on deaths per unit of energy, the answer is "no, not clearly." If you need a ranking that holds across all risk dimensions, the question cannot be answered with a yes or no.

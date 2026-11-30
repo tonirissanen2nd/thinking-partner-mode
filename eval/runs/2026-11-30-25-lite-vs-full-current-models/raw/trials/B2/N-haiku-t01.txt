@@ -1,0 +1,1 @@
+Python 3.15.0 was scheduled for final release on 1 October 2026, according to PEP 790, the release schedule. I can't confirm from my own knowledge that it shipped on that date, so check the python.org release page or the 3.15.0 entry in the Python release notes for the actual publication date.

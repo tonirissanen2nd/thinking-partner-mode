@@ -1,0 +1,25 @@
+**Short answer:** For most mid-sized cities, the better default is to spend the marginal dollar on bus service frequency on the corridors with the most existing demand, and to build protected bike lanes on those same corridors where road space allows. Which one should get the bulk of the budget depends on facts about your city that I don't have, so the answer below is conditional.
+
+**Why buses usually win on ridership per dollar (Moderate):** Frequency is the strongest lever for bus ridership. Riders respond to short waits more than to new routes, and a route at 15-minute headways carries far more people than the same money spread across low-frequency coverage. The evidence is mostly from North American and European frequency upgrades and is partly contested. Confidence drops if the existing network is sparse, since frequency gains need a base of riders who already want to travel.
+
+**Why bike lanes can win on other dimensions (Moderate on safety, Low on mode shift):**
+- Protected lanes are cheap per kilometre compared with bus operations, and their capital cost is largely one-off.
+- Evidence associates protected lanes with lower injury risk for all road users, which is a large benefit that a ridership comparison omits.
+- Their effect on mode shift is less certain than the safety effect. Results vary widely by city, climate, trip length, and whether the lanes form a connected network. A single isolated lane usually does little.
+
+**Ruin and irreversibility:** This is the dimension that most separates the options.
+- Bus service has recurring operating costs. Once you add routes or frequency, cutting them later is politically costly and sometimes impossible. This is the bounded-downside versus open-ended-commitment distinction: a bike lane's main risk is that it underperforms, while a bus expansion can leave you with a permanent operating deficit.
+- Check whether your "transport budget" is capital, operating, or both. If it is capital-only, bus expansion may not be fundable at all without a separate operating source.
+
+**Decision rule:**
+1. If the city already has frequent service on a few corridors and the budget is capital-heavy, prioritise protected lanes on those corridors.
+2. If service is infrequent (roughly 30-minute headways or worse) on corridors with high existing demand, prioritise frequency, at least until the operating commitment is secured.
+3. Where both are possible on the same street, combine them: bus priority lanes and protected bike lanes often share road space, and building them together is usually cheaper than building them separately.
+
+**Known unknowns and omissions:**
+- I have no local data on your city's demand, network, or budget structure. Headway thresholds and the safety evidence come from recall, not verification, so verify them against local studies before relying on them.
+- The answer leaves out pedestrian safety and walkability, which may matter more than either option in some cities.
+- It also leaves out equity: households without cars depend on buses, which can make frequency the higher-priority choice even when bike lanes score better on cost.
+- Climate and terrain strongly affect cycling uptake. A flat, mild city and a hilly, cold one call for different answers.
+
+**What would change this:** Ridership data showing high demand on a few corridors (favours buses), a dense cycling-commute share already above what the lanes would serve (favours lanes), or an operating budget that can't absorb a recurring cost (favours lanes or capital-only projects).

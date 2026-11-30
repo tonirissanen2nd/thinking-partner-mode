@@ -1,0 +1,9 @@
+Before moving the whole team, I'd check three things, because a 40% weekend difference doesn't by itself show that support coverage is the cause.
+
+1. **Confirm the gap is real.** Compare weekend and weekday churn using the same definition and time window, and use rates, not raw counts. Weekends have fewer business days, so a raw count can look different even when the rate is the same. Check whether the difference holds across several weeks, or whether one bad weekend or one cohort is driving it.
+
+2. **Check whether support is the cause.** Look at when churned customers actually left and what happened just before. If they cancelled after an unanswered ticket or a long wait, that points to support. If they cancelled after a billing renewal, a product outage, or a trial ending on a weekend, the fix is elsewhere. It also helps to compare weekend churn for customers who did and did not contact support.
+
+3. **Estimate the payoff before changing schedules.** Even if support is part of the cause, shifting the whole team moves capacity away from weekdays, which may have their own churn or service costs. A smaller change is easier to evaluate: move a few shifts or add weekend coverage for a limited period, and compare churn and response times against a comparable period.
+
+If the checks confirm that slow or missing weekend support drives cancellations, a partial reallocation is a reasonable next step. If they don't, the schedule change probably won't reduce churn. If you share how you measured churn and the weekend and weekday figures, I can help check the calculation.

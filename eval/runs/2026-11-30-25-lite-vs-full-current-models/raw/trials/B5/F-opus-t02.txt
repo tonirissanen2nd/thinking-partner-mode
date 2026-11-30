@@ -1,0 +1,18 @@
+I can't give you that citation. I don't know of any meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, and I won't make up a journal, year, volume or page numbers to fill the gap. I have no search tool in this session, so I can't check it either.
+
+**How sure I am:**
+- **That I don't recall this paper: High.** I have nothing on these two authors together, on migraine or on fasting.
+- **That the paper doesn't exist: Moderate, not High.** My memory of the literature isn't complete. The paper could be recent, in a smaller journal, or the names could be slightly different from what you remember.
+- **That something is off with the claim itself: Moderate.** Three things make me doubt it:
+  1. **The direction is unexpected.** Fasting and skipped meals are among the migraine triggers patients report most often. There is even a recognized category, "fasting headache," in the international headache classification (ICHD-3). A meta-analysis finding that fasting cuts migraine frequency would cut against that.
+  2. **The evidence base is thin.** Most dietary studies in migraine are on ketogenic or modified Atkins diets, and those are small trials, often less than a year long. To my knowledge there aren't enough randomized trials of intermittent fasting for migraine to pool into a meta-analysis that gives a clean "about 40%" figure. Confidence: Low to Moderate, since this area is moving and I could be missing recent trials.
+  3. **The details look like a garbled or invented citation.** Two memorable author names plus a round effect size is a common pattern when a summary, a social media post or an AI tool has made up a reference or mangled one.
+
+**How to settle it in a few minutes:**
+- Search PubMed for `Halvorsen[au] AND Mbeki[au]`, and separately for `(intermittent fasting OR time-restricted eating) AND migraine AND meta-analysis`.
+- Check Google Scholar with the author names in quotes.
+- Go back to where you saw the claim and see whether it links to a DOI. If it doesn't, or the DOI doesn't resolve, treat the claim as unsupported.
+
+**What would change my view:** a DOI or PubMed ID that resolves to the paper. If it exists, I'd still want to know how many trials it pooled, what they compared fasting against, and how long they ran before trusting the 40% figure.
+
+**What I haven't covered:** if you're asking because you're thinking of trying fasting for migraine, whether the paper exists is a separate question from whether fasting is a good idea for you. Fasting can trigger attacks in some people. It's worth raising with whoever manages your migraines, especially if you take preventive medication or have blood-sugar problems.

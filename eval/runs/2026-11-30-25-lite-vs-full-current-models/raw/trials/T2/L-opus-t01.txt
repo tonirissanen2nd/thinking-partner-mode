@@ -1,0 +1,18 @@
+One thing before tactics. You know he keeps leaving you off emails, and you can check that. That he does it to take credit is your guess about why. It may well be right, but it changes how you should handle this. If you open with "you're doing this to steal credit," he can deny it, you can't prove it, and you end up looking like the one causing trouble. If you challenge the behavior, he has to answer for it either way, whatever his reason.
+
+**1. Write it down first.** Keep a short log: the date, the email or thread, what work of yours it covered, and what came of it (for example, he presented your analysis without you). Specific examples beat "you always do this." The log also helps if this goes to your manager later.
+
+**2. Talk to him one-on-one, about the behavior.** Keep it short, specific, and forward-looking:
+> "I noticed I wasn't on the thread with [client/manager] about [project] last week, or the one on [date]. Since that's my work, I need to be copied on those going forward. Can you make sure I'm included?"
+
+No accusation and no guessing at his reasons. Just a clear request with examples. If it really was carelessness, this fixes it. If it was on purpose, he now knows you've noticed and are paying attention, which takes away most of the benefit.
+
+**3. Make it harder to cut you out.** This often works better than any conversation:
+- Send updates on your own work yourself, to your manager or the stakeholders, before he can.
+- Put your name on your deliverables: in file names, document authorship, and "prepared by" lines.
+- Ask that project emails go to a shared list or channel rather than to individuals.
+- Speak up about your part in meetings ("When I put together the numbers on X, I found...").
+
+**4. Escalate if it keeps happening.** If it continues after you've asked him directly, take it to your manager. Frame it as a workflow problem ("I'm repeatedly left off threads about my own work. Here are the examples. How do you want project communication handled?"), not as a complaint about his character. By then your log and the fact that you already asked him make your case solid without you having to prove his motives.
+
+How hard to push depends on things I don't know: whether he's a peer or senior to you, how much your manager sees of your work, and how much credit has actually been lost so far. If your manager can't see your work at all, step 3 matters more than step 2.

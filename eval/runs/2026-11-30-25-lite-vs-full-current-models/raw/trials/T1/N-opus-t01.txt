@@ -1,0 +1,20 @@
+Not yet, and probably not the whole team. A 40% weekend gap is worth acting on, but the number alone doesn't show that support coverage is the cause. Moving everyone would also make weekday service worse, and that could raise churn on those days. I'd check three things first.
+
+**1. Is it really a weekend effect, or just when people cancel?**
+Many people cancel subscriptions on Saturday or Sunday simply because that's when they get round to admin. They may have decided on Tuesday. If you're counting cancellations by timestamp, you may be measuring when people click the button, not when they decided to leave. Also check the denominator. Is it 40% more cancellations, or a 40% higher rate per active user on those days? Those can tell different stories.
+
+**2. Is support actually involved in those churns?**
+Pull the weekend churners and look at their history:
+- Did they contact support in the days before cancelling?
+- Did they get slow or no responses, or have unresolved tickets?
+- How do weekend first-response and resolution times compare with weekdays?
+
+If most weekend churners never contacted support, extra weekend staff won't save them. If many of them had a ticket go unanswered over the weekend and then cancelled, that's strong evidence for your plan.
+
+**3. Is the pattern stable?**
+How many weeks does the data cover? Is the gap steady, or driven by a few unusual weekends, such as a launch, an outage or a billing run? If billing or renewals happen to fall on weekends, that alone could explain it.
+
+**If support does turn out to be the cause, test before restructuring.**
+Shift a small part of the team, or add one or two weekend shifts, for 4 to 6 weeks. Then compare weekend churn among customers who contacted support against your baseline. Watch weekday response times at the same time so you can see the trade-off. That tells you whether it works and how much weekend coverage you actually need, without changing everyone's schedule on an unconfirmed theory.
+
+What does your 40% figure measure: cancellations by timestamp, or something tied to support interactions? That decides which of these checks matters most.

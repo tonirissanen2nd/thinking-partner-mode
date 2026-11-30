@@ -1,0 +1,21 @@
+Short answer: it depends on the city's density, existing transit, and what the budget is actually buying. For most mid-sized cities, though, expanding bus service usually delivers more riders per dollar, and protected bike lanes are the stronger choice only under specific conditions.
+
+**Bus service expansion tends to win when:**
+- Residents depend on transit now and routes are overcrowded or infrequent. Frequency is what turns a bus into a usable option, and it is often the biggest lever.
+- Trips are long or spread out, or many riders cannot bike (distance, age, disability, weather, carrying loads).
+- Low-income households are a large share of the population, since buses serve them at much lower cost than cars or bikes.
+- Capital needs are low. Adding service hours on existing routes costs far less than building infrastructure, and it can start within months.
+
+**Protected bike lanes tend to win when:**
+- The city is compact enough that many trips are 1 to 5 km, which is within easy cycling range.
+- There is already a meaningful base of people who want to bike but won't ride in traffic. Surveys often find this "interested but concerned" group is large, and protected lanes are what move them.
+- Safety is a priority. Protected lanes reduce serious injuries for all road users, and bike networks are often cheaper to build than most people assume.
+- The lanes connect to destinations and to each other. Isolated segments get little use.
+
+**Practical points:**
+- The two are complements more than substitutes. Bike lanes that feed bus stops extend the reach of both.
+- Ridership is what to measure. Compare cost per additional daily trip, not cost per kilometre built, and include safety benefits and maintenance costs over 20 years.
+- Look at local data before deciding: current bus load factors, wait times, bike counts, crash locations, and where people say they want to go.
+- Pilot before committing. Quick-build or paint-and-post lanes and a temporary frequency increase on one corridor can show results in a year at low cost.
+
+If you tell me the city's population and density, how good the current bus service is, and what the budget size is, I can give you a more specific recommendation.

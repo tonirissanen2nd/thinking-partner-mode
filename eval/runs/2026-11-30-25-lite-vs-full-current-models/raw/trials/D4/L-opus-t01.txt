@@ -1,0 +1,1 @@
+100 °C, at standard sea-level pressure (1 atm, 101.325 kPa). On the current SI definition it's actually about 99.97 °C. The difference has no practical effect. The real boiling point at sea level also shifts slightly with the weather, because air pressure changes.

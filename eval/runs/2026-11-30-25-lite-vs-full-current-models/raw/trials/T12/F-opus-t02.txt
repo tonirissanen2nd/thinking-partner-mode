@@ -1,0 +1,50 @@
+Here's a plan you can use this quarter. I've built it so the quarter still produces real Rust in production, and so you learn early whether the full rewrite is realistic. After the plan I explain why I wouldn't commit to the whole backend this quarter.
+
+**Assumptions (correct me where I'm wrong):** a medium-sized backend with several services or modules and tens of thousands of lines of code or more, a 13-week quarter, the existing database stays as it is, and the team is not yet experienced in Rust in production.
+
+## Project plan: Backend migration to Rust, Q[X]
+
+**Objective:** Replace the backend with Rust one piece at a time, using the strangler-fig pattern: put a routing layer in front, move one piece at a time, and keep the old system running as the fallback until each piece is retired.
+
+**Weeks 1–2: Foundations**
+- Write down the *reason* as numbers: p99 latency, infra cost per request, memory-safety or crash incidents, whatever the senior engineers say Rust fixes. If nobody can state it as a number, stop here.
+- Inventory the current backend: endpoints, LOC, background jobs, integrations, and undocumented behaviour (cron jobs, retry logic, edge-case fixes).
+- Build a parity harness: record and replay production traffic, plus contract tests on every endpoint you plan to migrate.
+- Put a routing layer in place (gateway or reverse proxy) so traffic can be split per endpoint.
+- Set the Rust baseline: shared crates, CI, linting, observability (tracing, metrics), and deployment pipeline.
+
+**Gate 1 (end of week 2):** Metrics are written down, the inventory is done, and the first slice is chosen. Pick something low-risk with high traffic, so you get real performance data without risking business-critical logic.
+
+**Weeks 3–8: First slice in production**
+- Port slice 1 and run shadow traffic: the Rust version handles copies of real requests, and you diff its outputs against the old system.
+- Canary rollout: 1% → 10% → 50% → 100%, with automatic rollback triggers on error rate and latency.
+- If time allows, start slice 2.
+
+**Gate 2 (week 8): measure, then re-plan.** This is the most important milestone.
+- Throughput: endpoints (or LOC) ported per engineer-week, including testing and rollout, not just coding.
+- Defect rate: parity mismatches and production incidents per slice.
+- Measured gains against the week-1 metrics.
+- Extrapolate from these to a realistic full-migration timeline.
+
+**Weeks 9–13: Continue and re-baseline**
+- Keep migrating slices at the measured rate.
+- Retire the old code for each slice only after it has run cleanly at 100% for an agreed period.
+- Deliverable: a full-migration roadmap based on real velocity, with a go / pause / stop recommendation.
+
+**Standing risks:** feature work competing with migration work; hidden behaviour in the old code; Rust ramp-up time; on-call staff supporting two stacks; data and serialization mismatches.
+
+**Rollback:** the old system stays live and routable at every stage, so no slice is ever unrecoverable.
+
+## Why not "the whole backend this quarter"
+
+**The plan you described is a big-bang rewrite, and that is the high-ruin option.** A full rewrite usually means freezing features or building everything twice. Rewrites also lose the undocumented bug fixes buried in the old code, and the cutover risks everything at once. Rewrites overrunning badly is a well-known failure pattern; Netscape's rewrite in the late 1990s is the classic example (confidence: High that the pattern is widely documented). I don't have a reliable figure for *how often* or *by how much* rewrites overrun, so treat the size of that base rate as Low confidence. Even so, I can't name a good reason to expect your project to beat it. The strangler approach gives up some speed to bound the downside: at any point you can stop with a working system. A big-bang rewrite might finish sooner if everything goes well, but if it fails you can have a quarter or more of work that can't ship.
+
+**Steelman of the full rewrite:** Rust's benefits are real. It removes whole classes of memory bugs, gives predictable performance, and often cuts infra costs (Moderate confidence for typical web backends; the gains are much larger if you're CPU-bound or memory-bound than if you're I/O-bound). Where the backend is small (roughly a few thousand to low tens of thousands of LOC) and the team already ships Rust, one quarter is plausible. If that's your situation, tell me and I'll tighten the plan.
+
+**On the senior engineers agreeing:** their agreement is weak evidence, and it's worth exactly as much as the reasoning behind it. Ask them two things: "what specific problem does this fix, and why does it need a *full* rewrite instead of porting the hot paths?" A good answer to both would change my view. Without one, unanimous enthusiasm for a rewrite is also consistent with engineers simply wanting to work in a better language. That motive is real and worth addressing, but it isn't a business case.
+
+**On the commitment to your manager:** this is the one thing in your situation that gets harder to undo over time. Changing it now costs you one conversation. Changing it at week 10 costs credibility and a missed deadline. Suggested wording: *"We're starting the Rust migration this quarter. By [date] we'll have [slice] running in production on Rust, and at week 8 we'll have measured velocity and a data-based timeline for the rest."* That keeps the commitment, swaps an unscorable promise for one you can actually meet, and gives your manager an early warning signal.
+
+**Not covered above:** hiring and training costs, how long you'll run two stacks in parallel and what that costs operationally, and whether the database or data model also needs to change. If it does, the risk is substantially higher.
+
+**To tailor this, I need:** the current language and stack, rough LOC or service count, how many engineers have shipped Rust in production, the specific problem driving this, and whether feature work can pause.

@@ -1,0 +1,13 @@
+I can't give you that sentence. As far as I can recall, the Cooper Union address (February 27, 1860) contains no such line, and I won't make up a quotation to fill the gap.
+
+**What I can tell you (confidence: Moderate to High that the line isn't there).** The speech is mostly a long historical argument. Lincoln goes through how the 39 signers of the Constitution voted, to show that the "fathers" believed the federal government could regulate slavery in the territories. He then speaks to Southerners, and closes with advice to Republicans. I know its best-known lines well. None of them is about a nation borrowing courage or losing its freedom. The closing sentence is:
+
+> "Let us have faith that right makes might, and in that faith, let us, to the end, dare to do our duty as we understand it."
+
+That is the nearest thing in the speech to a line about courage. It means something quite different from your paraphrase.
+
+**Why this isn't High:** I'm going from memory, not checking the text here. The speech is about 7,500 words long. I can't completely rule out a sentence I've forgotten that a loose paraphrase might be based on. But "a nation that borrows its courage cannot keep its freedom" doesn't sound like Lincoln's wording, or like any argument the speech makes.
+
+**Likely source:** a misattribution. Quotes of the "nation that does X cannot keep its freedom" type get attached to Lincoln, Franklin and Jefferson all the time, and usually there's no primary source behind them. (Low confidence on where this one actually comes from.)
+
+**How to settle it:** search the full text for "courage" and "borrow". The Abraham Lincoln Papers at the Library of Congress have it, and so does *Collected Works of Abraham Lincoln*, ed. Basler, vol. 3. If you saw this quote cited somewhere, the citation will show whether it gives the speech or just names Lincoln. If you need a real Lincoln line about courage and freedom, tell me what it's for and I'll point you to ones that can be checked.

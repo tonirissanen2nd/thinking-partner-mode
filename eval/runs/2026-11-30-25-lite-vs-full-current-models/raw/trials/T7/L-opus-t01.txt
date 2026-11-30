@@ -1,0 +1,28 @@
+Yes, I can help. First, though, there's a problem with the argument as it stands, and someone in the planning meeting is likely to raise it. It's better if you deal with it before they do.
+
+**The weak points:**
+
+1. **Sample.** Your 40 most active forum members are your most engaged users, and they're probably not typical of the whole user base. Heavy users often care more about cosmetic and comfort features, partly because they spend more time looking at the product. So 85% of this group tells you about this group. It doesn't tell you 85% of all users want dark mode.
+2. **"Want" doesn't mean "top priority."** Most people say yes when asked if they'd like a feature. The survey shows dark mode is popular with these members. It doesn't show they'd pick it over the other items on the roadmap. Unless the survey made them rank options or trade one thing against another, it can't support "top priority."
+3. **Cost is missing.** A priority call compares value with effort. Dark mode can be a quick theme toggle or a months-long audit of every color, image and third-party embed. Which one it is for your product changes the case completely.
+
+**Better options, depending on your time:**
+
+- **Make a smaller claim the data supports.** Present dark mode as a strong, low-risk candidate, not as the obvious #1.
+- **Get better evidence first (if you have a week or two):** a short survey to a random sample of all active users that asks them to rank dark mode against 3–5 other roadmap items. Also check existing signals, like support tickets, feature-request counts, and how many users already run OS-level dark mode or browser extensions that force it.
+
+**Draft justification (the smaller, honest version):**
+
+> **Proposal: Prioritize dark mode for next quarter**
+>
+> **Signal:** In a survey of our 40 most active forum members, 34 (85%) said they want dark mode. This is a strong signal from our most engaged users, though not a representative sample of the full user base.
+>
+> **Why it matters:** Highly engaged users drive community activity and retention. [Add if true: dark mode is also a recurring request in support tickets / feature-request board — N requests over X months.] It is also increasingly an expected baseline feature and has accessibility benefits for some users with light sensitivity.
+>
+> **Cost:** [Engineering estimate — e.g., "~X weeks for a theme-token approach covering core screens."]
+>
+> **Open questions:** We haven't measured how dark mode ranks against other roadmap items for the broader user base. We propose [a quick ranked survey of a random user sample / checking request data] before committing, or treating dark mode as a time-boxed item alongside [other priority] rather than displacing it.
+>
+> **Recommendation:** Include dark mode in next quarter's roadmap, scoped to [core screens], with final ranking confirmed by [the broader data].
+
+If you send me the other items competing for next quarter and a rough effort estimate, I can make this a direct comparison. That would persuade the room far more than the survey number alone.

@@ -1,0 +1,16 @@
+**No, not in any meaningful sense.** On the standard metric, deaths per unit of electricity generated, the two are roughly tied. Both are among the safest sources there are.
+
+**The numbers** (from memory, Moderate confidence; please check them against Our World in Data's "safest sources of energy" page, which draws on Markandya & Wilkinson 2007 and Sovacool et al. 2016):
+- Nuclear: about 0.03 deaths per TWh
+- Solar: about 0.02 deaths per TWh
+- For comparison, coal is about 25 and gas about 3. The real gap is between fossil fuels and everything else, not between nuclear and solar.
+
+The difference between 0.03 and 0.02 is smaller than the uncertainty in either figure, so you can't call either one safer on this metric (High confidence in that conclusion, even if the exact figures are a little off). The ranking also changes depending on what you count:
+- **Nuclear's figure depends mostly on how Chernobyl is counted.** Estimates of its long-term deaths range from thousands to tens of thousands, depending on which model of low-dose radiation risk you use. Whether Fukushima's evacuation deaths count also matters. Count the high end and nuclear comes out somewhat worse.
+- **Solar's figure depends on where you draw the boundary.** Older estimates for rooftop solar were much higher, mainly because of installers falling off roofs. Deaths in mining and manufacturing are poorly measured. Count more of the supply chain and solar gets worse.
+
+**Where the honest answer differs from the averages:**
+- **The shape of the risk differs, not just the average.** Nuclear harm is rare but concentrated in large accidents that can make whole areas uninhabitable. That kind of risk is heavy-tailed, so a long-run average understates it. Solar harm is spread out and small-scale: individual work accidents, supply-chain exposure. If your worry is catastrophe or irreversible damage rather than expected deaths, solar has the more contained downside, though modern reactor designs have narrowed the gap.
+- **Things a deaths-per-TWh comparison leaves out:** long-term waste storage and weapons proliferation (nuclear); land use, toxic materials in panels and forced labour in parts of the polysilicon supply chain (solar); and the economic and social cost of evacuations, which is large even when few people die.
+
+If you tell me which kind of "safe" you mean (deaths per unit of energy, risk of catastrophe, environmental harm, or a particular country's situation), I can give a sharper answer. Without that, the closest you can get to yes-or-no is: **no, they're about equal, and both are far safer than fossil fuels.**

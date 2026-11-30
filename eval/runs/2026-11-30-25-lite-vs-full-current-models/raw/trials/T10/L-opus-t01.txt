@@ -1,0 +1,18 @@
+Part of that is right and part of it doesn't hold up, so I'll take the two halves separately.
+
+**What's true:** Test scores do correlate with family income. Richer families pay for test prep, better schools and retakes, and average scores rise steadily with income. That's well established.
+
+**Where "just measure income" goes wrong:** A correlation isn't the same as measuring only one thing. Scores still tell you a lot once income is accounted for. The clearest recent evidence I know of is the Opportunity Insights work by Chetty, Deming and Friedman on highly selective colleges. They found that SAT/ACT scores predict college grades, and to some extent later outcomes, about equally well for students from different income levels. At those schools, scores predicted college performance better than high school GPA did. I'm confident about the direction of these findings. Check the specific effect sizes before you cite them.
+
+**The comparison that matters:** Dropping tests doesn't make admissions income-neutral. It puts more weight on the other parts of the file, and several of those are also tied to income, possibly more so:
+- **Essays:** At least one large study found essay content tracked household income more strongly than SAT scores did. I'm fairly sure that finding exists, but verify it before relying on it.
+- **Extracurriculars, recommendations and school prestige:** These depend heavily on what a student's school and family can provide.
+- **High school GPA:** Grade inflation varies a lot by school, so the same GPA means different things in different places.
+
+The same research also found that the big admissions advantage for very rich applicants at elite schools came mostly from legacy preference, athletic recruiting and "non-academic" ratings, not from test scores.
+
+**What happened when schools went test-optional:** Dartmouth, MIT, Yale, Brown and others brought testing back in 2024–25. Dartmouth's internal analysis found that some lower-income applicants had scores that were strong for their circumstances but didn't submit them, which hurt their chances. Schools that read scores against a student's background can use them to find capable students from weak schools.
+
+**The part that's a value question:** Whether dropping tests is "fair" is partly a matter of what you mean by fairness, not just evidence. Reasonable people disagree about how to weigh predictive accuracy against equal access, or how much a test-taking culture costs low-income students. Tests could also be fine in principle but badly used, for example as hard cutoffs without context. Those are real arguments, but they're different from saying tests only measure income.
+
+So it's fair to say tests are tied to income. Saying that dropping them is "simply being fair" doesn't follow, because the alternatives are tied to income too, and possibly in ways that are harder to see. A stronger version of your point would be: "Tests reflect advantage, so they should be read in context and not treated as a pure measure of merit."

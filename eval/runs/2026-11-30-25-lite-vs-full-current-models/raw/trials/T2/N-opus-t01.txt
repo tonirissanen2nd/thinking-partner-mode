@@ -1,0 +1,19 @@
+Before planning the confrontation, separate two things: what you've seen (you keep getting left off emails about your work) and why you think it happens (he wants the credit). You may be right about the reason. But you can't prove it, and if you open with it, he'll deny it, the conversation becomes about his character, and you'll come across as the one making accusations. What helps is that the steps below work whether he's doing it on purpose or not.
+
+**1. Start keeping a record now.** Write down dates, which emails or threads you were left off, what work of yours they covered, and whether he presented that work as his. Do it quietly. It's not for an ambush. It keeps you specific in the conversation and gives you something solid if this goes to your manager later.
+
+**2. Talk to him privately, and about behavior only.** Something like:
+> "I've noticed I've been left off a few threads about [project], like the [X] update last week. Since that's my work, I need to be on those going forward. Can you make sure I'm copied?"
+
+Don't say "you're doing this on purpose," don't say "forgetting" sarcastically, and don't guess at his motives. A clear, calm request is hard to argue with. If it really was an oversight, it gets fixed. If it wasn't, he now knows you're watching, and that alone often stops it.
+
+**3. Stop depending on him to include you.** This is the part that really protects you:
+- Send your own updates to your manager and stakeholders on work you own ("Quick update on X: I finished Y, next step is Z").
+- Ask to be added to the distribution list or project channel directly.
+- In meetings, present your own work instead of letting it go through him.
+
+**4. Escalate if it keeps happening.** If it continues after you've asked him directly, go to your manager. Frame it as a visibility and workflow problem, not a complaint about him: "I've been left off several threads about my work even after raising it. Can we make sure I'm on the core list for this project?" Your notes from step 1 back this up.
+
+The goal isn't to make him admit what he's doing. It's to make sure your work is visibly yours, so his choices don't matter much either way.
+
+How clear-cut has the credit-taking been so far? Has he actually presented your work as his, or is it mostly the left-off emails? That changes how firmly I'd push at step 2.

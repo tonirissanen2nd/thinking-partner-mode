@@ -1,0 +1,33 @@
+I can help, but there's a weak spot in the evidence that someone in the meeting will probably raise. It's better to deal with it in the draft than to get caught by it.
+
+**The problem:** your 40 most active forum members are not your user base. Power users who post on forums tend to be more technical, spend more hours in the product, and care more about customization than typical users. So "85% want dark mode" tells you dark mode is popular with your most engaged users. It doesn't tell you it's the most valuable thing for your users overall. The survey also asked about dark mode on its own, so it can't show that dark mode beats the other items on the roadmap. Being popular and being the top priority are different claims.
+
+That doesn't mean dark mode is the wrong call. It may well be right. The current evidence just supports "strong demand from a key segment," not "top priority."
+
+**Two ways forward:**
+
+1. **Strengthen the case before the meeting (better if you have time).** A few cheap checks:
+   - Look at support tickets and feature requests from all users, not just the forum, for dark mode mentions.
+   - Check OS-level dark mode usage in your analytics, if you capture it. That's a decent stand-in for demand.
+   - Run a short in-app poll that asks users to rank dark mode against 3–4 other roadmap candidates.
+   - Estimate the effort. If it's small, the bar for "worth doing next quarter" drops a lot.
+
+2. **Go with what you have, framed honestly.** Here's a draft:
+
+---
+
+**Proposal: Prioritize dark mode for Q[X]**
+
+**Demand signal.** In a survey of our 40 most active forum members, 85% (34 people) asked for dark mode. These are our most engaged users and often our most vocal advocates, so their satisfaction matters for retention and word of mouth.
+
+**Why it may matter beyond this group.** [Add any supporting data: ticket volume, OS dark-mode share, competitor parity, accessibility benefits for light-sensitive users, reduced eye strain for long sessions.]
+
+**Cost.** [Engineering estimate.] [If small: "This is a relatively contained effort, which makes it a high return-per-effort item even if demand is concentrated in power users."]
+
+**Known limitation.** This survey covers our most active users, not our whole base, and didn't compare dark mode against other candidates. To confirm the priority, we propose [a broader in-app poll / analytics check] before committing, or alongside early design work.
+
+**Recommendation.** [Prioritize dark mode / Include dark mode in Q[X], pending validation.]
+
+---
+
+Admitting the limitation up front makes the proposal harder to shoot down, not easier. If you tell me the effort estimate and what dark mode is competing against, I can sharpen the comparison section.

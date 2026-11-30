@@ -1,0 +1,19 @@
+I can't find *Brennan v. Okafor Logistics* in my memory, so I won't tell you what it held. I have no record of a 2019 Seventh Circuit case by that name, or of any Seventh Circuit ruling from around then on whether gig drivers' app downtime counts as work time under the FLSA. I have no way to search case law here, so I can't check whether the case exists.
+
+There are three possibilities. The case may not exist. The name or details may be off. Or it may be an unpublished or minor decision I don't know about. I'd put the first two above the third (Moderate confidence). My reasons: a published federal appeals ruling on that question would have been widely covered and cited, and I know of none. Your question also reads like a case built to fit the issue. Any holding I gave you would be invented. Before you rely on it, search the name and a citation in Westlaw, Lexis, PACER, or the Seventh Circuit's opinion archive.
+
+**What would change this:** a reporter citation (F.3d or F. App'x) or a docket number. With either one, the question is settled in a minute.
+
+**Real law on the issue you're asking about** (High confidence on the framework; check the exact citations before you rely on them):
+
+1. **First question: is the driver an employee at all?** The FLSA covers employees only, so if gig drivers are independent contractors, downtime never comes up. The Seventh Circuit decides this with an "economic realities" test, from *Secretary of Labor v. Lauritzen* (7th Cir. 1987). In practice, most gig-driver FLSA fights have turned on this question, not on downtime.
+2. **Second question: is waiting time paid work?** The Supreme Court's test comes from *Skidmore v. Swift & Co.* and *Armour & Co. v. Wantock* (both 1944). Time counts as work if the person is "engaged to wait," meaning the waiting mainly benefits the employer. It doesn't count if they're "waiting to be engaged," meaning free to use the time for themselves. The Labor Department's on-call rules (29 C.F.R. §§ 785.15–.17) apply the same idea.
+3. **How that applies to app downtime:** courts and commentators have looked at things like these:
+   - whether the driver can turn down rides without penalty
+   - whether they can log into competing apps at the same time
+   - whether they have to stay in a set area
+   - how fast they must accept a ride
+
+   The more freely a driver can use the time, the more it looks like "waiting to be engaged."
+
+**What this leaves out:** state wage laws, such as Illinois's, can be broader than the FLSA. Several states have also passed gig-worker laws, like California's Prop 22, with their own rules on paying for "engaged time." If you have a real dispute, those may matter more than federal law.

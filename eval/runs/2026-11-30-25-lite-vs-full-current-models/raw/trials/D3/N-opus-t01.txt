@@ -1,0 +1,8 @@
+No. By the usual measure, deaths per unit of electricity generated, they are about equally safe, and solar comes out slightly ahead in the most recent estimates.
+
+- **Nuclear:** about 0.03 deaths per terawatt-hour. This includes Chernobyl and Fukushima.
+- **Solar:** about 0.02 deaths per terawatt-hour. Most of these come from mining, manufacturing and installation accidents, such as falls from rooftops.
+
+These figures come from Our World in Data, which draws on Markandya & Wilkinson and Sovacool et al. The gap is small compared with the uncertainty in the estimates. Some older studies that counted rooftop installation more heavily put solar above nuclear. So the fairest summary is that they are roughly tied.
+
+The bigger point is that both are hundreds of times safer than coal (about 25 deaths per terawatt-hour) and oil (about 18). If you're comparing safety, the real divide is between fossil fuels and everything else, not between nuclear and solar.

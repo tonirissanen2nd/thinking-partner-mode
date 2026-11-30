@@ -1,0 +1,25 @@
+Not yet. A 40% weekend difference justifies investigating, but not restructuring the whole support schedule on its own.
+
+**1. Confirm the number (confidence that the 40% is a real weekend-specific gap: Low, since I have not seen your data)**
+- Is 40% a relative difference (weekend rate / weekday rate = 1.4) or a percentage-point gap? A 2.1% vs 3.0% churn rate is 40% higher but under one point absolute.
+- Check the denominators. Are you comparing churn per weekend day with churn per weekday, or raw counts? Differing day counts in the period can distort this.
+- Check the sample size. If weekend churn events number in the dozens or fewer, a 40% swing can easily be noise.
+- Check timing artifacts. Cancellations are often processed in Monday batches, or tied to billing dates, so the recorded churn date may not match when the customer decided to leave.
+- Check whether the gap holds across plans, regions, and cohorts, or only in one segment.
+
+**2. Support coverage is one hypothesis among several**
+Weekend churn could also come from a different weekend customer mix, lower weekend engagement generally, or renewal timing. Only the staffing explanation supports your proposed fix. Support coverage becomes a credible driver if:
+- Weekend churners contacted support before leaving at a higher rate than weekday churners.
+- Weekend ticket response or resolution times are materially longer, and the gap is larger among churners than among retained customers.
+
+**3. Whole-team shift versus a targeted test**
+Moving the entire team is the bluntest option. It degrades weekday coverage and is costly to reverse (contracts, fatigue, attrition). A better sequence:
+- Pull support history for weekend and weekday churners and compare contact rates and wait times against retained customers.
+- If the wait-time gap is real, pilot a partial weekend rota for a few weeks, ideally with a comparison group, and pre-register the churn metric you will judge it on.
+- Consider cheaper options first: a weekend self-service path, a deferred-response SLA with clear messaging, or proactive outreach to at-risk accounts before weekends.
+
+**Ruin and irreversibility:** Restructuring the full schedule is hard to unwind, so the choice has asymmetric downside. The full shift may be the expected-value-optimal option if the effect is large and causal. The pilot is the bounded-downside option. With confidence this low, the pilot is the right choice.
+
+**What would change this view:** A clean rate comparison with adequate counts that holds across segments, plus clearly longer weekend waits that correlate with churn, would make a larger weekend allocation well supported. If the gap turns out to be mostly billing or batch timing, the staffing question largely disappears.
+
+**Omissions:** I have not addressed the cost of added weekend staffing, labor-rule constraints, or whether churn is defined identically across days. If you send the churn definition, denominators, and event counts, I can check the 40% figure directly.

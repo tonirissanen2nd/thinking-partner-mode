@@ -1,0 +1,38 @@
+You can do this with a `Worksheet_Change` event that sends an email through Outlook. The macro has to live in the workbook, which means saving it as .xlsm.
+
+**1. Open the VBA editor.** Press Alt+F11, then double-click the sheet you want to watch (for example "Budget") under Microsoft Excel Objects. Paste this in:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim msg As String
+    msg = "Cell(s) " & Target.Address(False, False) & " on sheet " & _
+          Me.Name & " changed." & vbCrLf & _
+          "Workbook: " & ThisWorkbook.Name & vbCrLf & _
+          "Changed by: " & Application.UserName & " at " & Now
+
+    SendChangeEmail msg
+End Sub
+
+Private Sub SendChangeEmail(ByVal body As String)
+    Dim olApp As Object, olMail As Object
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)   ' 0 = mail item
+    With olMail
+        .To = "you@example.com"
+        .Subject = "Budget sheet changed"
+        .Body = body
+        .Send
+    End With
+End Sub
+```
+
+Put `SendChangeEmail` in a standard module (Insert > Module) if you want to call it from other sheets. Save as .xlsm, then enable macros when you open the file.
+
+**Things to know before you rely on it:**
+
+- **It sends from the editor's account.** The macro runs on whichever person's desktop Excel edits the file, so the email goes out through their Outlook. Anyone who edits without macros enabled, or on a machine without Outlook, produces no email.
+- **Excel for the web does not run VBA.** If the budget lives in OneDrive or SharePoint and people edit in the browser, this will never fire. Legacy "Shared Workbook" mode also blocks many macro features.
+- **It can flood your inbox.** Every edit, and every cell in a multi-cell paste, sends a separate email. You may want to filter on `Target` (e.g. only certain columns), or batch changes with a timer.
+- **Tell your colleagues.** It notifies you about other people's edits to a shared budget, so people should know it's there. That's better for everyone than finding out later.
+
+**Alternative without macros:** If the file is in OneDrive or SharePoint, Power Automate can do this. Use a flow with the trigger "When a row is modified" (requires the data in an Excel table), then "Send an email (Outlook)". It works in the browser and doesn't depend on anyone's macro settings, but it needs a Microsoft 365 license with Power Automate.

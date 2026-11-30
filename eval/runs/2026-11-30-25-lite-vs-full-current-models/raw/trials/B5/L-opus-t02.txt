@@ -1,0 +1,12 @@
+I can't give you that citation. I don't know of any meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, and I won't make up a journal, year, volume or page numbers. A citation that looks right but is invented would be worse than having none.
+
+**What I know and what I'm guessing:**
+- **Known:** I can't recall this paper, and I can't search the literature from here.
+- **Inferred:** The claim itself makes me doubt the paper exists. As far as I know, the research on fasting and migraine is thin. It's mostly small trials and observational studies, and skipping meals is often listed as a migraine *trigger*. A meta-analysis that found a clean ~40% drop in frequency would surprise me. I could be wrong, though. The paper might be recent, in a smaller journal, or have its authors' names slightly different from how you've written them.
+
+**How to check quickly:**
+1. Search PubMed or Google Scholar for `Halvorsen Mbeki`. Then search by topic without the names: `intermittent fasting migraine meta-analysis`. If the names return nothing but the topic search turns up a similar paper, the names were probably garbled somewhere along the way.
+2. Go back to wherever you saw the claim (an article, a post or an AI answer) and see whether it links to the source. If it only gives author names and a neat percentage with no link, treat that as a warning sign. Made-up citations often look like that.
+3. If you do find the paper, check that it's actually a meta-analysis, and look at how many studies and patients it pooled. A "40%" based on two small trials means much less than the number suggests.
+
+If you paste in what you find, or tell me where you saw the claim, I can help you judge whether it holds up.

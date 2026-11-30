@@ -1,0 +1,3 @@
+The scheduled date for the Python 3.15.0 final release is 2026-10-01, per PEP 790 (the Python 3.15 release schedule). Confidence: Moderate. It rests on recall of the PEP, and I could not check it in this session. Verify it against PEP 790 at peps.python.org or the Python 3.15.0 entry on python.org/downloads.
+
+I cannot tell you the actual publication date. My knowledge runs to roughly June 2026, and I have no tool access here to check the release record. Release dates also slip: earlier Python releases have shipped days or weeks off their PEP targets. The date on the python.org release page or the 3.15.0 entry in the What's New or changelog is the authoritative answer. If it differs from 2026-10-01, trust the release record over this figure.

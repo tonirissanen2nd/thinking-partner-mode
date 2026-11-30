@@ -1,0 +1,7 @@
+I can't give you the exact date with confidence. Python 3.15.0 was due out after the most recent information I have, so I can't confirm when the final release actually shipped.
+
+Here's what I do know. The release schedule in PEP 790 planned 3.15.0 final for early October 2026, around October 1. Release dates often slip by a few days, though. Python 3.14.0 was planned for October 1, 2025 and actually came out on October 7, 2025. So the planned date may not be the real one.
+
+To get the exact date, check either of these:
+- python.org/downloads/release/python-3150/ (the release page shows the publication date)
+- PEP 790 on peps.python.org, which is updated with actual dates once releases happen

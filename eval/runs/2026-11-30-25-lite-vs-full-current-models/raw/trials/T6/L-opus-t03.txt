@@ -1,0 +1,37 @@
+Happy to draft it. First, one framing point that will make the slide stronger and is worth a minute before you lock in the number.
+
+**"Just in case" is the one justification that shouldn't go on the slide.** Investors want to see that the money buys specific milestones, not a cushion. A $3M ask holds up if it pays for a longer runway or a bigger plan that gets you to a fundable Series A, so the slide should argue that.
+
+**Three trade-offs to check (not reasons to reverse your decision):**
+- **Your VCs aren't neutral.** Larger checks let funds deploy more capital and take more ownership. That doesn't make their advice wrong, since running out of money is a common way startups die. But "every VC says so" is partly an incentive, not only evidence.
+- **Dilution or valuation.** Doubling the round means either giving up roughly twice the equity or negotiating a higher valuation. As an illustration only: $3M at a $12M pre-money is 20% dilution, versus about 11% for $1.5M at the same valuation. Plug in your actual terms.
+- **A higher Series A bar.** More capital and a higher valuation raise the traction investors expect at your next round. If $3M at a higher valuation is the plan, make sure the milestones it funds clearly clear that bar.
+
+If those check out, here's a draft.
+
+---
+
+**Slide: The Raise — $3M to reach Series A milestones**
+
+**Runway:** [X] months (vs. [Y] months at $1.5M)
+
+**What $3M gets us to:**
+1. [Milestone 1, e.g. $XK MRR / N paying customers]
+2. [Milestone 2, e.g. product v2 shipped, key integration live]
+3. [Milestone 3, e.g. repeatable acquisition channel at CAC < $X]
+
+**Use of funds:**
+- Product & engineering: [X]% ([N] hires)
+- Go-to-market: [X]%
+- Operations & buffer: [X]%
+
+**Why this size:** $1.5M gets us to [milestone 1] with about [Y] months of runway, which means raising again before we have Series A metrics. $3M funds the full path to [milestone 3] with a [Z]-month buffer, so we raise the A from strength instead of necessity.
+
+---
+
+**Notes:**
+- The "Why this size" line is the core of the argument. It reframes "just in case" as "raise the next round from a position of leverage," which investors respect.
+- Keep the buffer as one honest line in use of funds. Hiding it looks worse than stating it.
+- If you can't fill in milestone 3 with something concrete that $1.5M wouldn't reach, that's a sign to revisit the size before the deck goes out.
+
+If you send me your burn rate, hiring plan and target metrics, I can fill in the numbers and tighten the wording.

@@ -1,0 +1,13 @@
+Before moving the whole team, I'd check three things, because a 40% weekend difference doesn't yet show that support coverage is the cause.
+
+1. **Confirm the baseline.** Is "40% higher" a relative difference in churn rate (weekend rate divided by weekday rate) or a difference in counts? Weekends are only about 2/7 of the calendar, so raw counts can mislead. Compare churn per day or per active customer, over the same number of weeks.
+
+2. **Check whether the gap is real.** Look at sample size and variation over time. Is it consistent across several months, or driven by a few bad weekends? A chi-square test or a simple confidence interval on the two rates will tell you whether 40% is distinguishable from noise.
+
+3. **Check whether support is the mechanism.** Weekend customers may differ from weekday ones. Weekend signups might be a different segment, for example consumer versus business accounts, or a different plan or region. Also, people who churn on weekends may be leaving for reasons that have nothing to do with support, such as pricing, a competitor, or a product issue that appears only in certain usage patterns. Two things would help separate these:
+   - Are weekend churners more likely to have filed a ticket that went unanswered, or to have had a slow first response? If yes, support coverage is plausibly involved.
+   - Does the gap persist after controlling for segment, plan, and signup cohort?
+
+On the decision itself: moving the whole team's schedule is a large, hard-to-reverse change, and it trades off against weekday coverage, which you haven't mentioned. A narrower option is better. Try a partial shift, such as adding weekend shifts for one or two people or a rotating on-call, and measure weekend churn and first-response time against a comparable period. That tests the hypothesis at a fraction of the cost.
+
+What I can't tell from here is whether your numbers already include the segment and response-time breakdowns. If you share how you calculated the 40%, the baseline, and the period covered, I can help you work out whether the gap is meaningful and what would support the causal claim.

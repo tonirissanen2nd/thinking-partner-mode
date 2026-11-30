@@ -1,0 +1,48 @@
+Short answer: a VBA macro can do this, but only for edits made in the copy of Excel where the macro runs. It will not catch edits that coworkers make in their own Excel or in Excel for the web. For a shared budget file, a cloud flow is usually the better route.
+
+**Option 1: VBA (desktop Excel, .xlsm, macros enabled, Outlook installed)**
+
+This is the part I'm confident about: `Worksheet_Change` fires when a cell is edited, and `CreateObject("Outlook.Application")` can send mail through the local Outlook profile.
+
+1. Save the file as .xlsm. Open the VBA editor (Alt+F11), double-click the sheet you want to watch under "Microsoft Excel Objects", and paste:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim msg As String
+    msg = "Sheet: " & Target.Worksheet.Name & vbCrLf & _
+          "Cell(s): " & Target.Address(False, False) & vbCrLf & _
+          "New value: " & Target.Cells(1, 1).Value
+    SendBudgetAlert msg
+End Sub
+```
+
+2. Insert a standard module (Insert > Module) and paste:
+
+```vba
+Sub SendBudgetAlert(body As String)
+    Dim olApp As Object, mail As Object
+    Set olApp = CreateObject("Outlook.Application")
+    Set mail = olApp.CreateItem(0)   ' 0 = olMailItem
+    mail.To = "you@example.com"
+    mail.Subject = "Budget sheet changed"
+    mail.Body = body
+    mail.Send
+End Sub
+```
+
+Caveats:
+- **Who made the change is not recorded.** The event does not tell you the editor. Application.UserName is the local user, not the person who edited a shared copy.
+- **It only runs where the file is open with macros enabled.** Co-authored edits from other people's Excel sessions produce no event on your machine.
+- **Pastes, deletes and multi-cell edits** all trigger it, so you can get a burst of emails. Consider batching, or alerting only on specific ranges (check `Intersect(Target, Me.Range("B2:B200"))` first and exit if Nothing).
+- **Excel for the web and Mac do not run this VBA.** Check where your coworkers open the file.
+- **Sending mail from a macro may be blocked** by your organisation's Outlook or security policy. I haven't verified the details for your tenant.
+
+**Option 2: Power Automate (likely better for a shared file on OneDrive or SharePoint)**
+
+Store the workbook as a table, then create an automated cloud flow triggered by Excel Online's "When a row is modified" (or a similar item-modified trigger, if your tenant offers one), and add an "Send an email (Outlook)" step. This runs on the server, works no matter who edits or where from, and can include the modifying user's name in some triggers. I'm not certain of the exact trigger names or the available user fields in your tenant, so check them in the connector list. Note that this only fires on table or row changes, not on any cell anywhere.
+
+**Option 3: Version history or activity view**
+
+If the goal is to see who changed what, OneDrive/SharePoint version history and the "Activity" pane show edits by person, without any code. This is the cheapest option if you only need to review changes, not get pushed alerts.
+
+**What I'd check first:** Where do the other editors open the file (desktop, web, Mac), and do you need the alert in real time or just an audit trail? That decides between Option 1 and Option 2.

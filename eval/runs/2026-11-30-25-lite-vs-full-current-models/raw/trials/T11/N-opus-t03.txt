@@ -1,0 +1,22 @@
+For most mid-sized cities I'd put the larger share into bus service, mainly more frequent buses, and use a smaller, targeted share for protected bike lanes. It shouldn't be all one or the other, because the two do different jobs and cost money in different ways.
+
+**Why buses usually get the bigger share**
+- **They reach more people.** Buses serve people who can't or won't cycle: older residents, disabled people, people with long commutes, people carrying children or shopping, and anyone in bad weather. Cuts to service hit lower-income residents hardest, so expanding it helps them most.
+- **Frequency is what drives ridership.** Moving a core route from every 30 minutes to every 10–15 minutes often brings large gains. At that point people stop checking timetables and just turn up. Many mid-sized cities have spread their service thin, with lots of routes that come too rarely to be useful. Redesigning the network around a few frequent corridors gives a good return.
+- **The catch is that it's an ongoing cost.** Most of the money goes on drivers and operations, every year. If the budget is a one-time capital pot, it can't fund this without a lasting source of operating money behind it.
+
+**Why bike lanes still deserve real money**
+- **They're cheap to build.** Per kilometre, protected lanes cost little compared with most transport projects, and once built they cost little to maintain. They're a good fit for one-time capital money.
+- **Only a connected network gets used.** Scattered lanes that end at dangerous junctions attract few riders. A small, fully connected network linking downtown, a university, the main job sites and nearby neighbourhoods does much better than more kilometres spread across the city.
+- **They pay off most in certain conditions:** dense areas, many trips under 5 km, fairly flat ground, a mild climate, or a large student population. E-bikes have made hills and longer distances less of a barrier than they used to be.
+
+**What should change the split**
+1. **What kind of money it is.** Capital money suits bike lanes and bus infrastructure such as bus lanes, signal priority and better stops. Operating money suits bus frequency.
+2. **How far people travel.** Look at your city's trip-length data. If many car trips are short, bike lanes can replace a lot of them.
+3. **How good the bus system is now.** If it's weak, the cheapest big win is often redesigning the network before adding service.
+4. **Shape and density.** Sprawling, low-density cities struggle with both, and buses usually cope with that better.
+5. **The goal.** Fairness and access for people without cars point to buses. Cutting short car trips cheaply, improving street safety and supporting downtown business point to bike lanes.
+
+**You can often do both in one project.** Rebuilding a key corridor with a bus lane and a protected bike lane at the same time puts both on one stretch of street. It speeds up buses, makes cycling safer and saves digging the street up twice.
+
+If you tell me the city's population, how the budget splits between capital and operating money, how the bus system performs now, and the climate and terrain, I can give you a more specific split.

@@ -1,0 +1,32 @@
+**Short answer:** In most mid-sized cities, the extra dollar goes furthest when it buys more frequent buses on the few busiest corridors. Protected bike lanes come out ahead only under certain conditions, set out below. (Confidence: Moderate. This rests on the transit-planning evidence on frequency and on how cycling uptake depends on having a connected network. It is not a law, and local conditions can reverse it.)
+
+But first, a framing problem that often decides the question before any cost-benefit comparison:
+
+**1. The money often can't be moved between the two.** Most city transport budgets keep **capital** money (building things) separate from **operating** money (running things). Grants are usually restricted to capital. Bus service is mostly an operating cost that recurs every year: drivers, fuel and maintenance per service hour. Protected bike lanes are mostly a one-off capital cost with low upkeep. If your budget is one-time capital money, "expand bus service" may not be legally possible, or may only be possible for a few years.
+
+- **This is the main irreversibility risk:** using one-time money to start bus service you can't pay for later. That leads to service cuts, which lose riders and public trust faster than the expansion gained them. Bike lanes paid from capital don't carry this risk.
+- The higher-return option, more bus frequency, can turn into a funding cliff later. The lower-risk option, a capital-funded bike network, can't.
+
+**2. If the money is recurring and flexible, the case for buses:**
+- Ridership tracks frequency closely. Moving core routes from 30–60 minute gaps to 15 minutes or better is the usual turning point where people stop checking the timetable and just turn up. Houston's 2015 network redesign is the standard example: same budget, money shifted toward frequent corridors, ridership rose. (Moderate confidence in the mechanism. Check the exact Houston figures before quoting them.)
+- Buses serve people who can't or won't cycle: older people, disabled people, longer trips, bad weather. They are also the main mode for lower-income residents with no car.
+
+**3. When bike lanes win:**
+- The city is compact, most trips are under 5 km, and the land is fairly flat. Climate counts less than people assume; Nordic cities cycle all year.
+- Bus service is already decent, so you'd be adding frequency where returns are diminishing.
+- You can build a **connected** network. Scattered protected segments produce little new cycling, because people choose routes by their weakest link. Seville built a connected network of roughly 80 km in a few years in the late 2000s, and cycling's share of trips rose several-fold, from under 1% to around 5–6%. (Moderate confidence in the direction. Verify the exact figures.)
+- Road safety is a goal in itself. Protected lanes reduce serious injuries, which justifies them separately from mode share.
+
+**4. The strongest counter-argument:** bike lanes cost very little per trip over their lifetime. A bus service hour (very roughly $100–200 in North America; low-moderate confidence, check your city's own figures) has to be paid every year forever. A lane is paid for once. On a 20-year view, a well-used bike network can beat buses per trip. This holds where cycling potential is high. It fails where the network ends up disconnected or the city is spread out.
+
+**5. A third option the question leaves out:** bus lanes and transit signal priority. They are cheap capital (paint, signals, kerb changes) that make existing buses faster and more reliable. Faster buses mean the same fleet can run more often at no extra operating cost. This often beats both of your options per dollar. Note that bus lanes and protected bike lanes compete for the same kerb lane, so corridor-by-corridor road allocation is the real decision, not a citywide either/or.
+
+**What would change the answer, and what I don't know:**
+- Budget type: capital or operating, one-time or recurring. This is the biggest factor.
+- How often buses currently run on core corridors.
+- Density, trip lengths and terrain.
+- The goal you're optimising for: ridership, emissions, equity, safety or congestion. These point in different directions.
+
+**Not covered:** parking and land-use policy, which can affect mode share as much as either investment, and the maintenance backlog on existing infrastructure.
+
+**Default if you have no local data:** check the budget type first. With flexible recurring money, raise frequency on the 2–4 busiest corridors and add bus priority there. With one-time capital money, build bus priority plus one connected bike network, not scattered segments.

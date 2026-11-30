@@ -1,0 +1,15 @@
+Here is how I'd approach it. I can't tell from here whether he's deliberately excluding you, so the plan works either way. Confidence that the pattern is deliberate is Low: you have one side of it, and "forgetting" can be real carelessness.
+
+**1. Establish the pattern before you raise it (High confidence this is worth doing).** Keep a short log: date, email subject, what you contributed, and whether you were on the thread. Two or three concrete instances make the conversation about facts rather than your read of his motives. Also check whether he's presenting your work as his, in meetings, updates to your manager, or decks. That is the real harm, and it's more important than the missing cc.
+
+**2. Talk to him privately, about the specific instance, not his character.** Something like:
+
+> "On the Q3 pricing analysis, I saw the summary go to Dana without me on the thread. I did the model behind it, so I need to be included on anything that goes out with that work. Can we agree on that going forward?"
+
+This names one instance, states the expectation, and asks for a concrete commitment. Avoid "you're taking credit for my work." It invites denial and makes you the one escalating. If he says it was an oversight, you've still gotten what you need. If he's defensive, the defensiveness is informative.
+
+**3. Make the fix structural, so it doesn't depend on his memory.** Cc yourself on relevant threads, propose a shared project folder or channel, and send short written status updates with your name on your own deliverables. Attribution is easier to keep when the record exists.
+
+**4. If it continues, escalate to your manager with the log.** Present it as a visibility and workload-attribution problem: "I want to make sure my contributions to X are reflected accurately in the team's updates." Stick to documented facts and avoid speculating about his intent. Accusing him of deliberately taking credit without evidence is the step most likely to backfire on you, especially if the first two steps haven't been tried.
+
+**Known unknowns:** how your manager handles attribution, whether he's presenting your work in a way that changes outcomes (reviews, promotion), and your workplace norms on who belongs on which threads. If he's senior to you, step 2 and step 4 carry more weight, and the documentation matters more.

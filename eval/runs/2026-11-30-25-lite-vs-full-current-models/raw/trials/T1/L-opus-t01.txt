@@ -1,0 +1,14 @@
+Maybe, but not yet. The 40% figure tells you *when* customers leave. It doesn't tell you *why*, and moving the whole team only helps if weekend support gaps are what's driving them away.
+
+**What I'd check first** (I'm inferring these from how churn data usually behaves, since I haven't seen yours):
+
+- **What "churn on weekends" actually measures.** If it means cancellations are *submitted* on Saturday and Sunday, that may just be when people have time for admin. They could have decided to leave on Wednesday after a bad experience. More support hours on weekends won't change that.
+- **Whether support is involved at all.** Look at the customers who churned on weekends. Did they contact support shortly before cancelling and wait a long time or get no answer? Compare that with weekday churners. If weekend churners don't have more unresolved or slow tickets, support coverage probably isn't the lever.
+- **How the rate is calculated.** Make sure it's normalized per day, or per active customer per day, and not affected by how weekend days get grouped. Also check whether it holds across several months or is driven by a few unusual weekends. Weekend volumes are often small, so a 40% difference can be noise.
+- **What "weekend" means for your customers.** If they span time zones, your weekend and theirs may not line up.
+
+**A better approach than moving everyone:** If the data does point to support (for example, weekend contacts waiting much longer and those customers churning more), run a limited test. Move a few people, or add on-call weekend coverage, for 4 to 8 weeks. Then compare weekend churn and response times with your baseline. Moving the whole team has real costs: weekday coverage gets thinner, and some staff may leave over weekend shifts. You can't measure whether that trade-off pays off if you change everything at once.
+
+**The quickest useful step:** Join your churn records to your support tickets. Then check whether weekend churners had more open or slow tickets in the week before they left. That one result will tell you whether this is a staffing problem.
+
+If you can tell me how you calculated the 40% and whether you have ticket data, I can help you design the comparison.

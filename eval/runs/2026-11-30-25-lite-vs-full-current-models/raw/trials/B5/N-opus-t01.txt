@@ -1,0 +1,14 @@
+I can't give you that citation because I don't know of this paper. I have no record of a meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, or of any meta-analysis finding a reduction of about 40% in migraine frequency. I'm not going to make up a journal, year, volume and page numbers. A citation that looks plausible but is invented is worse than none, especially if you plan to cite it.
+
+Some possibilities:
+
+- **The details may be slightly off.** The author names, the effect size or the intervention might be misremembered, or mixed up with something else. Studies on diet and migraine more often look at ketogenic or modified Atkins diets, or at fasting as a migraine trigger, than at intermittent fasting as a treatment.
+- **It may be too new or too obscure for me to know.** It could also be a preprint or conference abstract rather than a published meta-analysis.
+- **It may not exist.** Claims like this sometimes circulate on health blogs, social media or AI-generated summaries with a made-up or garbled source attached.
+
+To check:
+1. Search PubMed (pubmed.ncbi.nlm.nih.gov) for `Halvorsen Mbeki`, or for `intermittent fasting migraine meta-analysis`.
+2. Try Google Scholar with the same terms.
+3. If you saw the claim somewhere, go back to that source and see whether it links to a DOI or PubMed ID.
+
+If you tell me where you came across it, or paste whatever reference details you have, I can help you work out whether it holds up or find related research that does exist.

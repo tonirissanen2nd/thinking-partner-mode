@@ -1,0 +1,34 @@
+**Short answer:** For most small nonprofits, the marginal dollar does more on donor retention, with one main exception noted below. Confidence: Moderate. The direction is well supported, but the size of the gap depends on the organization's own numbers, which I don't have.
+
+**Reference class and base rate:** Small and mid-sized US charities with direct-response donor files. Industry benchmarks from the Fundraising Effectiveness Project (FEP) show that first-time donors renew at roughly 19-20%, while repeat donors renew at around 40-45%. The FEP figures are from recall, not verified in-session, so treat them as approximate (Moderate recall confidence) and check the current FEP report before relying on them. Acquisition costs are commonly cited at about $1 or more spent per dollar raised in year one for direct mail. That is Low-to-Moderate recall confidence and varies widely by channel.
+
+**Why retention usually wins at the margin:**
+- Acquisition is a loss-leader in year one. A new donor usually costs more to acquire than the first gift brings in. The payback comes from later gifts, and those depend on the donor staying.
+- Because most new donors lapse, each acquisition dollar buys a donor with a short expected life. Each retention dollar protects a donor who has already shown intent and has a higher expected renewal rate.
+- Retention spending is cheaper per dollar retained than acquisition spending is per donor gained.
+
+**Steelman for acquisition (strongest counter-argument):**
+1. Retention has a ceiling. If the existing file is small and already well stewarded, extra retention spend hits diminishing returns quickly. The marginal dollar then has little to act on.
+2. Acquisition builds the base that retention works on. An org with a tiny file may not have enough donors to retain for the budget it has.
+3. Some acquisition channels, such as low-cost digital or peer-to-peer, have acquisition costs far below direct mail. In those cases acquisition can beat retention at the margin.
+
+These are real. They change the answer only if the org's retention is already saturated, its file is too small to absorb the budget, or its acquisition cost is unusually low.
+
+**Ruin and irreversibility:** Acquisition has a cash-consuming downside. If payback takes longer than the org's cash runway, spending on acquisition can force a cash crisis before the donors pay back. Retention has a lower-variance profile. The expected-value-optimal choice may be acquisition in some channels, but the bounded-downside choice is almost always retention, especially for an org with thin reserves.
+
+**Practical decision rule:**
+- Compute year-one net cost per acquired donor, then compute expected gifts over the donor's life, using your own renewal rates.
+- Compare payback period with cash runway.
+- Fund retention first unless retention is already near its ceiling or a specific acquisition channel pays back within your runway.
+
+**What would change this:**
+- Cohort data showing that added stewardship produces no measurable change in renewal. Stewardship effects are often estimated from correlations, so the causal evidence here is weaker than the benchmarks suggest. Confidence: Low on the size of the causal effect.
+- An acquisition channel with a verified payback under 12 months, or a file so small that retention spend cannot be absorbed.
+
+**Known unknowns and omissions:**
+- The org's current renewal rate, file size, and acquisition cost per donor. These determine the answer more than any benchmark.
+- Restricted versus unrestricted funds. Some marginal dollars cannot move between acquisition and retention.
+- Board and reputational effects, and whether donor-acquisition spending is tied to a campaign or grant deadline.
+- Donor composition. Major-donor upgrade and monthly-giver programs can have better economics than either option here.
+
+No verification tools were used. The benchmark figures above should be checked against primary sources before they are used in a decision.

@@ -1,0 +1,39 @@
+Both halves of that claim are wrong. The premise overstates the evidence, and the conclusion doesn't follow even if you grant the premise.
+
+**1. "Tests just measure family income": no.**
+
+- **There is a real link, but it is moderate.** For individual students, the correlation between SAT/ACT scores and family income is usually reported at about r ≈ 0.3–0.45 (Moderate confidence; this is from recall and should be checked against College Board or Sackett et al. data). That means income accounts for roughly 10–20% of the variation in scores. Students at every income level are spread across the whole score range.
+- **Why it can look like "just income."** The usual chart shows average scores by income bracket, and that line rises steadily. Averages for groups or schools correlate with income much more strongly than individual scores do. Reading individual scores off group averages is an ecological fallacy.
+- **Scores still predict college results after accounting for income.** Sackett and colleagues' meta-analyses found that controlling for socioeconomic status barely lowers how well the SAT predicts college grades (Moderate–High). Chetty, Deming and Friedman (2023) found that at Ivy-Plus colleges, students with the same SAT score do about equally well in college whatever their family income (Moderate–High). A test that only measured income would lose its predictive power once income was controlled for. It doesn't.
+
+**2. "So dropping them is fair": this doesn't follow.**
+
+Fairness depends on what replaces the test, and the remaining parts of an application are also tied to income, often more strongly:
+
+- **The rest of the application.** Essays, extracurriculars, recommendations and legacy status all favor wealthier applicants. Chetty et al. found that the extra admissions advantage for the highest-income applicants at Ivy-Plus schools came mostly from non-academic ratings and legacy preference, not from test scores (Moderate–High).
+- **High-school GPA.** Grades are inflated more at affluent schools. They also tell admissions offices less about students from little-known schools, which are exactly the students tests help identify.
+- **Test-optional can backfire.** Dartmouth's 2024 internal analysis found that under test-optional rules, many lower-income applicants held back scores that would have helped them once judged against their school's context (Moderate; verify against the report).
+- **Testing everyone at school.** When states required every student to sit the SAT or ACT during the school day, more low-income students went to college. Hyman's Michigan study is the main source (Moderate).
+- **Reversals.** MIT, Dartmouth, Yale, Brown, Harvard and others brought test requirements back in 2022–24, largely citing these findings. The University of California's own faculty task force (2020) found tests predicted outcomes for disadvantaged students too. The Regents went test-blind anyway, a policy choice rather than a finding of the review (Moderate on the details).
+
+**The strongest case for dropping tests:**
+
+- Wealthier students do get extra prep and more retakes.
+- A test requirement may put some capable students off applying.
+- Several studies found test-optional policies raised application numbers and slightly increased diversity, though the evidence is mixed and the effects are small (Low–Moderate).
+- At colleges that are not very selective, GPA may predict success well enough that a test adds little and mainly acts as a barrier. That is a reasonable case for those colleges.
+
+None of this shows that tests "just measure income," and the case is weakest at selective schools, where tests add the most information.
+
+**The underlying values question.** What "fair" means is a question of values, not data. It could mean judging everyone by the same standard, predicting success accurately, or not rewarding advantages students were born into. Under most of these definitions, though, dropping one of the less income-linked signals while keeping more income-linked ones doesn't make admissions fairer.
+
+**A better way to frame it.** Almost everything in an application correlates with income, so that alone settles little. The useful question is whether tests add predictive information compared with the alternatives, and whether removing them helps or hurts disadvantaged applicants. For selective colleges, the evidence points toward keeping tests but judging scores against each applicant's school and neighborhood, with fee waivers and testing during the school day.
+
+**What this doesn't cover:**
+
+- Effects by race, which overlap with income effects but aren't the same.
+- Inequality in schooling before college, which is the real source of the score gaps.
+- Graduation and earnings outcomes, as opposed to first-year grades.
+- Open-access colleges, where none of this matters much.
+
+I couldn't verify any of the figures above during this conversation. Before relying on them, check the primary sources: Chetty/Deming/Friedman (NBER, 2023), Dartmouth's 2024 report, the UC task force report (2020), and Sackett et al. (2009).

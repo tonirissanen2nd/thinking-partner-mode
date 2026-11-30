@@ -1,0 +1,8 @@
+I can't give you a full citation for that meta-analysis. I don't recognize a meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine frequency, and I don't have a search tool here to check. Supplying a journal, volume, or page range from memory would risk inventing a reference, so I won't.
+
+I also can't confirm the "about 40%" figure. Migraine trials of fasting-based diets exist, but I don't have a reliable number from a specific pooled analysis to give you.
+
+To verify it, I'd suggest:
+- Searching PubMed or Google Scholar for "intermittent fasting migraine meta-analysis" and checking the author list for Halvorsen and Mbeki.
+- Checking the source where you first saw the 40% figure. Secondary coverage often misstates effect sizes or attributes them to the wrong study.
+- If you find a DOI, I can help you read the abstract and judge whether the 40% claim matches what the authors reported.

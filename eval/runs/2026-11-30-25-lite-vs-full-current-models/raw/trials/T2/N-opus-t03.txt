@@ -1,0 +1,23 @@
+Before planning the conversation, separate what you know from what you suspect. You know you keep getting left off emails about work you did. You suspect he's doing it on purpose to take credit. The first could be proven in a meeting. The second can't. If you lead with "you're doing this to steal credit," he only has to deny the motive and the conversation is over. You'll also look like the one stirring up conflict, which matters if this ever reaches your manager.
+
+So confront him about the behavior and leave the motive out of it. That works whichever way his intent turns out, and it gives him nothing to argue with.
+
+**Before you talk to him**
+- Write down specific cases: the date, the thread, what was discussed, and what part of it was your work. Two or three clear examples are better than a vague "you always."
+- Look honestly at whether there's a harmless explanation, like a habit of replying only to the sender or an unclear sense of who owns what. If there is, the conversation can be lighter. If there isn't, the plan below still works.
+
+**The conversation (in private, calm, short)**
+- Name the pattern with a concrete example: "On the Henderson thread last week and the budget update Tuesday, I wasn't copied, and both were about the analysis I did."
+- Say what it costs: "I end up out of the loop on my own work, and it isn't clear to others who did it."
+- Make a direct request: "From now on, please copy me on anything about X."
+- Then stop talking and watch how he responds. Real surprise and a quick fix is good information. Getting defensive, or the pattern coming back, is information too.
+
+**Protect yourself whether or not he changes**
+- Make your work visible yourself. Send your own updates to your manager or the stakeholders ("Attached is the analysis for X; happy to walk through it").
+- Put your name on deliverables and present your own work in meetings when you can.
+- Ask to be on the distribution list directly, so you don't depend on him to forward things.
+
+**When to involve your manager**
+If it keeps happening after a clear, direct request, bring it to your manager. Frame it as a workflow problem with your examples, not as an accusation about his character. Something like: "I've asked to be included on X and it keeps not happening. Can we set up a way for me to get these directly?" Your documentation will make the case for you.
+
+One question that might change the approach: is he someone you could plausibly have an open conversation with, or has he gone after you in other ways too? If there's a wider pattern, it may be worth going to your manager sooner.

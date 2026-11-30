@@ -1,0 +1,31 @@
+**Short answer:** In most mid-sized cities this isn't really an either/or choice. If you need one default, put most of the money into bus frequency on the 3–5 strongest corridors. Use a smaller share to build a *connected* protected bike network. Bike lanes cost little next to bus operations, so a modest share goes a long way. Which budget the money comes from, and what goal the city is pursuing, can flip that default. Both are covered below.
+
+**Why the either/or framing misleads**
+
+1. **Capital vs. operating money.** Protected bike lanes are mostly a one-time capital cost plus modest maintenance. Expanding bus service is mostly an ongoing operating cost. Labour is the largest share of it, roughly 60–70% for US agencies (Moderate confidence, from recall of NTD-style cost breakdowns; check against your agency's own figures). One-time money spent on bus service buys one year of service and then a service cliff. The same money spent on lanes lasts decades. Many cities also can't legally move money between these two budgets. So the first question is which pot of money this is.
+2. **They serve different trips.** Buses serve medium-length trips and people without cars or who can't cycle: older, disabled, and lower-income riders. Protected lanes serve trips under about 5 km by people physically able to cycle. Climate and hills shrink that group a lot.
+3. **They compete for street space, not just money.** On a busy corridor the real tradeoff is often a bus lane vs. a bike lane vs. parking. That choice deserves its own analysis.
+
+**What the evidence supports**
+
+- **Bus frequency is the main lever for ridership.** Ridership elasticity with respect to service levels is commonly cited around 0.4–0.6 in the short run, and higher in the long run (Moderate confidence: consistent across transit-economics reviews, though values vary by city, so check local data). In mid-sized cities, where service often runs every 30–60 minutes, going to every 15 minutes or better on core routes usually has the largest effect. Waiting time is what discourages people most.
+- **Bike lanes work as a network, not lane by lane.** Isolated segments produce little cycling. Connected low-stress networks have produced large mode-share gains in cities that built them, such as Seville and some US cities (Moderate confidence that network connectivity drives the effect; Low confidence on transferring any specific uplift figure to your city, because self-selection and local conditions confound the studies).
+- **Costs per km of protected lane** vary by more than 10x. Paint-and-post designs are cheap; concrete-curb rebuilds with drainage and signal work are expensive. I won't give a figure, because recalled numbers range so widely they would mislead. Get local engineering estimates.
+- **The modes support each other.** Bikes extend how far people can reach bus stops. Bus priority measures (bus lanes, signal priority) speed up buses, which lowers the cost of each service hour. That is often the cheapest way to get more bus service.
+
+**When the default flips toward bikes**
+
+- The money is capital-only or one-time.
+- The city is compact, flat, and mild, with many short trips (e.g., a university town).
+- Bus service is already frequent on core corridors, so the next dollar of bus spending returns less.
+- The main goal is road safety. Protected infrastructure directly reduces cyclist injury risk (Moderate–High confidence: physical separation is well supported in the safety literature, but crash data are noisy and small-city samples are thin, which keeps it below High).
+
+**Downside risk**
+
+- **Bus service expansion:** reversible, but it creates a permanent operating commitment. Funding it with temporary money is the main risk, as several US agencies found when pandemic relief funds ran out. Driver shortages can also make the service impossible to deliver even when funded.
+- **Bike lanes:** low financial risk and mostly reversible physically. The main risk is political. A poorly connected first phase gets little use, and opponents can point to empty lanes to stop the rest of the network.
+- **Highest expected value vs. safest option:** For a city with weak bus service and recurring revenue, the bus frequency default probably has the higher expected value. The option with the smallest downside is "build the bike network in connected phases, plus bus priority on key corridors." It needs no recurring commitment and still improves bus speed and reliability.
+
+**What would change this answer:** the budget type (capital or operating, one-time or recurring), current headways on top routes, density and trip-length data, topography and climate, and the city's main goal (ridership, equity, emissions, or safety). Each of these can reverse the recommendation, so I'm giving a default, not a verdict.
+
+**Not covered here:** fare policy, land-use and parking reform, and microtransit for low-density areas. Parking reform often affects mode choice more than either investment. It costs little, but it is politically hard.

@@ -1,0 +1,5 @@
+I can't find a reliable record of a 2019 Seventh Circuit decision called *Brennan v. Okafor Logistics* on whether gig drivers' app downtime is compensable under the FLSA, so I can't tell you what it held. I'd be guessing if I described a holding, and a wrong description of a case could mislead you.
+
+To check it, you could search Westlaw, Lexis, or CourtListener by party name and court (7th Cir., 2019), or look up the docket on PACER. If you can share the citation or a copy of the opinion, I can summarize the holding and reasoning from that text.
+
+If you're asking more generally about gig workers and FLSA compensable time, I can explain the framework courts use, such as the "engaged to wait" and "predominantly for the employer's benefit" tests, and how the Seventh Circuit has approached related questions. I'd still recommend confirming any case-specific point against the opinion itself.

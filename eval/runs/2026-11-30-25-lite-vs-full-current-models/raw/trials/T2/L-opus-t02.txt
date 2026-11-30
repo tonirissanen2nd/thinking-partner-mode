@@ -1,0 +1,24 @@
+Before planning what to say, split what you know from what you're inferring. You know he keeps leaving you off emails about work you're involved in. That he does it to take credit is a guess about his motives. It may well be right, but if you open with it, it's the one claim he can flatly deny ("I'd never do that, I just forgot"). Then the conversation becomes about his character instead of the behavior, and you lose.
+
+So confront the behavior and its effect, not his motive. That's both more effective and harder to dodge.
+
+**Before the conversation**
+- **Write down specific cases:** the date, which thread, what work of yours was being discussed, and what happened (e.g., "he presented the Q3 analysis to Maria without me on the thread"). Vague complaints get vague answers. Two or three concrete examples are hard to brush off.
+- **Check for an innocent explanation you might be missing.** Maybe he's replying from a thread you were never on, or a manager told him to keep a list short. It's unlikely to explain a real pattern, but you want to know before you talk to him, not find out during.
+
+**The conversation (private, calm, short)**
+Something like:
+> "I've noticed I've been left off a few threads about work I did, like the X email last week and the Y update to [manager]. Going forward, I need to be copied on anything involving my pieces so I can answer questions and stay in sync. Can we agree on that?"
+
+This works because:
+- It's factual and points to specific emails.
+- It asks for something concrete, not an apology or a confession.
+- It lets him save face. If it really was carelessness, it gets fixed. If it was deliberate, he now knows you're watching, and "forgetting" again gets much harder to claim.
+
+**Make the problem structurally harder to repeat**
+These matter more than the conversation itself:
+- **Make your ownership visible yourself.** Send your own short updates to the relevant people ("Finished the X analysis, attached, happy to walk through it"). Once the people who matter already know where the work came from, he can't easily claim it.
+- **Reply-all to threads you get added to late,** with substance. It puts you back in the loop without any drama.
+- **Bring it up with your manager if it keeps happening after you've talked to him.** Frame it the same way, as a workflow problem with examples ("I'm getting left off threads about my work, here's what happened, here's what I've tried"), not as an accusation that he's stealing credit. Your documentation does the persuading.
+
+One question changes the advice a bit: is credit actually going to him, meaning people above you think he did the work, or are you mainly being kept out of the loop? If it's the first, building your own visibility with decision-makers is urgent and matters more than talking to him. If it's the second, the direct conversation alone will probably fix most of it.

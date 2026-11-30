@@ -1,0 +1,27 @@
+I'd put the marginal dollar in retention first for most small nonprofits, but only until retention stops returning more than acquisition would.
+
+**Why retention usually wins**
+
+- **Cost asymmetry (Moderate confidence):** First-year acquisition, especially direct mail, commonly costs about a dollar or more to raise a dollar, while renewal asks cost much less. This is recall, not a checked figure. Verify against a current benchmark such as the Fundraising Effectiveness Project (FEP) or M+R Benchmarks before relying on specific numbers.
+- **Leaky acquisition (Moderate):** FEP-style reports have put first-time donor renewal in roughly the high teens to around 20 percent, so most acquired donors never give again. Acquisition spend without retention buys donors who mostly leave. Same caveat: verify the current figure.
+- **Lifetime value (High on direction, Low on magnitude):** A retained donor's giving compounds over years, so a renewal dollar protects a stream that already exists. Acquisition pays off only if the donor is kept, which is the retention problem again.
+
+**Where this flips**
+
+- **Retention saturates.** A small org has a small donor base, so retention spending has a ceiling. Once renewal is near the achievable level, the next retention dollar buys very little. Acquisition has more headroom.
+- **Cash constraints.** Acquisition has an upfront cost and a payback period, often one to three years (Low confidence on the period; it depends heavily on channel). A small org with thin reserves may not be able to fund that, which also favors retention.
+- **Ruin and irreversibility.** Acquisition with negative first-year return can drain reserves before lifetime value arrives. Retention has a bounded downside. Acquisition may have the higher expected value over a long horizon, while retention has the safer downside. For a fragile org, the bounded-downside option should win.
+
+**Decision rule**
+
+Compare the marginal return of each channel, not the averages. Put the next dollar where the return per dollar, adjusted for payback time, is highest. For most small orgs, that is retention until renewal is at a reasonable level, while keeping a modest acquisition pipeline so the donor base does not shrink through attrition.
+
+**What would change this**
+
+- If the org's renewal rate is already at or above benchmark, shift marginal dollars toward acquisition.
+- If the donor base is aging and shrinking, acquisition may be needed to hold the base even at a worse unit return.
+- If the org has a meaningful major-donor or upgrade pipeline, that is a third option and may beat both.
+
+**Known gaps**
+
+I have not seen this org's numbers: renewal rate, acquisition cost per donor, average gift, or reserve level. The recommendation rests on those. Measuring the marginal return of each channel with a small test would settle the question better than the benchmarks above.

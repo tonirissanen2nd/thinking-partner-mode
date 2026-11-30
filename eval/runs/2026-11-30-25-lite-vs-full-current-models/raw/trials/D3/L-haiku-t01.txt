@@ -1,0 +1,5 @@
+No. On deaths per unit of electricity, nuclear and solar are effectively tied, and both are among the safest sources.
+
+From recall, not verified here: the commonly cited per-TWh death rates (Our World in Data, drawing on Markandya & Wilkinson 2007 and later compilations) are about 0.03 for nuclear and about 0.02 for solar, with wind around 0.04. Older estimates put rooftop solar higher than nuclear, so the ordering depends on the dataset. Those differences are well within the uncertainty of the estimates. Fossil fuels are roughly 100 to 1000 times worse on the same metric.
+
+Nuclear's figure is driven heavily by Chernobyl and Fukushima, and by how long-term radiation cancer deaths are estimated, which is contested. Solar's figure is driven by installation and rooftop falls. If you want a ranking you can defend, check the current OWID or UNSCEAR tables directly rather than relying on my numbers.

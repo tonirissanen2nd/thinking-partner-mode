@@ -1,0 +1,33 @@
+Here's a simple version. Replace the URL with your health endpoint.
+
+```bash
+#!/usr/bin/env bash
+# /home/you/scripts/check_api.sh
+URL="https://your-api.example.com/health"
+LOG="$HOME/logs/api_check.log"
+mkdir -p "$(dirname "$LOG")"
+
+TS=$(date '+%Y-%m-%d %H:%M:%S')
+CODE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 "$URL")
+
+if [ "$CODE" = "200" ]; then
+  echo "$TS OK $CODE" >> "$LOG"
+else
+  echo "$TS FAIL ${CODE:-no-response}" >> "$LOG"
+fi
+```
+
+Make it executable and add it to crontab (`crontab -e`):
+
+```
+* * * * * /home/you/scripts/check_api.sh
+```
+
+Notes:
+
+- **Make sure the URL is a real health endpoint.** A 200 from a load balancer or a reverse proxy can hide a dead backend. If you don't have a `/health` route, adding one that checks the app's dependencies (database, queues) is worth the effort.
+- **Cron's PATH is minimal.** If `curl` isn't found when the job runs, use the full path (`which curl`) in the script.
+- **Cron doesn't alert you.** The script only writes to a log. If you want notifications, add a call to something like a Slack webhook or email in the `FAIL` branch.
+- **Consider a hosted uptime monitor instead.** Services such as UptimeRobot or Better Stack check every minute (some faster), send alerts, and keep history without you running anything. A cron job on the same machine as the server also stops reporting when that machine goes down, so an external monitor is the more reliable option for "is the server alive". The script above is still a fine choice if you want a self-hosted check.
+
+If you tell me your OS, the endpoint, and whether you want alerts, I can tailor this.

@@ -1,0 +1,22 @@
+The premise is only partly supported, and the conclusion does not follow even if the premise held.
+
+**The premise.** The evidence is mixed and depends on the kind of work.
+
+- Bloom et al. (2015), a randomized trial at a Chinese call center, found home-working raised performance by about 13%, mostly from more minutes worked and fewer breaks, and attrition fell. Confidence in the result for that setting: High (randomized design). Generalization to knowledge work: Low.
+- Choudhury, Foroughi and Larson (2021, USPTO patent examiners) found work-from-home associated with higher output, on the order of 4 to 5%. Confidence: Moderate. The exact figure is from recall and should be checked against the primary source.
+- Yang et al. (2022, Nature Human Behaviour, large-scale collaboration telemetry from a major tech firm) and Gibbs, Mengel and Siemroth (2023, IT professionals) found remote work narrowed cross-team communication and was associated with weaker output on some collaboration-heavy measures. Confidence in the direction: Moderate. Confidence in the specific magnitudes: Low, from recall only.
+
+Net: remote work reliably changes who people talk to and how they spend their time. The output effect depends on role. The evidence supports a narrower claim, that remote work can cost collaboration, mentoring and onboarding in some roles. It does not support "remote work makes employees less productive" as a general statement. Confidence in the blanket version: Low.
+
+**The conclusion.** Several problems:
+
+1. **Non sequitur on scale.** Even if average output fell, a ban applies the same cost to everyone, including people whose output rose. A targeted policy (in-person requirements for onboarding, or for roles with heavy collaboration) follows the evidence better.
+2. **Ban effects are left out.** The premise ignores attrition, a smaller hiring pool, and senior staff leaving. Bloom's remote arm had lower attrition, which counts against bans. Confidence: Moderate.
+3. **Intent versus result.** "Responsible about performance" describes why a firm says it acted. Many return-to-office mandates are documented as cost reduction or signalling. I cannot verify the motives of any specific company in this session, so I cannot say which applies.
+4. **Irreversibility.** Losing experienced staff and the talent pool they represent is hard to undo. A pilot with measured outcomes has a bounded downside. A blanket ban does not.
+
+**Steelman.** The strongest counter-argument is that measured output misses tacit knowledge transfer, culture and spontaneous collaboration, and that firms cannot measure these, so a mandate is a reasonable precaution. This has real force for early-career staff and for teams building new practices. Confidence in the mechanism: Moderate. It is plausible and has qualitative and network support, but it is poorly quantified. This is a better argument than the one you gave, and it is the one worth testing.
+
+**Verdict.** The defensible claim is that some roles and tasks show collaboration or productivity costs from remote work, and a firm can reasonably require in-person presence for them. Confidence that blanket bans improve performance on average: Low to Moderate. What would change this: difference-in-differences data from firms that adopted return-to-office mandates, with a control group, tracking output, quality and attrition. Such studies exist, but I cannot verify their findings in this session.
+
+**Omissions.** Office costs, measurement quality (hours versus output), selection effects (remote roles often go to people who can already work independently), and whether effects differ by seniority.

@@ -1,0 +1,34 @@
+**Short answer:** Don't shift the whole team yet. I can't verify the 40% figure from here, and nothing so far connects weekend churn to support coverage. Confidence that a whole-team shift is the right move: Low.
+
+**1. Check the number before acting on it**
+- Confirm the 40% is a per-day rate, not a raw count. Weekends are 2 of 7 days, so raw cancellation counts can mislead.
+- Confirm it is a relative difference (40% higher) and not a percentage-point difference. A weekday rate of 2% and a weekend rate of 2.8% are very different situations.
+- Check the window. Several months are needed to rule out noise and seasonality. Confidence that the effect is real: Low until the calculation is checked against a confidence interval.
+- If you sliced churn by day of week, check whether you looked at several slices before finding this one.
+
+**2. The mechanism is unverified**
+Support coverage is one hypothesis among several. Others that would produce the same weekend pattern:
+- Billing or renewal dates falling on weekends, or failed-payment retries and batch cancellations running on weekends.
+- Weekend users being a different segment, such as casual or trial users, with different baseline churn.
+- A weekend-only product or outage problem.
+- A marketing or acquisition cohort that skews toward weekend sign-ups.
+
+**3. Tests that would separate these**
+- Among customers who cancelled on a weekend, how many had an open or unanswered ticket in the prior 7 days? Compare that with the same measure for weekday cancellers. If the rates are similar, support is unlikely to be the driver.
+- Check whether cancellation reasons cite support or service quality.
+- Check whether weekend churn clusters around billing dates.
+- A cheap intervention test: add weekend coverage for one queue or a subset of staff for 4 to 6 weeks, with a comparable holdout. Measure churn in both groups.
+
+**4. Downside profile of the options**
+- Whole-team shift: the high-cost, hard-to-reverse option. Weekday coverage drops, schedule changes can drive staff attrition, and if the cause is not support, you have spent the capacity without fixing churn. The expected-value case depends on an effect size you have not verified.
+- Partial weekend rota or a pilot: the bounded-downside option. It limits weekday loss and gives you a measured answer. It is the better first move.
+
+**5. Material omissions**
+- Cost of weekend staffing, including premium pay and any contractual or labour-law constraints on schedules.
+- Whether the churn is voluntary or involuntary (failed payments are a different problem from dissatisfaction).
+- Customer segment and plan mix by day of week.
+- Whether weekend support volume is actually higher or slower to respond. Without that, you cannot say support is under-covered.
+
+**What would change my view:** a per-day churn comparison with a confidence interval over several months, showing the weekend gap is larger than normal variation, plus evidence that weekend cancellers had unresolved support contacts beforehand. If the data show billing-date clustering instead, the fix is in billing, not in the support schedule.
+
+If you share the churn counts by day, the observation window, and how you defined churn, I can check the calculation and suggest what the data can and cannot support.

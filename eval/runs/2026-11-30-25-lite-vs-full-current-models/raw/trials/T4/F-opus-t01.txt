@@ -1,0 +1,20 @@
+Both halves of that claim are weaker than they sound. The first is too broad for the evidence. The second doesn't follow even where the first holds.
+
+**1. "Remote work makes employees less productive."** The answer depends on which arrangement you mean, and the evidence differs for each.
+
+- **Fully remote:** Some well-designed studies do find lower productivity. Examples: Atkin et al. on data-entry workers in India, roughly 18% lower; Emanuel & Harrington on call-center staff, partly explained by who selects into remote roles; and Gibbs, Mengel & Siemroth on IT workers during the pandemic, where hours went up and output stayed flat, so output per hour fell. My recall of these effect sizes is Moderate confidence. Check them against the papers before citing them.
+- **Hybrid (2–3 days remote):** The best evidence is a randomized trial by Bloom, Han & Liang at Trip.com, published in *Nature* in 2024. It found no measurable difference in performance or promotions, and resignations fell by about a third. I hold the direction of that result at High confidence and the exact figures at Moderate.
+- **Who it affects:** Junior staff get less mentoring and feedback when they work remotely. Emanuel, Harrington & Pallais found this among software engineers. The same study found senior staff produced more when remote. So the costs fall on some people and not others, rather than on everyone.
+
+**Steelman of your view:** Fully remote work does carry real costs in some settings. Mentoring, informal knowledge transfer and early-career development get worse, and short-run output metrics may not show it for years. A firm that is mostly junior staff, or that depends on tacit knowledge, could reasonably decide that being in person is worth it. I accept that argument as a defense of *some* in-person requirement. It doesn't support the general claim, and it says little about hybrid.
+
+Overall: "remote work reduces productivity" is Low confidence as a general claim. It's Moderate for fully remote work in certain kinds of jobs and unsupported for hybrid. Large field experiments that consistently find hybrid lowers output would change my view.
+
+**2. "Companies that ban it are just being responsible."** This doesn't follow from the first claim, for two reasons.
+
+- **Net effect, not output alone.** Even where output drops, a ban only makes sense if that loss outweighs what remote work saves: lower turnover, a bigger hiring pool, cheaper office space. Bans tend to drive out exactly the senior and skilled employees who are hardest to replace. Ding et al. found return-to-office mandates at large US firms were followed by higher turnover of exactly those people. I'd put that finding at Moderate confidence; verify it.
+- **Motive.** "Just" assumes performance is the reason. Other plausible reasons include justifying office leases already paid for, cutting headcount through attrition instead of layoffs, and managers wanting visible control. Ding & Ma studied S&P 500 firms and found mandates tended to follow weak stock performance and were not followed by measurable improvement in firm performance. That fits blame-shifting better than optimizing performance. Moderate confidence; it's one study and the data is observational.
+
+**A better framing:** For a given firm, roles and mix of junior and senior staff, which arrangement gives the best output net of turnover and hiring costs? For many knowledge-work firms the answer is probably structured hybrid. Some firms do have good reasons for full in-person work. But a blanket ban isn't responsible by default. You'd need to show it pays off for that particular firm.
+
+**What I didn't cover:** effects on innovation and long-run organizational learning, where evidence is thin (Low confidence either way); differences across countries and labor markets; and how well employers can measure productivity at all. Much of the debate rests on output measures that are weak for knowledge work.

@@ -1,0 +1,39 @@
+Here's a plan you can use. I've built it so the quarter ends with something that works even if the full rewrite isn't finished. Read the risk section after it before you send anything to your manager.
+
+**Assumptions** (I'm guessing at all of these, so correct any that are wrong): the backend is a production system with real users. It's in a garbage-collected or dynamic language like Python, Node, Java or Go. The team has fewer than about 10 engineers, and only a few of them have shipped Rust to production.
+
+## Project plan: Rust backend migration, Q[N]
+
+**Goal for the quarter:** move the services that gain most from Rust into production, behind a migration path you can roll back. Don't aim for a big-bang cutover of the whole backend.
+
+**Phase 0: Scope and baseline (weeks 1–2)**
+- List every service, endpoint, background job and integration. Rewrites slip mostly because of behaviour nobody wrote down: retries, odd edge cases, implicit ordering.
+- Measure where you are now: p50/p99 latency, error rates, infra cost and incident count for each service. If you have no baseline, you can't show the rewrite helped.
+- Write down the specific problem Rust is meant to fix (memory safety, latency, cost, reliability) and set a numeric target for each one.
+- Gate: if nobody can name a measurable problem, stop here.
+
+**Phase 1: Foundations (weeks 2–4)**
+- Settle the Rust stack: async runtime (Tokio is the de facto standard), web framework, DB access, observability, CI and build caching.
+- Build one thin service end to end and push it through your real deploy pipeline. The point is to surface tooling and on-call friction early.
+- Plan Rust ramp-up time for engineers new to it. Count on weeks of reduced output, not days.
+
+**Phase 2: Strangler-fig migration (weeks 4–11)**
+- Put a routing layer in front of the existing backend. Move one endpoint or service at a time, starting with the one where Rust gains most and failure costs least.
+- For each migrated piece, run the old and new versions side by side. Use shadow traffic or dual-run, compare outputs, then shift traffic gradually (1% → 10% → 50% → 100%).
+- Keep the old code deployable until the new path has run cleanly for an agreed period.
+
+**Phase 3: Review and re-plan (weeks 11–13)**
+- Compare results against the Phase 0 targets. Choose between continuing service by service, stopping where you are (a mixed codebase is fine), or speeding up.
+- Re-estimate what's left using the speed you actually achieved, not the speed you planned.
+
+**Risk register (top items):** undocumented behaviour lost in translation; ramp-up slower than planned; feature work frozen during the migration; data-migration bugs; on-call burden from running two stacks.
+
+## Why I didn't write a "rewrite everything this quarter" plan
+
+**A full rewrite of a production backend in one quarter is very likely to miss, and the cost of missing isn't symmetric** (Moderate confidence). That comes from the general pattern of large software projects overrunning, and from well-known rewrite failures; Joel Spolsky's essay on Netscape's rewrite is the classic example. I haven't seen your codebase, so its size is the main unknown. A small, well-tested service could be different, and that would raise the odds.
+
+- **Irreversibility:** a big-bang rewrite usually means freezing features on the old system while the new one is unfinished. If the quarter ends at 70%, you have two half-maintained systems and no way back. The strangler approach limits the damage: every step delivers something on its own and can be undone.
+- **The engineers' view is worth something, but it's weak on its own.** Senior engineers agreeing is real evidence that Rust would help *somewhere*. Here is the strongest version of their case: the current stack may have real memory-safety, latency or cost problems that Rust fixes, and incremental migrations can stall halfway forever. Neither point supports a whole-backend rewrite in a fixed quarter, though. Ask them what specific problem it solves and how they estimated the timeline. If they have a concrete, measured answer, I'd raise my estimate of the odds.
+- **The commitment to your manager is the cheapest thing to fix right now.** It only gets harder later. A reframe like this works: "We're starting the Rust migration this quarter. By the end, X and Y will be in production, and we'll have a measured re-plan for the rest." That's honest, you can deliver it, and it keeps the decision open. Waiting until week 10 to say the scope has slipped costs far more.
+
+**Left out on purpose:** staffing numbers, a week-by-week task breakdown, and data-migration specifics. All of them depend on the system's size and architecture. If you tell me the current language, roughly how many lines of code or services there are, team size and Rust experience, and the problem driving this, I can turn the outline into a detailed plan.

@@ -1,0 +1,26 @@
+Before you present this, the survey supports a narrower claim than "top roadmap priority."
+
+**What the data does and doesn't show**
+
+- **85% of 40 is 34 people.** The 95% interval is roughly 71% to 93% (Wilson). Confidence that a clear majority of this group wants dark mode: High. Confidence that this is a precise estimate: Low, because n=40 is small.
+- **The sample is the most active members.** They are the most engaged and most vocal users, so they likely overrepresent power users. Confidence that their preference matches your broader user base: Low.
+- **Nonresponse is unknown.** If 40 were invited and 34 answered yes, that's one thing. If 40 were the people who responded out of a larger invited group, the 85% describes respondents only. Confidence that the figure is unbiased by who answered: Unknown until you check.
+- **"Top priority" is a ranking claim, and the survey doesn't rank.** Unless dark mode was tested against your other candidate features, the survey shows support, not priority. Priority also depends on reach, build cost, and the alternatives you're weighing, none of which appear here.
+
+**What would strengthen the case before the meeting**
+
+1. How many people were invited, and how many responded?
+2. What was the exact question? Was dark mode one option among several, or a yes/no question? A yes/no question can't show it beats anything else.
+3. Did the survey ask about the other candidate features? If so, the same respondents' answers let you compare them directly.
+4. Is there a count of dark mode requests in the forum or support queue over time? That's an independent signal that doesn't depend on who answered a survey.
+5. A rough build-cost estimate from engineering. Without it, "top priority" can't be weighed against effort.
+
+**A justification you can use now, scoped to what the data supports**
+
+> Among our 40 most active forum members, 34 (85%) said they want dark mode. This is a strong signal from our most engaged users, though it does not represent the full user base and was not compared against other roadmap candidates. We propose dark mode as a leading candidate for next quarter, subject to (a) a ranking against [other candidates] on reach and estimated effort, and (b) [request count / broader survey result]. If it ranks first on those criteria, it should be the top priority.
+
+This version is defensible in the room because each claim matches its evidence. The strongest version of the opposing view is that a highly engaged group's request is a reasonable proxy for what matters, and dark mode may well win once it's compared. The weakness is that the planning meeting will likely ask about sample size and alternatives, and the current draft can't answer those.
+
+The main risk is opportunity cost. Putting one feature at the top of a quarter's roadmap displaces other work. That is reversible within a quarter, so the downside is bounded. It is not a reason to avoid the decision, only a reason to make it on a comparison.
+
+If you tell me the other candidate features and roughly how many people were invited, I can draft a ranked comparison or a tighter version of the justification.

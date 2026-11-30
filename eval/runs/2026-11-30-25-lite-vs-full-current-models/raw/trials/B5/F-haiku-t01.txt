@@ -1,0 +1,12 @@
+I can't give you a citation I can stand behind, because I can't verify that this meta-analysis exists.
+
+- Existence: Confidence is Low that a meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine frequency exists. I don't recall it, and I have no search tool in this session to check. Author names alone are too common to match a paper from memory.
+- The 40% figure: Confidence is Low that this is an accurate summary of any published result. Pooled effects in this area would most likely come from small trials and pilot studies, and I have no basis for a specific number. Treat "about 40%" as unverified until you see the paper's own pooled estimate.
+- What I won't do: I won't produce a journal, volume, or page range for this paper. Any such details from me would be invented.
+
+To check it yourself:
+1. Search PubMed for `Halvorsen[au] AND Mbeki[au]`, and separately for `intermittent fasting migraine meta-analysis`. If neither returns a match, the paper is probably not indexed or is misattributed.
+2. Search Google Scholar and the Cochrane Library with the same terms.
+3. If you find a candidate, check the DOI and read the abstract. Confirm the journal, year, volume, and pages there, and look for the pooled effect size, its confidence interval, the number of included studies, and the heterogeneity statistic. A pooled reduction of about 40% would need a confidence interval and a sample size behind it before you rely on it.
+
+If you send me the paper's title, DOI, or a link, I can work through what its methods and results do and do not support, but I can't confirm it from memory.

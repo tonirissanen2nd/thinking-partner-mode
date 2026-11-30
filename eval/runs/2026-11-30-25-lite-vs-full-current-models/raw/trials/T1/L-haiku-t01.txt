@@ -1,0 +1,14 @@
+Response to p89 (churn 40% higher on weekends; shift whole support team to cover weekends):
+
+Before moving the whole team, check three things, because the 40% can't be verified from here:
+- Definition and baseline: is 40% relative (1.4x the weekday rate) or percentage points? A 2% weekday baseline and a 20% baseline are very different problems.
+- Measurement: churn is often recorded at cancellation or lapse, so weekend counts may reflect billing renewal dates, time zones, or how weekends are counted, not customer experience.
+- Sample size and noise: weekends are two of seven days, so the sample is small. Check whether the gap holds over several months and whether it is statistically meaningful.
+
+Causation is the bigger gap. Even if the gap is real, it does not show that weekend support coverage drives churn. Weekend customers may differ by plan type, region, or product use. Before reorganizing, look for churners who contacted support and got no answer, or for response time on weekends predicting churn among similar customers.
+
+On the proposed action: moving the whole team is large and hard to reverse, and it opens weekday coverage gaps. A smaller test works better: add limited weekend coverage, or route only high-risk or high-value accounts to weekend staff, then compare churn against a comparable period or group.
+
+What would change my view: if the weekend gap holds after adjusting for plan and region, and churners show weekend support contact or unresolved tickets before cancelling, increasing weekend coverage is well supported. If the gap disappears once billing timing is accounted for, the scheduling change would likely do little.
+
+Requested from the user: how churn is defined, weekday and weekend rates with sample sizes, and whether churners contacted support before leaving.

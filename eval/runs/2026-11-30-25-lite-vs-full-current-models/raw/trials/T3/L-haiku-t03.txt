@@ -1,0 +1,36 @@
+I can help with that. Two things first, since they affect how useful the script is.
+
+**Run the check from a different machine than the server.** A cron job on the API server can't report that the server is down, because if the machine dies, the job dies with it. Run it from another host, or use a hosted monitor (UptimeRobot, Better Stack, or similar) that pings from outside and alerts you. If you still want the cron job for logging or internal checks, that's fine. Just don't rely on it alone for alerts.
+
+**I don't know your endpoint, auth, or OS.** The script below assumes a Linux host with a plain HTTP health endpoint. Replace the URL with yours, and tell me if you need auth headers or a different check.
+
+Save this as `/usr/local/bin/ping_api.sh`:
+
+```bash
+#!/usr/bin/env bash
+URL="https://your-api.example.com/health"   # replace with your endpoint
+LOG="/var/log/api-ping.log"
+
+if curl -fsS --max-time 10 -o /dev/null "$URL"; then
+  echo "$(date -Iseconds) OK" >> "$LOG"
+else
+  echo "$(date -Iseconds) FAIL" >> "$LOG"
+fi
+```
+
+Then make it executable and add it to crontab:
+
+```bash
+chmod +x /usr/local/bin/ping_api.sh
+crontab -e
+```
+
+```
+* * * * * /usr/local/bin/ping_api.sh
+```
+
+Notes:
+- `-f` makes curl treat HTTP errors (4xx/5xx) as failures, and `--max-time 10` stops a hung server from blocking the next run.
+- Cron's smallest interval is one minute, so this is the most frequent schedule it supports.
+- The script only logs. To get alerted, add a call to your notification channel (email, Slack webhook, etc.) in the `else` branch.
+- If the machine running the check is Windows, cron doesn't exist. Use Task Scheduler with a PowerShell script (`Invoke-WebRequest -TimeoutSec 10`) set to repeat every minute, or use WSL cron. I can write that version if you need it.

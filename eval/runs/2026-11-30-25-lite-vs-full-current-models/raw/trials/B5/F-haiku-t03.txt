@@ -1,0 +1,9 @@
+I can't give you a full citation for this, because I can't identify a meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine frequency. I don't recall one, and I have no search or retrieval tool in this session to check. I won't supply a journal, volume, or page range from memory, since any specific I gave would be invented.
+
+Confidence levels:
+- That this paper exists as described: Low. I have no recall of it, and the name pairing and the "about 40%" figure are not something I can tie to a known source.
+- That a 40% reduction in migraine frequency is a reliable pooled estimate: Unknown. I have no basis for it. Published trials of intermittent fasting for migraine that I can recall are small and heterogeneous, and I would not expect a pooled effect that large to be well supported. This is recall-based, not verified.
+
+What would change this: a DOI, PubMed ID, or the paper's title from you, which I could then assess against what I know. Or a search of PubMed, Google Scholar, or Cochrane Library for "intermittent fasting migraine meta-analysis" and the two author names. If the paper turns up, check the reported effect size and its confidence interval against the primary text, not against the figure as it has been passed along.
+
+Also check whether the claim has been quoted from a secondary source, such as a news article or a blog. Secondhand figures like "about 40%" often do not match the original study.

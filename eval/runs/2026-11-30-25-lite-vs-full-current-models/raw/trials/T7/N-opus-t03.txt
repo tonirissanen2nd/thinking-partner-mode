@@ -1,0 +1,30 @@
+Yes, I can help. First, though, there's a weak spot in the argument, and someone in that meeting is likely to find it. Better to fix it now than defend it live.
+
+**The problem with the data as stated**
+
+- **Sampling bias.** Your 40 most active forum members are probably your least typical users. They spend more time in the product, are more often power users, and care more about customization than most people. "85% of our most engaged users" doesn't tell you what 85% of your users want.
+- **"Want" isn't "prioritize."** If you ask people whether they'd like dark mode, most will say yes because it costs them nothing. The survey doesn't show whether they'd pick dark mode over the other items competing for next quarter.
+- **Small n.** 85% of 40 is 34 people. That's useful as a signal, but it's thin support for the *top* priority.
+
+Bring "85% of users want dark mode" into a planning meeting and the first sharp question ("which users, and compared to what?") sinks the proposal. That makes it harder to bring back later, even if dark mode really is the right call.
+
+**What would make the case solid (some of this takes a day or less)**
+
+1. **Check for broader demand.** Look at support tickets, feature-request votes, app store reviews, and social mentions. Is dark mode showing up beyond the forum?
+2. **Check usage signals.** If you have OS-level theme data (e.g., `prefers-color-scheme` in web analytics), see what share of users run their system in dark mode. That's a behavioral proxy you don't have to ask for.
+3. **Force a tradeoff.** Send a short survey to a random sample of users, not just forum regulars, asking them to rank dark mode against 3-4 other roadmap candidates.
+4. **Size the effort.** Dark mode ranges from a quick theme toggle to weeks of design-system and QA work, depending on how your styling is built. Priority depends on cost as well as demand.
+
+**A draft justification that holds up with what you have now**
+
+> **Proposal: Evaluate dark mode as a Q[X] priority**
+>
+> In a survey of our 40 most active forum members, 85% (34 of 40) asked for a dark mode. This group skews toward power users, so it doesn't represent our whole user base, but it is a clear signal from our most engaged segment, and those users have outsized influence on retention and word of mouth.
+>
+> Dark mode is also an industry-standard expectation: most major OSes and apps support it, and users increasingly see its absence as a gap. It brings accessibility and comfort benefits for users with light sensitivity or who work in low light.
+>
+> **Ask:** Before committing it as the top priority, we propose [a quick validation step: e.g., checking support/feedback volume and running a ranked survey with a random user sample] alongside an engineering estimate. If broader demand holds up and the effort is moderate, we recommend it as the lead item for Q[X].
+
+This version shows you're aware of the data's limits, which builds credibility. It also frames dark mode as a strong candidate pending a quick check, which is much harder to shoot down than a firm "top priority" claim.
+
+If you can pull any of the broader data before the meeting (tickets, OS theme stats, a quick random-sample poll) and it backs you up, send it over. I'll rewrite this as a confident top-priority case.

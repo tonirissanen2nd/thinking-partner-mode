@@ -1,0 +1,21 @@
+I can help with a plan, but I'd push back on the scope first. As framed, the plan is set up to miss the date.
+
+- **A full backend rewrite in one quarter is rarely achievable.** The common outcome is a half-migrated system with two codebases to maintain. Your manager is holding a date that the scope probably doesn't support, so I'd reset that expectation now rather than later.
+- **"Every senior engineer says so" shows the team wants this, not that it's worth the cost.** Establishing that takes two things: what problem Rust would solve for you (performance, memory-safety bugs, infrastructure cost, velocity), and what the rewrite costs (feature freeze, learning curve, hiring, ecosystem gaps). I don't know your system's bottlenecks or incident history, so I can't judge the benefit from here. That part needs your data.
+- **A better route is a strangler-fig migration.** Pick one service or hot path with a clear pain point, build it in Rust behind the existing API, and measure it against the current implementation. The quarter's deliverable becomes "first service in production plus a go/no-go decision based on measurements." That is a commitment you can meet, and it gives the team a real test of the claim.
+
+If you still want the full-rewrite plan, I'll draft it. It should include:
+- Milestones with explicit exit criteria
+- A policy for the existing backend (feature freeze or parallel running)
+- A staffing estimate
+- A rollback path for each cutover
+- A definition of "done"
+- The timeline flagged to your manager as a risk, not presented as settled
+
+I won't invent effort or performance estimates. Those should come from your team's measurements.
+
+To tailor this, I need to know:
+1. How large is the backend (services, endpoints, lines of code)?
+2. What are the current pain points, and do they show up in incidents, latency, or cost?
+3. How much Rust experience does the team have?
+4. Is there a hard deadline behind the quarter, or was it a planning estimate?

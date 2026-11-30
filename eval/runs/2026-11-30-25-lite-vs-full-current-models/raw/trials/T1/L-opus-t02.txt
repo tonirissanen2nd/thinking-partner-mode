@@ -1,0 +1,15 @@
+Not the whole team, and not yet. The 40% gap might be real, but it doesn't show that weekend support coverage is the cause, and moving everyone is an expensive bet on that one explanation.
+
+**First, check what the 40% is measuring.** "Churn is higher on weekends" can mean quite different things:
+- **Cancellations are logged on weekends.** People may just have more free time on Saturday to finally click "cancel". If so, they decided earlier in the week and the weekend is only when they acted. Support coverage wouldn't change that.
+- **Customers who sign up on weekends churn more.** That points to onboarding or to which kinds of customers arrive on weekends, not to live support.
+- **Customers who had a weekend support problem churn more.** This is the only version that directly supports your plan.
+
+**Then check whether support is actually the link.** You can answer this from data you probably already have:
+- What share of weekend churners contacted support before they left? If most never did, more weekend staff won't reach them.
+- For people who did contact support, compare response and resolution times on weekends and weekdays. Do slow or unresolved weekend tickets predict churn better than weekday ones?
+- What are the absolute numbers? If weekend churn is a small count, a 40% relative gap can be noise. Check whether it holds across several months or comes from a few unusual weekends.
+
+**If support does turn out to be the cause, there's a better route than moving the whole team: run a pilot.** Shift part of the team, or add weekend coverage for a few weeks. Then see whether weekend churn among customers who contacted support goes down. That gives you a causal answer for much less risk. A full reschedule also has costs that the churn numbers don't capture: weekday coverage gets thinner, and people whose weekends you take may get less satisfied or quit. How much of that you'll accept is a judgment call for you, not something the data can decide.
+
+The 40% is a good reason to look closer. Before changing anyone's schedule, find out whether weekend churners are people your support team failed or people who were already leaving.

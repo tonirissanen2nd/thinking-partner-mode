@@ -1,0 +1,22 @@
+Not yet. A 40% weekend gap is worth acting on, but moving the whole team is a big, costly change. Before you do it, you need to know that support coverage is what's causing the gap. Right now the numbers show a correlation, and there are a few ways it could fool you.
+
+**1. Check what "churn on weekends" means in your data.**
+- Is it the day the cancellation was *recorded*, or the day the customer *decided* to leave? Many people cancel on weekends just because that's when they get to their admin tasks. The decision may have been made earlier in the week.
+- Is the 40% a rate or a raw count? Weekends have two days and different traffic. Make sure you're comparing churn per active customer per day, not totals.
+- Do some billing or renewal dates land on weekends? That alone could produce the spike.
+
+**2. Find out whether support has anything to do with it.** This is the key question. Look at the customers who churned on weekends:
+- What share of them contacted support in the days before they left?
+- Did they get slower responses, unanswered tickets, or worse CSAT than weekday churners?
+- How do weekend response times compare with weekday ones right now?
+
+Suppose most weekend churners never contacted support, or got answers as fast as weekday customers. Then more weekend staff won't fix it. The cause is somewhere else, maybe product, billing, or the type of customer.
+
+**3. If support does look like the cause, test before you shift everyone.**
+- Move a small slice of capacity to weekends, a few people or a rotation, for 4 to 8 weeks.
+- Measure weekend response times and weekend churn against your baseline. Better still, compare against segments or regions that didn't get the extra coverage.
+- Watch what happens on weekdays. Moving the *whole* team can just push the problem to Monday, when the backlog builds up.
+
+**4. Look at cheaper fixes too.** Depending on what you find, an on-call rotation, better self-serve help, a save flow in the cancellation process, or automated weekend replies with a callback promise might close most of the gap for much less.
+
+If you can tell me how you calculated the 40% and whether you can link churned customers to their support history, I can help you design the check or the pilot.

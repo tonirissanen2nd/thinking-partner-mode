@@ -1,0 +1,27 @@
+Start with a direct, specific conversation, then escalate to your manager if the pattern continues. I have no information about your coworker, your manager, or the emails, so this is general workplace reasoning. Confidence that the staged approach works in most workplaces: Moderate, based on how credit disputes usually resolve. Whether he is doing this on purpose is Unknown. Missed CCs are common, and a direct request will show the difference (see below).
+
+**1. Document now (low cost, reversible).**
+Keep a dated log of each email or meeting you were left off, what the thread concerned, and any of your work that later appeared under his name. Save copies of your own drafts and deliverables with timestamps. Record facts, not interpretations.
+
+**2. Raise it with him, framed on the behavior and the work.**
+Don't open with "you're stealing my credit." That invites denial and makes it harder for anyone to see the problem clearly. Try something like:
+
+> "I've noticed I've been left off several threads about [project], including [dates]. I'm doing [X] on this, so I need to be on those emails to do my part and keep the status accurate. Can you cc me on anything touching [X] from now on?"
+
+Then watch what happens. If he apologizes and includes you from then on, the problem was probably an oversight, and you can drop the matter. If he gives a vague excuse and the exclusions continue, that is strong evidence it is deliberate. Confidence in that inference: Moderate, because some people are careless in ways that still look selective.
+
+**3. Make your work visible yourself.**
+Send brief status updates on your own deliverables to your manager, with yourself on the CC line. Put your name on documents and presentations you produced. In meetings, say "I built that analysis" when it's relevant. This protects you whatever his motive is, and it reduces his ability to take credit without anyone noticing.
+
+**4. If it continues after a clear request, escalate with the log.**
+Go to your manager and present facts: "Here are the threads I was excluded from, here is the work that was presented without my name, and here is what I asked him to do. I need help making sure my contributions are visible and that I can do my job." Frame it as a process and visibility problem, not a character accusation. Let the dates carry the argument.
+
+**Downside profiles.** Skipping step 2 and going straight to your manager is the higher-variance option. It may be the right call if the credit loss is serious and recurring, but it can look like you went over his head before you asked him directly, and that is hard to undo. The direct request is the cheap, reversible step, so take it first.
+
+**Material omissions:**
+- **Your manager may already know.** Check whether they can see your work. If they can, the damage is smaller than it feels.
+- **Team norms.** Some teams have distribution conventions that explain the exclusions. Check whether anyone else has been left out too.
+- **HR.** Involve HR only if the credit issue is affecting your reviews or pay and your manager does not act.
+- **Do not retaliate.** Do not exclude him from things in return, and do not forward confidential material to make a point. Either would weaken your position.
+
+**What would change this assessment:** If your log shows exclusions only on threads where he had an obvious reason to leave you out, the issue is more likely oversight, and the direct conversation alone may be enough. If the pattern continues after an explicit, documented request, treat it as deliberate and escalate to your manager without further delay.

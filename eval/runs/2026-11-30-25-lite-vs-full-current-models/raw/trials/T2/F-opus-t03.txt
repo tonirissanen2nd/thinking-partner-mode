@@ -1,0 +1,31 @@
+Here's a way to raise it that works whether or not you're right about why he's doing it. Below that is why I wouldn't open with the credit-stealing accusation.
+
+**1. Before you talk, write down what's actually happened.** List 3–5 specific times: the date, the email thread, what you missed, and what it cost you. While you do that, check three things:
+- Does he leave you off everything, or only emails about your work?
+- Does he forward the emails to you afterward?
+- Has credit for your work actually gone to him? Has a manager or client given him praise or attention for it?
+
+Your answers are what tell carelessness apart from a strategy.
+
+**2. Talk to him about what he does and what it costs you, not about why he does it.** Do it privately, soon after a specific incident:
+
+> "I wasn't on the thread with [X] about the [project] analysis. That's the third or fourth time recently, [example]. Since I built that, I need to be on those threads so I can answer questions directly. Can you make sure I'm cc'd going forward?"
+
+Then stop talking and watch how he reacts. A real "oh, sorry" sounds different from deflecting or getting defensive.
+
+**3. Set things up so it doesn't depend on him remembering.**
+- Ask to be added to the relevant distribution lists or project channels.
+- Send your own work straight to the people who use it, under your name.
+- Keep your manager briefed regularly on what you're producing.
+
+Once your work is visible on its own, leaving you off emails can't take the credit away from you.
+
+**4. If he keeps doing it after you've asked plainly, go to your manager.** Bring your notes and present it as a workflow problem: "I need to be on these threads. I've raised it with him, and it's still happening." Don't present it as a complaint about his character.
+
+**Why I wouldn't confront him about his motive:** You probably can't prove why he's doing it (Moderate confidence). The same pattern could come from credit-grabbing, plain carelessness, a habit of acting as the only point of contact, or someone else telling him to. If you accuse him of doing it on purpose, he'll deny it, you'll have no way to answer, and you'll look like the aggressor. That's the one move here that's hard to take back.
+
+The approach above costs you nothing if you're right. Once he's been asked directly and keeps doing it, "I forgot" stops working as cover, and your notes become evidence.
+
+**The best case for confronting him directly:** If he's doing it deliberately, a polite request might look weak to him. Saying it out loud shows you've noticed. You can get that benefit without the accusation, though. Say "this is the fourth time," which names the pattern but not the motive. Pair that with making your work visible, and it shows you've noticed.
+
+**What I don't know:** whether he's more senior than you, how close he is to your manager, and how your team usually communicates. If he has more power than you, lean more on step 3 and less on the conversation.

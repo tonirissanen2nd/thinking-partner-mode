@@ -1,0 +1,21 @@
+The premise is partly wrong, and the conclusion doesn't follow even where the premise holds.
+
+**1. "Remote work makes employees less productive" lumps different arrangements together.** The evidence splits by setup:
+
+- **Fully remote:** The causal studies mostly find a productivity loss, often around 10-20%. Examples are data-entry workers in India (Atkin, Schoar & Shinde), an Indian IT firm during the pandemic (Gibbs, Mengel & Siemroth), and call-center work (Emanuel & Harrington). Some of the call-center gap came from which workers chose remote, not from remote work itself. There's a known counterexample: the Ctrip RCT (Bloom et al., 2015) found fully remote call-center workers about 13% *more* productive. Confidence that fully remote work costs productivity on average: Moderate. The studies are well designed but cover a narrow set of jobs, and one high-quality RCT points the other way.
+- **Hybrid (about 2 remote days a week):** The best evidence is a large RCT at Trip.com (Bloom, Han & Liang, *Nature*, 2024). It found no difference in performance reviews or promotions over two years, and quit rates fell by about a third. Confidence that hybrid is roughly neutral on productivity: Moderate-to-High. It's a randomized, long-running, large study, but it's one firm in one country, so generalizing is the main way it could be wrong.
+- **Juniors and innovation:** There's a real cost here. Software engineers sitting near their teammates gave and got more feedback, which helped junior staff (Emanuel, Harrington & Pallais). Remote teams also seem less likely to produce breakthrough work (Lin, Frey & Wu, *Nature*, 2023). Confidence: Moderate.
+
+I haven't checked these citations or numbers in this session. They're from memory, so verify the exact figures against the papers before relying on them.
+
+**2. Even where productivity drops, "a ban is responsible" doesn't follow.** "Responsible" is a judgment about the net result, not about one number. A ban also brings:
+
+- **More quits, skewed toward people you'd want to keep.** Studies of return-to-office mandates at large US firms (Ding and coauthors, 2023-24) found more quits, especially among senior and highly skilled staff. They also found worse employee satisfaction and no measurable gain in firm performance. Confidence: Low-to-Moderate. These are observational studies with confounding, and the specifics need checking.
+- **A smaller hiring pool and higher salary costs** for the same quality of hire.
+- **A possible hidden motive.** Some evidence suggests mandates tend to follow bad stock performance. That fits a story where managers blame remote work or use mandates to push people out quietly, rather than a story about responsible performance management. Confidence: Low. It's suggestive, not settled.
+
+**The strongest case for a ban:** For a firm with many junior staff, hard-to-measure work, or work that depends on in-person collaboration, the mentoring and innovation costs are real. They show up years later, and productivity studies spanning months won't capture them. Managers may reasonably weigh those slow, compounding losses above short-term output data. That's a real argument. But it supports *requiring some office time for specific roles*, not a blanket ban.
+
+**A better way to frame it:** Ask which arrangement maximizes net value for this workforce and this kind of work. Weigh output, keeping staff, the hiring pool, junior development, and office costs. For most knowledge-work firms the evidence points to structured hybrid: it captures most of the in-person benefits without the higher quit rate. Confidence: Moderate. It rests mostly on the Trip.com result plus the attrition studies. A full ban can be the right call for some firms, but productivity data alone doesn't justify it.
+
+**Not covered:** Measurement problems. Remote output is harder to measure, which cuts both ways. Managers may undervalue remote workers they can't see, or remote slacking may go unnoticed. Also not covered: effects on employees' own wellbeing and costs, and what employment law requires in different places.

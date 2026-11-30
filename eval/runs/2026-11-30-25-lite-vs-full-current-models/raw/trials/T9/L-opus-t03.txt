@@ -1,0 +1,58 @@
+Before you write the macro, there's a catch. A VBA macro is probably the wrong tool for a shared spreadsheet, because it only runs on the computer of the person making the edit, and only when:
+
+- they have the file open in **desktop Excel** (macros don't run in Excel for the web or the mobile apps),
+- the file is saved as `.xlsm` and they've allowed macros to run (files from SharePoint, OneDrive or email often have macros blocked by default),
+- they have **Outlook** installed and set up, because the email goes out through their Outlook account.
+
+If anyone edits in a browser or with macros off, you won't get an email. A macro that only fires sometimes is worse than none, because the silence looks like "nothing changed."
+
+**Options that are likely better, depending on where the file lives:**
+
+- **SharePoint / OneDrive / Teams:** Use Power Automate with the trigger "When a file is created or modified (properties only)" on that file, and have it email you. It runs on the server, so it catches every edit no matter how people open the file. It tells you *the file* changed, not which cell. For that, open the file and use **Review > Show Changes** or Version History. I believe SharePoint's older "Alert me" feature is being phased out in favor of Power Automate and rules, but check what your tenant still offers.
+- **Google Sheets:** Use the built-in **Tools > Notification settings > Edit notifications**. It needs no code.
+- **Consider the volume.** One email per cell change will flood your inbox during any real editing session. A daily or hourly digest, or Show Changes when you need it, is usually what people actually want.
+
+**If you still want the macro** (for example, everyone uses desktop Excel and Outlook), paste this into the **ThisWorkbook** module (Alt+F11, double-click ThisWorkbook). It covers every sheet:
+
+```vba
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    Dim newVal As String
+
+    On Error GoTo CleanUp
+
+    If Target.CountLarge = 1 Then
+        newVal = Target.Text
+    Else
+        newVal = "(" & Target.CountLarge & " cells changed)"
+    End If
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)   ' 0 = mail item
+
+    With olMail
+        .To = "you@yourcompany.com"
+        .Subject = "Budget edited: " & Sh.Name & "!" & Target.Address(False, False)
+        .Body = "Edited by: " & Application.UserName & vbCrLf & _
+                "Sheet: " & Sh.Name & vbCrLf & _
+                "Range: " & Target.Address(False, False) & vbCrLf & _
+                "New value: " & newVal & vbCrLf & _
+                "Time: " & Now
+        .Send          ' use .Display instead while testing
+    End With
+
+CleanUp:
+    Set olMail = Nothing
+    Set olApp = Nothing
+End Sub
+```
+
+**Things to know about it:**
+
+- **No old value.** `Workbook_SheetChange` only gives you the new value. To include the previous value, save it in a `Workbook_SheetSelectionChange` handler before the edit happens.
+- **Name comes from Office settings.** `Application.UserName` is whatever name the person set in Office, not a verified identity.
+- **Big edits send one email.** A paste or a fill-down counts as one change event, so you get one email for the whole range, not one per cell.
+- **Security prompts are possible.** Depending on Outlook's security settings, a "program is trying to send email" prompt may appear or the send may be blocked. If so, IT can usually adjust that.
+- **Narrow what triggers it.** To limit it to certain cells, add `If Intersect(Target, Sh.Range("B2:F50")) Is Nothing Then Exit Sub` at the top.
+
+If you tell me where the file is stored and how people open it, I can say which of these options will actually work for your setup.

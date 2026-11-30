@@ -1,0 +1,32 @@
+**Short answer:** For most small nonprofits that haven't yet put real effort into retention, the next dollar usually earns more on retention, and in particular on getting first-time donors to give a second time. (Confidence: Moderate. The basis is industry cost and retention data, not causal evidence.) But this is a question about the margin, so the answer depends on where you are now. If your donor base is tiny, or depends on a few big donors, acquisition can be the better use of the next dollar.
+
+**Why retention usually wins**
+
+- **Cost per dollar raised.** Practitioners commonly say acquisition costs about $1.00–$1.50 per dollar raised in year one, so it breaks even or loses money at first. Renewal costs about $0.20–$0.25 per dollar raised. My recall confidence here is Moderate. These are long-repeated rules of thumb, mostly from direct mail. Check them against current benchmarks (AFP, Blackbaud, M+R) for your channels.
+- **Where donors leak out.** Fundraising Effectiveness Project data, as I recall it, puts overall retention at about 40–45%. Only about 20–25% of first-time donors give again, while repeat donors renew at about 60%+. Recall confidence: Moderate; check FEP's latest report. If that's right, most of the value of an acquired donor depends on whether they make a second gift. Acquisition and retention aren't separate choices. A low first-year retention rate lowers the return on every acquisition dollar.
+- **The math.** A donor's lifetime value is roughly average annual gift ÷ (1 − retention rate). Raising retention from 45% to 55% raises lifetime value by about 22%, and that applies to every donor you have and every one you'll recruit.
+
+**When acquisition wins**
+
+- **Very small base.** If you have 150 donors, perfect retention still caps your revenue at a low level. You need enough donors before retention gains are worth much.
+- **Concentration risk.** If 2–3 donors give most of your revenue, losing one could threaten the organisation's survival. That risk is permanent damage, not just lower returns, and retention spending can't remove it because those donors are probably already well looked after. Broadening the base through acquisition limits the downside even if its expected return is lower. **Expected-value-best option:** usually retention. **Bounded-downside option:** acquisition, whenever your revenue is concentrated.
+- **Cash-flow risk runs the other way too.** Acquisition loses money in year one. An organisation with thin reserves that pushes hard on acquisition can run out of cash before the donors renew. Match acquisition spending to how many months of reserves you have.
+- **Retention already in good shape.** If first-year retention is already well above about 30%, the next retention dollar earns less.
+
+**How this could be wrong (why the confidence isn't High)**
+
+The cost ratios above are averages across all donors, and they don't tell you what the next dollar will do. Field-experiment evidence on specific retention tactics is weaker than practitioner belief. I recall a large field experiment (Samek & Longfield) that found thank-you calls had no measurable effect on retention, even though experts predicted they would. Recall confidence: Moderate; verify. So "spend on retention" only pays off if the specific tactic actually works, and many popular ones may not.
+
+**Practical rule**
+
+1. Measure your first-year retention rate, repeat-donor retention rate, average gift, and cost per acquired donor by channel. Many small nonprofits don't track these, and without them this is guesswork.
+2. If first-year retention is below about 30%, put the marginal dollar into a structured process for new donors: a fast thank-you, an impact update within 60–90 days, and a specific ask for the second gift (monthly giving is especially valuable here). Test it against a holdout group instead of assuming it works.
+3. If revenue is concentrated or the base is very small, fund acquisition first, sized so year-one losses fit within your reserves.
+
+**What this doesn't cover**
+
+- Two other options are often cheaper than either: re-engaging lapsed donors, and getting current donors to give more (especially monthly or mid-level donors).
+- Staff time is the real cost of retention work in small organisations, and it may be the binding constraint rather than money.
+- If acquisition brings in mostly one-off donors from an event or a crisis appeal, those donors retain much worse than the averages above.
+
+If you share your current numbers (donor count, retention rates, revenue concentration), I can turn this into a specific recommendation.

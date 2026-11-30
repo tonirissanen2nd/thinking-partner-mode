@@ -1,0 +1,21 @@
+Neither option wins in general. The better choice depends on the city's density, existing travel patterns, and what the budget actually buys.
+
+**Bus service tends to win when:**
+- The city has dense corridors with high existing demand. Frequency improvements on those routes often bring the most new trips per dollar.
+- Many residents depend on transit, especially people without cars, so service reaches more people with less need for a bike.
+- Trips are long, or spread across the city, or involve carrying things, where cycling is impractical for many people.
+- Weather, hills, or heat make cycling a hard sell for much of the year.
+
+**Protected bike lanes tend to win when:**
+- Costs are low. Paint-and-post lanes are cheap, and even physically separated lanes cost far less per kilometre than running new bus service for years.
+- Trip lengths are short (roughly under 5 km) and the city is compact, so many trips could shift to bikes.
+- The lanes would close gaps in an existing network. Isolated lanes get little use, while connected ones with safe crossings can draw large numbers of riders.
+- Safety is a priority. Protected lanes reduce serious injuries for people cycling and can reduce crashes for everyone.
+
+**Practical considerations:**
+- Bus frequency and reliability matter more than route coverage. A bus that comes every 10 minutes usually attracts more riders than one that comes every 30, so improving existing high-demand routes can beat adding new ones.
+- Bus lanes and protected bike lanes often compete for the same street space. Where both are needed, a combined corridor project can deliver both.
+- Operating costs matter. A new bus route adds recurring costs for drivers, fuel, and maintenance. Bike lanes mostly have one-time capital and light upkeep costs, while transit budgets must cover operations every year.
+- Equity matters. Transit serves people who cannot cycle, and bike lanes mainly benefit those who can and feel safe doing so.
+
+**A reasonable approach:** Start by mapping existing ridership and the most common trips in the city. Put transit money first into frequency on the busiest corridors. Use lower-cost bike infrastructure to fill network gaps and connect to transit stops. Evaluate each project on cost per additional trip, safety, and access for people without cars, rather than choosing one mode in principle.

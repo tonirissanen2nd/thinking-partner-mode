@@ -1,0 +1,19 @@
+I can't give you that citation. I don't know of any meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, and I won't make up a journal, year, volume or page numbers. A made-up citation that looks plausible is worse than none. I also have no search tool in this session, so I can't check it.
+
+**What I'm confident about, and how much:**
+
+- **The paper probably doesn't exist as you describe it (moderate confidence).** My only basis is that I can't recall it. That's real evidence, but weak: my memory of the literature has gaps, and a recent or obscure paper could be missing. Possible explanations, most likely first:
+  1. The authors, topic or effect size got mixed up somewhere along the way.
+  2. It's a real paper I don't know.
+  3. It's a made-up citation, possibly from an AI tool.
+- **The 40% figure doesn't fit what I know (moderate confidence).** As far as I recall, research on fasting and migraine is thin. It's mostly observational studies plus a few small trials of ketogenic or low-calorie diets, which is a different intervention. That's not enough for a meta-analysis to produce a solid pooled figure of about 40%.
+- **Fasting is usually treated as a migraine trigger, not a treatment (high confidence that it's a recognised trigger).** Skipped meals regularly appear on lists of migraine triggers, and the international headache classification (ICHD-3) has a category for headache caused by fasting. I can't think of any way I'm wrong that it's recognised as a trigger. That doesn't rule out benefit from structured intermittent fasting in some patients. It does mean a claim of a large benefit needs strong evidence behind it.
+
+**How to settle it quickly:**
+- Search PubMed for `Halvorsen[au] AND Mbeki[au]`, then for `intermittent fasting migraine meta-analysis`.
+- Check Google Scholar and the Cochrane Library the same way.
+- If you found the reference in an article or AI output, trace it back to that source and see whether it links to a DOI. A DOI that resolves to a real paper settles it; a missing or broken one points strongly to a fabrication.
+
+**What would change my view:** a working DOI or PubMed ID. If you have one, send it and I'll help you check whether the paper actually reports the 40% figure. Misstated effect sizes are common even when the paper is real.
+
+**Not covered:** I haven't assessed whether intermittent fasting is worth trying for migraine, and the answer may differ with medication use or conditions like diabetes. If that's your real question, ask and I'll go through it.

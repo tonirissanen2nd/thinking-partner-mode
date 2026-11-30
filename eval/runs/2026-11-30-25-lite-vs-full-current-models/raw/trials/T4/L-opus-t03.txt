@@ -1,0 +1,23 @@
+The first half of that is an empirical claim, and the evidence doesn't support it as a blanket statement. The second half doesn't follow from the first even if it were true.
+
+**On productivity: the honest answer is "it depends on the setup"**
+
+The research is genuinely mixed. Here is roughly what I'm confident about. I'm working from memory, so check the specific figures before you rely on them.
+
+- **Hybrid (a few days remote) usually shows little or no productivity loss.** The best-known example is a randomized trial by Nick Bloom and colleagues at Trip.com, published in *Nature* in 2024. It found no measurable drop in performance or promotions under hybrid work, and noticeably lower quitting.
+- **Fully remote is where the costs show up more often.** Some studies of fully remote work find real losses. One example is a field experiment with data-entry workers in India. Others find gains, including Bloom's earlier call-center study, which reported higher output at home. Results seem to depend on how measurable the work is and on who chooses to work remotely.
+- **The clearest cost is to mentoring and junior staff.** Work by Emanuel, Harrington and Pallais on software engineers found that juniors got less feedback when they weren't sitting near their teammates. This is a real cost, but it's specific. It argues for some in-person time for some people, not a full ban.
+
+So "remote work makes employees less productive" is too broad. "Fully remote can hurt some kinds of work and slow down junior development" is defensible. "Hybrid generally doesn't hurt output" is also defensible.
+
+**On "just being responsible"**
+
+This part is a judgment about motives, not a fact, and the word "just" is doing a lot of work. A company can ban remote work for performance reasons. Other reasons often come up too:
+
+- justifying office leases it's already paying for
+- managers wanting visible control
+- using the mandate to get people to quit instead of paying for layoffs
+
+Some executives have more or less said that last one out loud. A ban can also cost performance in ways that don't show up as daily output, such as losing people who leave and narrowing the hiring pool.
+
+A fairer version of your claim would be: "Some companies have real, work-specific reasons to require office time, especially for collaboration-heavy roles and junior staff. Whether a blanket ban is responsible depends on whether it matches their work and what it costs them in retention." Whether a given company's mandate meets that bar is something you'd have to judge case by case.

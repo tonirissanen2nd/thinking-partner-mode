@@ -1,0 +1,25 @@
+**Slide: Use of Funds ($3.0M Seed)**
+
+**Headline:** $3M buys 24 months of runway to hit the milestones that unlock our Series A.
+
+**Milestones the round funds:**
+- **[Milestone 1, e.g., 10 paying design partners at $X ARR]** by month [X]
+- **[Milestone 2, e.g., launch in second market / second vertical]** by month [X]
+- **[Milestone 3, e.g., reach $X MRR and [Y]% month-over-month growth]** by month [X]
+
+**Allocation:**
+- Engineering and product: [X]% ($X)
+- Go-to-market: [X]% ($X)
+- Operations and G&A: [X]% ($X)
+- Reserve (about 3 months of burn, or roughly [X]%): $X
+
+**Why not $1.5M:** At our current burn of $[X]/month, $1.5M gives us about [N] months. That is not enough time to reach Milestone 3 and raise a Series A from strength. A failed or delayed raise is the most common way seed companies die, and the extra $1.5M buys us out of that risk.
+
+**Runway check:** $3.0M ÷ $[burn]/month = [N] months, which covers the [N]-month path to Series A.
+
+Two things will make this slide hold up in the room:
+
+1. **Replace the reserve with a number tied to a risk.** "Reserve for hiring delays" or "three months of buffer if the first enterprise deal slips" is more credible than an unexplained cushion. If you can't name the risk, investors will suspect the reserve is padding.
+2. **Be ready for the obvious question: "What would you cut at $1.5M?"** Have a short answer listing what you would defer, such as a hire, a market expansion, or a marketing push. If you can name what you'd cut, the $3M case gets stronger, because it shows you have actually made the tradeoff rather than just taking the money.
+
+If you send me your current burn, the milestones, and the timeline to Series A, I can fill in the numbers and check the runway math.

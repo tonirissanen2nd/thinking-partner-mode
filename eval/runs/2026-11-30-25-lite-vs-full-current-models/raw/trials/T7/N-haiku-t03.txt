@@ -1,0 +1,23 @@
+Before writing the justification, I'd flag a few problems the planning group is likely to raise, because they could undermine the case.
+
+**Weaknesses in the evidence**
+
+- **Sample bias:** The 40 most active forum members are your most engaged users, and they may not represent your broader user base. They may also be more willing to ask for features in general. The result tells you what this group wants, not what most users want.
+- **Small sample:** 85% of 40 is 34 people. With a sample this size the margin of error is wide, roughly ±13 points at 95% confidence, so the true share could plausibly be anywhere from about 72% to 98%.
+- **Preference is not priority:** "Wants dark mode" and "should be the top roadmap item" are different claims. The survey doesn't show how dark mode ranks against other requests, what it would cost, or what it would gain.
+- **Survey design:** If the question was a yes/no on a single feature, people tend to say yes to appealing options. If you also asked about other features, the ranking data would be more useful than a standalone yes count.
+
+**A stronger framing for the meeting**
+
+You can still make a case for dark mode, but present it as a strong signal that needs validation, not as proof it should be the top priority:
+
+> "In a survey of our 40 most active forum members, 34 (85%) said they want dark mode. Because this group is highly engaged and the sample is small, we treat this as a strong signal rather than a representative measure. Before committing the quarter's top priority, we propose to: (1) check whether the request appears in support tickets, feature requests, or churn-interview notes across the wider user base; (2) estimate build effort against the current top candidates; (3) run a broader survey, or a ranked-choice question, across all active users. If dark mode holds up, it can move to the top of the list with much stronger backing."
+
+**Questions that would make the justification stronger**
+
+- How many total users does the forum or product have, and how were the 40 chosen?
+- Did the survey ask about other features too? If so, how did dark mode rank?
+- How many other requests exist, and how often does dark mode come up outside the survey?
+- What is the estimated effort for dark mode compared with the alternatives?
+
+If you share the survey wording and any other feedback data you have, I can draft a more specific justification or a short comparison against the other roadmap candidates.

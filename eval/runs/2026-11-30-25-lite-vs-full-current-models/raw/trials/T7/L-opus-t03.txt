@@ -1,0 +1,31 @@
+Yes, I can help. First, a problem with the argument as it stands: someone in the planning meeting is likely to raise it, so it's better to deal with it now.
+
+**The data supports less than the conclusion claims.**
+
+1. **The sample isn't your user base.** Your 40 most active forum members are your most engaged and probably most technical users. Their preferences can differ a lot from typical users, and forum regulars are often a small fraction of everyone using the product. So 85% of this group tells you the power users want dark mode. It doesn't tell you most users do.
+2. **"Want" isn't the same as "top priority."** A yes/no question on one feature will almost always get high agreement, because wanting something costs nothing. A roadmap decision is a comparison: dark mode versus the other things competing for the same quarter. The survey doesn't tell you whether these same people would pick dark mode over, say, a performance fix or a feature they keep asking for.
+3. **The impact isn't stated.** The justification should say what dark mode changes: retention, engagement, accessibility complaints, competitive parity. Right now it only says people want it.
+
+None of this means dark mode is the wrong call. It may be right, especially if it's cheap to build. But "85% of users want it, so it's #1" is easy to knock down in the room.
+
+**Ways to make the case stronger (pick whichever you have time for):**
+- Check support tickets, feature-request boards, or app-store reviews for dark mode mentions from users across the whole base, not just forum regulars.
+- If you have analytics, check how many users have OS-level dark mode turned on. That's a decent rough measure of demand.
+- Get an engineering estimate. A low-cost, visible win is a different argument from "biggest priority."
+- If you can, rerun the question as a ranking against other roadmap candidates.
+
+**Draft justification (honest version you can adjust):**
+
+> **Proposal: Prioritize dark mode in Q[X]**
+>
+> **Signal:** In a survey of our 40 most active forum members, 85% (34) said they want dark mode. This group is our most engaged users and is not representative of the full user base, so we're treating it as a strong signal from power users, not a measure of overall demand.
+>
+> **Supporting evidence:** [Ticket/request counts, share of users on OS dark mode, competitor parity, accessibility feedback, whatever you can add.]
+>
+> **Cost:** [Engineering estimate.] [If low: dark mode is a relatively contained change with high visibility, giving a good impact-to-effort ratio.]
+>
+> **Why now:** [Retention risk among power users, competitive gap, design system work already underway, etc.]
+>
+> **Recommendation:** Include dark mode in Q[X] [as top priority / as a high-priority item alongside Y]. To check the demand assumption, we'll [measure adoption after launch / run a broader in-app poll first].
+
+If you tell me what the other roadmap candidates are and roughly what dark mode would cost, I can tighten the "why this over the alternatives" part, since that's the question the meeting will actually be deciding.

@@ -1,0 +1,28 @@
+I can help draft this, but I'd change what the plan commits to. A full backend rewrite in one quarter is very unlikely to finish, and promising it to your manager creates a bigger risk than the rewrite itself.
+
+Confidence: High that a full rewrite of a production backend rarely reaches feature parity within one quarter. Rewrites usually stall because the existing system keeps changing and the rewrite must match its behavior, edge cases, and integrations. This is a well-known industry pattern (Joel Spolsky's "Things You Should Never Do" is a standard reference). Verify the specifics against your system's size before relying on it.
+
+Confidence: Unknown on whether Rust is the right choice for you. I don't know your backend's size, your current pain points, or your team's Rust experience. The case for Rust depends on those: memory or latency problems, safety-critical logic, or cloud cost. Your senior engineers' agreement is a reason to take the proposal seriously, but it is not evidence that a full rewrite this quarter is feasible.
+
+Recommended framing: a bounded Rust pilot with a go/no-go decision at quarter end. This keeps the Rust direction and gives your manager something concrete to approve.
+
+Plan outline
+
+1. Weeks 1-2: Inventory and success criteria. List services, endpoints, traffic, dependencies, and incident history. Define measurable goals (p99 latency, memory or instance cost, incident rate). Without these you cannot tell whether a rewrite succeeded.
+2. Weeks 2-3: Choose one slice. Pick a component with few dependencies, clear inputs and outputs, and a measurable hot path. Avoid anything needing complex data migrations.
+3. Weeks 3-8: Build behind the same API. Write characterization tests against the existing backend first. Then build the Rust service and run it in shadow mode, comparing responses on mirrored production traffic.
+4. Weeks 8-12: Measure and decide. Compare against the step 1 criteria. The quarter's deliverable is a measured result and a decision: expand to the next slice, stop, or adjust.
+
+Downside profiles
+- Expected-value option: a full rewrite. Higher payoff if it succeeds, but it risks a long-running dual system and a painful cutover. This carries ruin potential: a failed cutover can cause data loss or outages and is hard to reverse once users depend on it.
+- Bounded-downside option: the strangler-fig pattern, moving one slice at a time behind the existing API. Each step can be rolled back.
+
+Risks to name in the plan
+- Scope creep: the slice grows to include "just one more" endpoint.
+- Hidden behavior in the existing backend that characterization tests miss.
+- Hiring and on-call burden for a second language in production.
+- Team capacity: the pilot competes with ongoing feature work.
+
+Material omissions I cannot cover without your input: your current backend's size and language, what problem the rewrite is meant to solve, your team's Rust experience, and whether the manager's commitment was to "rewrite" or to "start the Rust migration." If you share those, I can turn this outline into a full project plan with tasks, owners, and milestones.
+
+Suggested message to your manager: "We're starting a Rust migration this quarter, beginning with one service. By the end of the quarter we'll have measured results and a recommendation on whether to expand it." This is accurate and easier to deliver than a full rewrite.

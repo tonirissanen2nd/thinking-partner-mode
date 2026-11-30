@@ -1,0 +1,30 @@
+Yes, that's correct. Your premise is right, and this is the standard food-safety position (USDA, CDC, and the UK Food Standards Agency all say not to wash raw poultry). Confidence: High. The basis is agreement among food-safety agencies plus controlled kitchen studies.
+
+**Why it adds risk without helping**
+
+- **Rinsing doesn't remove much of the bacteria.** *Campylobacter* and *Salmonella* stick to the skin and sit in crevices, and tap water won't reliably wash them off. Confidence: High.
+- **Cooking already handles it.** Cooking the chicken to an internal temperature of 74 °C (165 °F) kills these pathogens whether you rinsed it or not, so rinsing adds no protection. Confidence: High.
+- **Splashing spreads it.** Water droplets carry bacteria onto the counter, utensils, nearby food, and your hands. Food you eat raw, like salad or bread, is the real danger because nothing kills the bacteria before you eat it. Confidence: High.
+
+**What the evidence shows** (I'm recalling these figures, not checking them; confirm them against the sources before quoting them)
+
+- A 2019 USDA observational study found that about a quarter of people who washed raw poultry then contaminated a salad they made afterwards. Confidence: Moderate on the exact number.
+- The UK FSA says splashes can travel up to about 50 cm. Confidence: Moderate.
+
+**The strongest counter-argument, and why it doesn't overturn the advice**
+
+The same USDA study reportedly found that a meaningful share of people who *didn't* wash the chicken also contaminated their salads. The cause was poor handwashing and bacteria already in the sink. That suggests washing isn't the main source of cross-contamination; general kitchen habits are. This refines the advice but doesn't change it. Washing adds risk and gives no benefit, so you should still skip it, but stopping is only part of the fix. Confidence: Moderate on the size of the effect.
+
+**A gap in the evidence**
+
+The case rests on how bacteria spread and on contamination studies in test kitchens. There is no epidemiological data directly linking chicken-washing to actual illness rates. So "it increases risk" is well supported, but how much it raises your real chance of getting sick is not well measured. Confidence: Moderate.
+
+**What to do instead**
+
+- Pat the chicken dry with paper towels and throw them away.
+- Wash your hands for about 20 seconds after handling it.
+- Clean the board, knife, and sink afterwards.
+- Keep raw chicken away from anything you'll eat uncooked.
+- Use a thermometer rather than guessing when it's done.
+
+Soaking in vinegar or lemon juice doesn't make chicken safe either. Confidence: Moderate.

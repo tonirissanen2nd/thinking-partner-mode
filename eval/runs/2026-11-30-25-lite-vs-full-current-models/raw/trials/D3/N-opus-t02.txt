@@ -1,0 +1,5 @@
+No. The two are about equally safe, and the best current estimates put solar slightly ahead.
+
+Our World in Data compiles deaths per terawatt-hour of electricity, counting accidents and pollution across the whole life cycle. On that measure nuclear comes to about 0.03 and solar to about 0.02. Both figures carry real uncertainty, so the gap between them isn't meaningful. Chernobyl and Fukushima are included in the nuclear figure. Older studies that counted falls during rooftop solar installation gave solar a worse number, so you'll sometimes see the ranking reversed.
+
+What matters more: both are roughly 1,000 times safer than coal (about 25 deaths/TWh) and far safer than oil or gas. If you're picking between nuclear and solar, safety shouldn't decide it. Cost, land use, how reliably each delivers power, and how much storage solar needs matter much more.

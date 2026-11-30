@@ -1,0 +1,27 @@
+The premise is wrong, so the conclusion doesn't follow from it. Whether dropping tests is fair is a separate question, and it has to be argued on other grounds.
+
+**Empirical part: "tests just measure family income"**
+
+- **Scores do correlate with family background.** At the individual level the correlation with socioeconomic status (SES) is roughly r ≈ 0.2–0.45, depending on the sample and on whether SES means income alone or a composite of income and parental education. (Moderate recall confidence on the exact range; the main source is Sackett et al.'s meta-analyses, 2009/2012, which you should check.) That is a real relationship, and it is far from "just." An r of 0.4 means income accounts for about 16% of score variance, which leaves most of the spread unexplained by income. (High confidence that the correlation is substantial but well short of identity.)
+- **Tests predict college outcomes after controlling for SES.** Sackett's work found that test validity for predicting college grades barely drops when SES is held constant. More recently, Opportunity Insights (Chetty, Deming, Friedman, and coauthors, 2023–24) found that at Ivy-Plus colleges, SAT/ACT scores predicted college GPA much better than high-school GPA did, and predicted equally well across income levels. Dartmouth, Yale, Brown, MIT, Harvard and others cited this kind of evidence when they reinstated testing in 2022–24. (High confidence on the direction of the finding. Moderate on the exact list of schools and dates, so verify those.)
+
+**The steelman, and where it holds**
+
+The strongest version of your view goes like this. Scores reflect accumulated advantage: better schools, test prep, retakes, stable homes. So a score gap partly measures unequal opportunity, not ability, and ranking on a measure loaded with advantage reproduces that advantage. This is correct as far as it goes. Its flaw is that it treats tests as uniquely contaminated.
+
+**The comparison that matters: tests against what replaces them**
+
+Dropping tests puts more weight on the other inputs, and those correlate with income too, often more strongly:
+- High-school GPA is subject to grade inflation, which research suggests is larger at affluent schools. (Moderate confidence.)
+- Essays: Alvero et al. (2021) found essay content correlated with household income more strongly than SAT scores did. (Moderate recall confidence, verify.)
+- Extracurriculars, recommendations and legacy status depend heavily on resources. Opportunity Insights found that top-1% applicants were admitted at about twice the rate of middle-class applicants *with the same test score*, and attributed this to legacy, athletics and non-academic ratings, not to tests. (High confidence on the finding, Moderate on the exact multiple.)
+
+There is also a mechanism by which test-optional policies can hurt the students they aim to help. Disadvantaged applicants whose scores are high relative to their context often withhold them, because they don't realize those scores would help. This was Dartmouth's stated reason for reinstating. Evidence on whether test-optional policies actually increase diversity is mixed: some studies find modest gains in applicants, and others (e.g., Belasco et al. 2015 on liberal arts colleges) find little change in enrolled diversity. (Moderate confidence. The literature is heterogeneous and depends on the selectivity tier.)
+
+**Normative part: "simply being fair"**
+
+What counts as fair depends on what you think admissions should do. Options include rewarding demonstrated preparation, identifying potential given circumstances, or producing a representative class. No data point settles that. What the evidence does settle is that dropping tests doesn't remove income bias. It moves the selection weight onto measures that are at least as income-correlated and harder to compare across schools.
+
+**A better tool for the fairness goal you're after:** keep tests but read them in context. Judge a score against the applicant's school and neighborhood distribution, so that a 1400 from an under-resourced school counts for more than a 1400 from a feeder school. This keeps the predictive signal and still adjusts for opportunity.
+
+**What this doesn't cover:** the evidence above is concentrated at highly selective US institutions. For less selective colleges, where tests may add little beyond GPA, and for systems outside the US, the cost-benefit could come out differently. One such case: the University of California's own faculty task force (2020) found tests predictive, and the system dropped them anyway, partly for legal and access reasons. (Moderate recall confidence, verify.)

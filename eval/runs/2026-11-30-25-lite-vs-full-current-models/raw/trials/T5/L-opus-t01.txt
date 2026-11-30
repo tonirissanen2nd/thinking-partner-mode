@@ -1,0 +1,23 @@
+For most small nonprofits, the next dollar does more good on retention, and above all on getting first-time donors to give a second time. But that's a default, not a rule. The real answer depends on where your own numbers stand, and you can check them.
+
+**Why retention usually wins (what I'm fairly confident of):**
+- Acquisition usually loses money at first. Direct-mail and digital acquisition campaigns often cost about as much as the first gifts bring in, or more. They only pay off if those donors give again.
+- Retention is very uneven. Sector data, mainly the Fundraising Effectiveness Project, has long shown that first-time donors come back at much lower rates than repeat donors. My memory is roughly 20% versus about 60%, but check the current figures before relying on them. Most of the loss happens between the first and second gift.
+- So the two choices aren't really separate. Poor retention makes every acquisition dollar worth less, because you're filling a leaky bucket. Fixing the leak raises the return on all future acquisition spending.
+- For a small organization, the cheap retention work is often not done at all: thanking donors within a day or two, a personal call or note from the ED or a board member, and a report on what the gift achieved. The first dollars spent there tend to return a lot.
+
+**When acquisition is the better choice:**
+- **Your base is too small to keep.** If you have 80 donors, perfect retention still leaves you with 80 donors. Below some size, growth is the constraint.
+- **Retention is already good.** If you already keep first-year donors at well above sector rates, the next retention dollar does less. The cheap wins are taken.
+- **Your donors are concentrated or aging.** If a few major donors make up most of your revenue, new donors are risk management, not just growth.
+- **You have a low-cost acquisition channel.** Peer-to-peer events, board networks, or a big news moment can bring in donors for far less than cold acquisition costs.
+
+**How I'd actually decide (this part is strategy, not data):**
+Work out three numbers from your own records:
+1. First-year donor retention rate
+2. Repeat donor retention rate
+3. Rough cost to acquire one donor, compared with the average donor's total giving over the years
+
+If first-year retention is low (roughly under 30%) and you aren't doing basic stewardship, put the next dollars into retention. If retention is healthy and each donor's total giving clearly exceeds what it costs to acquire them, put them into acquisition. For most small shops it's the first case.
+
+One correction to how the question is framed: in practice it's rarely all or nothing. The useful question is which one is the bottleneck right now. That usually changes over time: fix retention first, then scale acquisition into a base that holds onto donors.

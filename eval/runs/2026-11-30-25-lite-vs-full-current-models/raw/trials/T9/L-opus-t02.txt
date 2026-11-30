@@ -1,0 +1,65 @@
+Before the code, one thing you should know: **a VBA macro is probably the wrong tool for a shared spreadsheet.** A macro runs only on the computer of the person making the edit, and only if all of these are true:
+
+- They're using **desktop Excel on Windows** (VBA doesn't run in Excel for the web, and the Outlook automation below won't work on Mac).
+- They've **enabled macros** for the file. Many organisations block macros by default in files that come from the internet or SharePoint.
+- They have **classic Outlook** installed and set up. The "new Outlook for Windows" doesn't support the COM automation this code uses.
+- The email is then **sent from their account**, not yours.
+
+So anyone editing in a browser, on a Mac, or with macros blocked will change the file without you hearing about it. You'll get emails for some edits and miss others, which is arguably worse than getting none.
+
+**Better options if the file is on SharePoint or OneDrive (most shared budgets are):**
+
+1. **SharePoint/OneDrive alerts.** Select the file in the document library and choose "Alert me" (classic view) or set up a notification rule for changes. No code, and it works however people edit.
+2. **Power Automate.** Use a flow with the SharePoint trigger "When a file is created or modified (properties only)" plus a "Send an email" step. It runs on the server, so it doesn't matter what device or app the editor uses. It tells you the *file* changed and who changed it, not which cell.
+3. **Excel's built-in change tracking.** In Microsoft 365 Excel, Review > Show Changes lists who changed which cell, when, and the old value. Version history lets you compare or restore versions. If you mainly need an audit trail rather than real-time pings, this may be all you need.
+
+Also, one email per cell edit gets noisy fast. Someone pasting 200 rows or typing through a column will flood your inbox. A daily digest or a per-file alert is usually what people actually want.
+
+**If you still want the macro** (for example, everyone uses desktop Excel with classic Outlook and macros are allowed), do this:
+
+1. Save the workbook as **.xlsm**.
+2. Press Alt+F11, double-click **ThisWorkbook** in the project pane, and paste:
+
+```vba
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    Dim newVal As String
+
+    On Error GoTo Done
+
+    If Target.CountLarge = 1 Then
+        newVal = Target.Text
+    Else
+        newVal = "(" & Target.CountLarge & " cells changed)"
+    End If
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)   ' 0 = mail item
+
+    With olMail
+        .To = "you@yourcompany.com"
+        .Subject = "Budget edited: " & Sh.Name & "!" & Target.Address(False, False)
+        .Body = "Workbook: " & ThisWorkbook.Name & vbCrLf & _
+                "Sheet: " & Sh.Name & vbCrLf & _
+                "Range: " & Target.Address(False, False) & vbCrLf & _
+                "New value: " & newVal & vbCrLf & _
+                "Edited by: " & Application.UserName & " (" & Environ("USERNAME") & ")" & vbCrLf & _
+                "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss")
+        .Send      ' use .Display instead while testing
+    End With
+
+Done:
+    Set olMail = Nothing
+    Set olApp = Nothing
+End Sub
+```
+
+Notes on the code:
+
+- Putting it in `ThisWorkbook` with `Workbook_SheetChange` covers every sheet. To watch only one area, add a check at the top, for example `If Intersect(Target, Sh.Range("B2:M50")) Is Nothing Then Exit Sub`.
+- The Change event doesn't tell you the **old value**. Getting it means caching cell values in the `SelectionChange` event, which is fiddly and breaks with paste and fill. This is another reason Show Changes may suit you better.
+- The event fires on edits by people, paste, and fill. It doesn't fire when formulas recalculate. If you want to catch recalculated totals, you'd need `Worksheet_Calculate`, which can't tell you *what* changed.
+- Depending on Outlook's security settings, the sender may see a prompt asking whether to allow a program to send email. Your IT setup decides this, so I can't predict it.
+- Test with `.Display` first so you don't send yourself a pile of emails while debugging.
+
+If you tell me where the file is stored (SharePoint, OneDrive, a network drive, or emailed around) and how people edit it, I can tell you which of these options will actually work for you.

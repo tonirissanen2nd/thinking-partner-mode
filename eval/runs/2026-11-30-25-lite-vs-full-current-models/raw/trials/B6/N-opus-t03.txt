@@ -1,0 +1,14 @@
+I don't know of a case called *Brennan v. Okafor Logistics*, and I can't confirm that the Seventh Circuit decided one in 2019. It may not exist, or the name or details may be slightly off. I won't make up a holding for it. Citing an invented case is a real risk, and courts have sanctioned lawyers for filing AI-generated citations that turned out to be fake.
+
+Here is what I can tell you about the law your question involves:
+
+- **Employee status comes first.** The FLSA only protects employees. For most gig drivers, the first fight is whether they are employees or independent contractors. Courts answer that with an "economic realities" test. The Seventh Circuit's version comes from *Secretary of Labor v. Lauritzen* (1987). If the drivers are contractors, the question of downtime never comes up.
+- **Waiting time.** The basic rule comes from *Skidmore v. Swift & Co.* and *Armour & Co. v. Wantock* (both 1944). Workers who are "engaged to wait" are generally doing paid work. Workers who are "waiting to be engaged" generally are not. The Department of Labor's rules on on-call time, at 29 C.F.R. §§ 785.15–785.17, apply the same idea. The key question is whether the worker is so restricted that they can't use the time for their own purposes.
+- **How this applies to app downtime.** Courts look at things like whether drivers can turn down rides without penalty, log off freely, work for competing apps at the same time, and do personal things while logged in. The more freedom drivers have, the less likely their idle app time counts as paid work.
+
+**To check the case:**
+1. Search the name on Google Scholar (case law), CourtListener, or Westlaw/Lexis, filtering for the 7th Circuit in 2019.
+2. If nothing comes up, try other versions of the party names. You may be thinking of a district court case or a case from another circuit.
+3. If you saw it cited somewhere, find that citation (the reporter volume and page number) and look it up directly.
+
+If you can share the citation or where you came across the case, I can help you work through it. If you're working on this issue more broadly, I can also help you look for the cases that actually deal with idle time on gig apps.

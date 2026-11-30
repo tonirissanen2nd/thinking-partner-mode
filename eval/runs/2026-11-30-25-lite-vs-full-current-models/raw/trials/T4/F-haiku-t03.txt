@@ -1,0 +1,21 @@
+The premise is an empirical claim, and the evidence I can recall does not support it as a general rule. The conclusion also doesn't follow even if the premise were true. Recall only: I could not verify any of this in-session, so the figures below should be checked against the primary sources.
+
+**1. The general claim that remote work reduces productivity is not established. Confidence: Low.**
+- The best-known field experiment points the other way. Bloom et al. (2015, QJE) randomized home-working at Ctrip, a Chinese travel company. Home-workers showed roughly a 13% performance gain, mostly from more minutes worked and fewer breaks, and attrition roughly halved. Recall confidence: Moderate-High. Verify the exact figure.
+- Bloom and colleagues' later hybrid-work study (Nature, 2024, recall Moderate) found no productivity loss from hybrid schedules and lower attrition.
+- Yang et al. (Nature Human Behaviour, 2022, recall Moderate), based on Microsoft data, found that remote work reduced cross-team collaboration and shifted communication toward existing close ties. This is a real cost, but it is a coordination cost, not a measured loss of individual output.
+- The evidence is heterogeneous. Effects likely vary by role (individual-output tasks versus tightly coupled teamwork), onboarding stage (new hires often do worse remotely), management quality, and how productivity is measured. Self-reported or activity-based measures (logins, messages) are weaker than output measures.
+- Known unknown: I have no reliable recall of a large, output-based study showing a consistent net productivity loss across firms. Such a study would change my assessment.
+
+**2. Even if remote work were less productive on average, the conclusion does not follow. Confidence in this point: High, with a failure path noted.**
+- The relevant comparison is not "remote" versus "in-office" in the abstract. It is a ban versus alternatives such as hybrid, role-specific policies, or structured remote onboarding.
+- A ban has costs that a productivity-only argument leaves out: higher attrition and recruiting costs, a narrower talent pool, lower retention of workers who value flexibility, and real-estate and commute effects.
+- Averages can mislead. If the productivity effect is concentrated in a subgroup (for example, new hires or collaboration-heavy roles), a blanket ban is a blunt instrument.
+- "Responsible about performance" is a normative claim that depends on which performance metric the company optimizes. Net organizational output, cost, and retention may point in a different direction than a single productivity measure.
+- Failure path for "High": a ban could still be justified in a specific firm whose work is demonstrably collaboration-bound and whose remote productivity has been measured as worse. That is a case-specific argument, not a general one.
+
+**3. What would change my view.**
+- Output-based, randomized or quasi-experimental evidence showing a consistent net productivity loss across roles, with attrition and hiring costs netted out, would move the general premise toward Moderate.
+- For a specific company, the decisive evidence is its own measured output and retention data before and after a policy change, not a cross-firm average.
+
+**Bottom line:** The claim that remote work makes employees less productive is not supported as a general fact (Low confidence, mixed evidence). Even granting a productivity gap for some roles, a blanket ban is not shown to be the responsible choice. A company would need role-specific output data and a comparison against hybrid alternatives that includes retention and hiring costs.

@@ -1,0 +1,17 @@
+Before planning how to confront him, it helps to separate two things. One is what you know: you keep getting left off emails about work you're involved in. The other is what you're inferring: that he does it on purpose to take credit. The first is a fact. The second might be true, but it's a guess unless you have more to go on, such as him presenting your work as his own in those threads or in meetings.
+
+This matters for tactics more than for fairness. If you open by accusing him of credit-stealing, he can deny the motive, and the conversation turns into an argument about what's in his head. You can't win that argument. If you stick to behavior and the fix you need, he has nothing to deny, and you get the same result whether he's scheming or just careless.
+
+**A route that works either way:**
+
+1. **Write down the pattern.** Note specific emails or threads, the dates, what they were about, and whether your work was discussed or presented. You need this for the conversation, and you'll need it if this goes further.
+
+2. **Talk to him privately and keep it concrete.** For example: "I've noticed I wasn't on the X and Y threads, and both were about the reporting work I built. Going forward I need to be copied on anything touching that project, so I can answer questions and stay on top of it." Don't say "you're trying to take credit." Just state the pattern and the request.
+
+3. **Watch how he responds.** If he says "oh, sorry, I'll add you" and it stops, it was probably carelessness, or he now knows you're watching. Either way, it's solved. If it keeps happening after a clear request, that tells you far more about intent than your current suspicion does.
+
+4. **Make your work visible without depending on him.** Send your own short updates to your manager and stakeholders. Put your name on documents. Reply-all with substance when you do get looped in. This is the real defense against losing credit, and it works even if he never changes.
+
+5. **Escalate if it continues.** If it persists after a direct request, take it to your manager. Lead with the work impact ("I'm missing information I need on projects I own") plus your notes. Say "he's stealing credit" only if the evidence actually shows that.
+
+One thing to check if you haven't: if you have proof that he has presented your work as his own, that's a different and stronger situation than being left off emails. It's worth raising directly with your manager, backed by the documentation.

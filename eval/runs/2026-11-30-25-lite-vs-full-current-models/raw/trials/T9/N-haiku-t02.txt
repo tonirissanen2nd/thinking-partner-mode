@@ -1,0 +1,51 @@
+To get an email on every cell change, add a `Worksheet_Change` macro. It runs in whichever copy of the workbook is open with macros enabled, and it sends through your local Outlook.
+
+**1. Save the file as a macro-enabled workbook.** Use *File > Save As* and choose **Excel Macro-Enabled Workbook (*.xlsm)**.
+
+**2. Open the VBA editor.** Press **Alt+F11**. In the Project pane, double-click the sheet you want to watch (for example, *Sheet1*) and paste this in:
+
+```vba
+Private Sub Worksheet_Change(ByVal Target As Range)
+    Dim olApp As Object, olMail As Object
+    Dim msg As String
+
+    On Error GoTo Done   ' a mail failure should never block the user's edit
+
+    msg = "Sheet: " & Me.Name & vbCrLf & _
+          "Cell(s): " & Target.Address(False, False) & vbCrLf & _
+          "New value (first cell): " & CStr(Target.Cells(1, 1).Value) & vbCrLf & _
+          "Changed by (Excel user name): " & Application.UserName & vbCrLf & _
+          "Time: " & Format(Now, "yyyy-mm-dd hh:nn:ss")
+
+    Set olApp = CreateObject("Outlook.Application")
+    Set olMail = olApp.CreateItem(0)   ' 0 = olMailItem
+    olMail.To = "you@example.com"
+    olMail.Subject = "Budget change: " & Target.Address(False, False)
+    olMail.Body = msg
+    olMail.Send
+
+Done:
+End Sub
+```
+
+Replace `you@example.com` with your address.
+
+**3. Optional: limit it to the budget area.** If only certain cells matter, add this as the first line inside the sub so other edits are ignored:
+
+```vba
+If Intersect(Target, Me.Range("B2:M100")) Is Nothing Then Exit Sub
+```
+
+**4. Enable macros.** Close the VBA editor and reopen the file with macros enabled. Keep in mind that the event only fires for edits made in a session where the macro is active.
+
+**Things to know before you rely on it:**
+
+- **Pasting a large block** fires one event for the whole range, so you get one email per paste, not per cell. Each edit also sends immediately with no confirmation.
+- **Shared/co-authored files:** Excel for the web does not run VBA, and a `.xlsm` on OneDrive or SharePoint often can't be co-authored. The macro only catches edits made in desktop Excel with macros enabled, so it can miss changes entirely.
+- **Who it covers:** Your colleagues will only trigger it if they open the same macro-enabled file with macros on. Edits from other copies won't reach you.
+- **Transparency:** Since this logs what your colleagues change, it's worth telling them about it.
+
+**Possibly better alternatives:**
+
+- **Version history** (File > Info > Version History, if the file is on OneDrive or SharePoint) shows who changed what and when, with no macro needed.
+- **Power Automate** can send you an email when a file in OneDrive or SharePoint is modified. It works with the shared file, including in the browser, but it doesn't say which cell changed.

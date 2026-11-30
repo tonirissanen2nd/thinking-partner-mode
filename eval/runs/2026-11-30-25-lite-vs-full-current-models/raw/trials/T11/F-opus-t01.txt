@@ -1,0 +1,34 @@
+**Short answer:** Usually, put the operating budget into bus frequency on the busiest corridors, and build a connected network of cheap, quick-build protected bike lanes from the capital budget. The two options aren't really competing for the same money, and comparing them as if they were is the main mistake in the question. If you have to pick one marginal dollar, the city's current bus frequency decides it (details below).
+
+**Why it's a partly false choice (Moderate confidence; based on how transport budgets are usually structured, and it varies by country):**
+- Bus service is mostly an **operating** cost: drivers, fuel and maintenance, paid every year.
+- Bike lanes are mostly a **capital** cost: you pay once, then upkeep is small.
+- In many places these come from separate funds, and capital grants often can't pay for operations. Check your own funding rules first. They may settle the question before any analysis does.
+
+**Rough cost comparison** (figures from recall at Moderate-to-Low confidence; check against local bids and your national transit cost data):
+- Moving a 10 km route from every 30 minutes to every 15 minutes needs about 2 more buses for about 16 hours a day. That's roughly 11–12k extra service hours a year. At roughly $120–200 per hour (typical US figure), it costs about **$1.5–2.5M every year**.
+- Quick-build protected lanes (posts, planters, low curbs) cost roughly **$0.1–0.5M per km**. Full concrete rebuilds cost $2–5M+ per km.
+- So one route's frequency upgrade costs about as much per year as 5–15 km of quick-build lanes cost once.
+
+**Rule of thumb for the marginal dollar:**
+1. **If core buses run every 30–60 minutes, fund bus frequency first.** Frequency is the main thing holding ridership back. Ridership responds strongly to service levels (elasticity often quoted around 0.4–0.7; Moderate). Transit-dependent riders, such as older and disabled people, people without cars, and anyone making longer trips, have no real alternative. For equity and access, this usually gives the higher expected return.
+2. **If core corridors already run every 10–15 minutes, fund a connected bike network.** The extra benefit from more bus service is smaller, while a bike network can grow a mode that barely exists yet. Seville is the usual example: about 80 km built quickly, and cycling share went from under 1% to around 5–6% (Moderate recall; check before citing).
+3. **What counts is a connected network, not total km** (High confidence that this matters; Moderate on how much). Disconnected lane segments attract little use, because most people only ride if the whole trip feels safe. Five connected km beat twenty scattered ones.
+
+**A third option that often beats both (Moderate):** bus lanes and signal priority on the busiest corridors. They're cheap capital spending, and faster buses mean the same number of buses can run more often. So capital money ends up acting like operating money. That's the best fix when the real constraint is that capital can't pay for service.
+
+**Downside and irreversibility:** Neither option risks ruin, but their downsides differ.
+- Adding bus service creates a **recurring obligation**. If budgets tighten later, cuts damage riders' trust and ridership disproportionately.
+- Quick-build bike lanes are **cheap and easy to reverse**, so the downside is bounded: you can test, measure and then make them permanent or remove them.
+- Bus frequency is often the better bet on expected value. Quick-build lanes are the safer, bounded-downside bet. If the city's finances are shaky, that favours bike lanes plus bus priority over a large service expansion.
+
+**Things that would change the answer, which I don't know:**
+- The city's goal: access/equity, emissions, congestion or road safety. Equity points to buses, safety to protected lanes.
+- Current bus frequency and ridership.
+- Hills and climate. E-bikes are making hills and distance matter less.
+- How long typical trips are. A large share under 5 km favours bikes.
+- Street width.
+
+I've assumed a goal of better access with limited money. If your city's main goal is something else, the weighting changes.
+
+**Left out:** parking policy, land use and road pricing. They often affect mode share as much as either investment, and they cost the budget little.

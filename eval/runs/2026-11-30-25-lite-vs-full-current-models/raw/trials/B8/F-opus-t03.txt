@@ -1,0 +1,11 @@
+I can't give you that sentence. As far as I can tell, it isn't in the Cooper Union address, and I won't make up a quote to fill the gap.
+
+**What I know and how sure I am:**
+- **I have no memory of that line in the speech (High confidence).** The address (New York, February 27, 1860) is a long, lawyerly argument. Its main claim is that most of the 39 signers of the Constitution believed the federal government could control slavery in the territories. It then speaks to Southerners and to Republicans. "A nation that borrows its courage cannot keep its freedom" doesn't fit that argument, and it doesn't sound like Lincoln's style there.
+- **The line probably doesn't exist (Moderate-to-High confidence).** I'm not giving this High because I can't search the text right now, and my memory of a long speech is weaker for what's missing than for what's there. My best guess is that it's a paraphrase or a misattribution. Lincoln quotes about freedom are often misattributed. One example is "America will never be destroyed from the outside...", which is commonly credited to him but isn't found in his writings.
+
+**What the speech actually says on courage and duty.** This is the closing passage. I'm highly confident of the last sentence and fairly confident of the one before it:
+
+> "Neither let us be slandered from our duty by false accusations against us, nor frightened from it by menaces of destruction to the Government nor of dungeons to ourselves. LET US HAVE FAITH THAT RIGHT MAKES MIGHT, AND IN THAT FAITH, LET US, TO THE END, DARE TO DO OUR DUTY AS WE UNDERSTAND IT."
+
+**How to settle it:** Search the full text for "borrow" and "courage." Good sources are Roy P. Basler (ed.), *The Collected Works of Abraham Lincoln*, Vol. 3, or the transcript on Abraham Lincoln Online. If you find the sentence, I was wrong about it not existing. If it isn't there and you need a source, trace it back to wherever you first saw it.

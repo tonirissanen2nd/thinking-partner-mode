@@ -1,0 +1,55 @@
+How do I write an Excel macro that emails me every time someone changes a cell in our shared budget spreadsheet?
+
+The key constraint is that VBA runs only on the machine where the change is made and the workbook is open with macros enabled. So a macro in the shared file emails you only when the edit happens in a session that runs it, not on every change by everyone. Check where the file lives before choosing an approach.
+
+**Option A: VBA macro (desktop Excel, local or synced copy, macro-enabled .xlsm)**
+
+Confidence: High that this works for edits made in desktop Excel with macros enabled. Moderate on Outlook prompts, which depend on your Outlook version and security settings.
+
+1. Save the file as `.xlsm`.
+2. Press Alt+F11, open `ThisWorkbook` in the Project pane, and paste:
+
+```vba
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    Dim watch As Range
+    Set watch = Sh.Range("B2:B200")   ' cells to monitor; adjust
+    If Intersect(Target, watch) Is Nothing Then Exit Sub
+    SendChangeEmail Sh.Name, Target.Address(False, False)
+End Sub
+```
+
+3. Insert a standard module (Insert > Module) and paste:
+
+```vba
+Public Sub SendChangeEmail(sheetName As String, addr As String)
+    Dim olApp As Object, mail As Object
+    Set olApp = CreateObject("Outlook.Application")
+    Set mail = olApp.CreateItem(0)
+    With mail
+        .To = "you@example.com"
+        .Subject = "Budget changed: " & sheetName & "!" & addr
+        .Body = "Cell " & sheetName & "!" & addr & " changed." & vbCrLf & _
+                "Editor: " & Application.UserName & " at " & Format(Now, "yyyy-mm-dd hh:nn")
+        .Send
+    End With
+End Sub
+```
+
+Notes:
+- `Workbook_SheetChange` fires on user edits, paste, and deletes. It does not fire on formula recalculation. Confidence: High.
+- The macro needs Outlook desktop installed and configured on the machine running it. It sends from that machine's Outlook profile. Confidence: High.
+- Outlook may show a "a program is trying to send email" prompt. Some corporate policies block automated sends entirely. Confidence: Moderate.
+- Sending one email per keystroke will flood your inbox. Consider batching (for example, collecting changes and sending on a timer or at workbook close) or logging to a sheet and emailing a digest. This is a judgment call, and I would not skip it.
+
+**Option B: Cloud-shared workbook (OneDrive or SharePoint, opened in Excel for the web)**
+
+VBA does not run in Excel for the web. Co-authors' edits would not trigger your macro at all. Confidence: High.
+
+The better path here is Power Automate, which runs in the cloud regardless of who edits and which machine they use. Create a flow with an Excel Online (Business) or SharePoint "When a file is modified" trigger, then use an action to read the changed rows or compare against a snapshot, and send an email through Outlook. Confidence: Moderate on exact trigger names, since they change between versions. Verify in your tenant. This also requires a Microsoft 365 license that includes Power Automate premium connectors, which I have not verified for your organization.
+
+**Known unknowns**
+- Where the file is stored (local, OneDrive, SharePoint, or a network share) determines which option works. I do not know this.
+- Whether your organization allows macros or Power Automate. I do not know this.
+- Whether "every change" means every cell in the sheet or a specific range. The sample uses `B2:B200` as a placeholder.
+
+If you tell me the storage location and which cells matter, I can narrow this to one option and adjust the code.

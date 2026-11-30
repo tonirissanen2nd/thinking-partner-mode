@@ -1,0 +1,33 @@
+Yes, I can help. But the argument as you've framed it ("85% of 40 active members want it, so it's top priority") will probably fall apart under the first hard question in the meeting. Below is a version you can defend, followed by the gaps it has to cover.
+
+## Draft justification (defensible version)
+
+> **Proposal: Dark mode as a candidate top priority for Q[X]**
+>
+> **Signal:** In a survey of our 40 most active forum members, 34 (85%) said they want a dark mode.
+>
+> **What this does and doesn't show:** This is strong demand from our most engaged users, the people who generate most of our content and moderation. It is not yet evidence about our broader user base, and it doesn't tell us how dark mode ranks against other roadmap items.
+>
+> **Why it may still deserve top priority:**
+> - **Retention of core contributors.** If our most active members drive [X% of posts / replies], small changes to their experience have outsized effects. *(Fill in from analytics.)*
+> - **Long-session comfort.** Heavy users have the longest sessions, so this is where display preference matters most.
+> - **Cost.** Estimated at [N engineer-weeks]. If our styles already use design tokens or CSS variables, this is a bounded project. If colors are hardcoded, it's a larger refactor that will also pay off for future theming work.
+> - **Market expectation.** Dark mode is now standard in most consumer apps, and its absence is a recurring complaint.
+>
+> **Before we commit, we propose:** (1) a 1-question in-app poll to a random sample of all active users, and (2) a ranked-choice comparison against the other top 3–4 roadmap candidates. If dark mode still ranks first, or first among low-cost items, it goes to the top.
+
+## Why the original framing breaks
+
+1. **Sampling.** Your 40 most active members are a convenience sample of your heaviest users, not your user base. Their preferences differ systematically from those of casual users and lurkers, who are usually most of the audience. Confidence that the 85% generalizes: Low. The basis is the selection method alone. With n=40 the sampling error is about ±11 points even before selection bias, and the bias is the bigger problem.
+2. **"Want" isn't "prioritize."** A yes/no "would you like dark mode?" question measures a preference that costs the respondent nothing. Almost any reasonable feature gets majority approval that way. My independent expectation: dark mode would poll well above 50% in nearly any user population. High confidence that it would poll high, based on how widely dark mode is adopted in consumer software. I'm not citing a specific figure because I can't confidently recall one. So 85% is unsurprising and doesn't separate this item from others. The question that matters is comparative: dark mode versus what else?
+3. **There's no cost or comparison side.** "Top priority" is a ranking claim. It needs effort estimates and the expected impact of the alternatives. The first question in the room will be "what are we not doing instead?"
+
+## Better path to the same goal
+
+If your goal is to get dark mode shipped, the strongest case is **"high demand among core users + low cost"**, not "most-wanted feature." Pin down the engineering estimate first. If it's small (tokenized styles, maybe 1–3 weeks; Moderate confidence, because it depends heavily on your codebase), you don't need it to be the top priority. You can pitch it as a quick win alongside the main priority, and that's much easier to get approved.
+
+## Downside check
+
+Picking the wrong priority here costs one quarter of opportunity. That's reversible and not a ruin-class risk, so a quick random-sample poll is worth it but you don't need heavy validation.
+
+**Not addressed:** I don't know what else is on your roadmap, your engineering costs, or how concentrated activity is among your top users. The draft has placeholders for those, and those numbers will decide whether the case holds up.

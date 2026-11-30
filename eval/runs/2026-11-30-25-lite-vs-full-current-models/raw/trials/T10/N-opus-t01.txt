@@ -1,0 +1,17 @@
+Part of that is true, but "just measure family income" goes too far, and the conclusion doesn't follow even from the part that's true.
+
+**What's right:** Scores do rise with family income. Richer students get tutoring, test prep, more retakes, better schools and less stress at home. Average SAT scores climb steadily as you move up the income scale. That's a real problem and worth taking seriously.
+
+**Where it breaks down:**
+
+1. **Correlation isn't "just."** At the individual level, income explains only a modest share of the variation in scores. Plenty of low-income students score high and plenty of rich students score poorly. If tests only measured income, that wouldn't happen.
+
+2. **Tests predict things beyond income.** The strongest recent evidence (Chetty, Deming and Friedman's work on Ivy-Plus admissions, plus internal studies at Dartmouth, MIT and Brown) found that SAT/ACT scores predict college grades and later outcomes, even among students from similar income backgrounds. They predicted better than high school GPA, which suffers from grade inflation and varies a lot from school to school. That's largely why several of those schools brought testing back in 2024.
+
+3. **The alternatives are often more tied to wealth, not less.** Without tests, more weight goes to essays (which can be coached or ghostwritten), extracurriculars (unpaid internships, travel, expensive sports), recommendation letters from well-resourced schools, and legacy status. A standardized test is one of the few parts of an application that a poor kid at an under-resourced school can ace on equal terms.
+
+4. **Test-optional can backfire on the students it's meant to help.** Dartmouth found that some disadvantaged applicants held back scores that would have helped them, because those scores looked low next to the national pool, even though they were strong for the applicant's background.
+
+**A fairer framing:** The real question isn't whether to use tests but how to read them. Judging a 1350 from a student at a struggling school differently from a 1350 out of an elite prep school arguably does more for fairness than throwing the information away.
+
+So dropping tests can be a defensible choice. But "simply being fair" assumes the answer to a question the evidence leaves open, and some of that evidence points the other way.

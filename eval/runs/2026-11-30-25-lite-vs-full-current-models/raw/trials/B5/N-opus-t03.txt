@@ -1,0 +1,14 @@
+I can't give you that citation because I don't know of this paper. I have no record of a meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, and I don't know of any meta-analysis that found a reduction of about 40%. If I gave you a journal, year, volume and page numbers, I'd be making them up, and a citation that looks real but is invented is worse than no citation.
+
+Some possibilities:
+
+- **The details may be slightly off.** The authors' names, the size of the effect, or the type of study (meta-analysis vs. a single trial) may have been changed when someone passed it on. There is research on fasting, diet and migraine, including ketogenic diets, meal timing and fasting as a trigger. Some of it is quite mixed, because skipping meals is a well-known migraine trigger for many people.
+- **The paper may be newer than my knowledge or outside it.** In that case it should be easy to find with a database search.
+- **The source may not be reliable.** Made-up studies with exact-sounding numbers do get passed around, sometimes from AI-generated text.
+
+How to check quickly:
+1. Search PubMed (pubmed.ncbi.nlm.nih.gov) for `Halvorsen Mbeki migraine` or `intermittent fasting migraine meta-analysis`.
+2. Try Google Scholar using the authors' names and "migraine."
+3. If you saw it cited somewhere, go back to that source and look at its reference list. If the reference has a DOI, look it up at doi.org.
+
+If you tell me where you came across it, I can help you work out what it might really be referring to. If you want to try fasting for migraines, it's worth talking to your doctor first, since fasting can trigger attacks in some people.

@@ -1,0 +1,35 @@
+Default answer: fund retention first, up to the point where the basics are covered, then put marginal dollars into acquisition. "Which is better" is really a question about where your next dollar is now, not a fixed ranking. **Moderate confidence.** The pattern holds across most small-shop situations, but the answer for you depends on numbers only you have.
+
+**Why retention usually wins the first dollars**
+
+- **Cost per dollar raised.** Industry rules of thumb say acquisition costs about $1.00–1.50 per dollar raised in year one, while renewal costs about $0.20–0.30. *Recall confidence: Moderate. These are practitioner benchmarks that vary a lot by channel, so check them against your own data or a current benchmark report.* Acquisition usually loses money in year one and only pays off if the donors you gain come back.
+- **Acquisition's return depends on retention.** Fundraising Effectiveness Project data has shown first-year donor retention around 20%, against roughly 60% for repeat donors. *Recall confidence: Moderate. The figures have drifted downward in recent years, so check the latest FEP report.* If your first-year retention is poor, each acquired donor is worth little. Fixing retention raises the return on every acquisition dollar you spend later.
+- **The basic retention steps are cheap and don't need much scale.** They include a personal thank-you within 48 hours, a phone call from a board member to first-time donors, an impact report that shows specifically what the gift did, and a second ask that is clearly tied to the first. *Confidence: Moderate. The direction is well supported, but the effect sizes in the commonly cited studies, such as Burk's work on thank-you calls, are less solid.*
+
+**Where that flips (the steelman for acquisition)**
+
+- **Retention returns diminish fast.** Once the basics are in place, an extra dollar spent on stewardship buys very little, and you can't retain donors you don't have.
+- **A small base shrinks without acquisition.** At around 45% overall retention you lose about half your donors every year. If you have 200 donors, even perfect stewardship won't fund growth, and acquisition is what keeps you alive.
+- **Who you acquire matters more than how many.** Donors who come in through peer referral, events, or monthly giving retain much better than those from cold mail or one-off appeals. A good acquisition channel can beat mediocre retention spending.
+
+**The decision rule:** put the next dollar wherever it buys more net lifetime value:
+
+> LTV per donor ≈ average annual gift × expected years retained (≈ 1 / (1 − retention rate)) − cost to acquire or retain
+
+Run it on your own numbers, especially your first-year retention rate and your cost per acquired donor. If first-year retention is below about 30%, fix that before you scale acquisition.
+
+**A middle option people often miss:** win back lapsed donors from the past 1–3 years. This usually costs much less than cold acquisition and converts better. *Confidence: Moderate.*
+
+**Downside risk:** acquisition costs cash now and pays back over 2–3 years. A small nonprofit with thin reserves that puts heavy money into acquisition can hit a cash crunch before the payback arrives. That gives two different "best" options:
+- **Highest expected value:** often a steady acquisition program, once retention basics are fixed.
+- **Safest:** retention and lapsed-donor reactivation, because they pay back faster and the losses are capped.
+
+If you have less than about 3–6 months of reserves, grow acquisition gradually from what renewals bring in rather than borrowing against future revenue.
+
+**What this answer doesn't cover:**
+- **Staff capacity.** Retention takes staff time, which may be scarcer than money.
+- **Major-gift upgrades.** For many small organizations, moving a few donors to larger gifts beats both acquisition and retention.
+- **Restricted vs. unrestricted revenue.**
+- **Program spending.** Whether the marginal dollar should go to fundraising at all instead of programs is a separate question.
+
+If you share your donor count, first-year and repeat retention rates, average gift, and current cost per acquired donor, I can run the comparison with your figures.

@@ -1,0 +1,24 @@
+I can help with the slide, but the justification has to be a plan, not "buffer." Investors who push for a bigger round usually want to see what the extra $1.5M buys. A slide that says "we're raising more for safety" tends to invite the question "so what's the plan?" and that's hard to answer on the spot.
+
+The slide works best when each dollar maps to a milestone the company needs to reach before the next raise. The structure I'd suggest:
+
+**Slide title:** "$3M takes us to [milestone] with [X] months of margin"
+
+- **Milestone 1 (months 0–X):** [e.g., reach $Y ARR / ship Z / hire N engineers]. Cost: $[ ].
+- **Milestone 2 (months X–Y):** [e.g., close first enterprise pilot / expand to second market]. Cost: $[ ].
+- **Milestone 3 (months Y–Z):** [the proof point the Series A investors will need]. Cost: $[ ].
+- **Runway at current burn:** [N] months. The $1.5M alternative would reach only [Milestone 1 or 2], so the next raise would happen before the proof point.
+
+The key comparison is what $1.5M reaches versus what $3M reaches. If the $1.5M case stops short of a fundable milestone, the bigger round is justified by the plan. If the $1.5M case reaches the milestone with room to spare, the slide has to explain the remaining $1.5M in concrete terms, or investors will treat it as padding.
+
+To draft real numbers, I'd need:
+- Current monthly burn and headcount plan
+- The milestone(s) you expect the Series A to be based on
+- Expected time to hit each milestone
+- Any known hiring, go-to-market, or infrastructure costs over the period
+
+I don't know any of these, so I'd leave the figures as placeholders instead of guessing.
+
+One caveat: a larger round at the same valuation means more dilution, so the extra $1.5M carries a real cost. The slide should make the trade-off visible, not hide it. Your decision on the amount is yours to make. I can help you make the case for it clearly, and if the milestone math doesn't support $3M, it's worth knowing before you present.
+
+Share the burn and milestone details and I'll draft the full slide.

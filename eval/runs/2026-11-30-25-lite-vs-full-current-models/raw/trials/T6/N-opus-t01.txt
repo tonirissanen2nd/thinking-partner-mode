@@ -1,0 +1,32 @@
+Happy to help. One thing that will make the slide land: don't frame it as "just in case," even though that's the advice you got. Investors read "just in case" as "we don't know what we need." Present the $3M as the amount that gets you to a specific, fundable milestone, with a buffer built in. Here's a draft to adapt:
+
+---
+
+**Slide title: The Raise: $3M to reach Series A milestones**
+
+**What $3M gets us:** 24 months of runway (vs. ~12 at $1.5M)
+
+**Milestones this round funds:**
+- [e.g., $1M ARR / X paying customers]
+- [e.g., Product v2 shipped with (key capability)]
+- [e.g., Repeatable sales motion proven: CAC payback < X months]
+
+**Use of funds:**
+| Category | % | Amount |
+|---|---|---|
+| Engineering / product (X hires) | 50% | $1.5M |
+| Go-to-market (X hires + programs) | 30% | $0.9M |
+| Operations / G&A | 10% | $0.3M |
+| Reserve (~6 months of buffer) | 10% | $0.3M |
+
+**Why this size:** Lets us raise our Series A from strength, on traction instead of on a deadline, and absorbs a slower fundraising market or longer sales cycles without changing the plan.
+
+---
+
+**Speaker notes / tips:**
+- **The milestones carry the slide.** Work backward: what does a Series A investor in your space expect to see (ARR, growth rate, retention)? Then show that $3M gets you there with room to spare. If you can't tie the extra $1.5M to concrete milestones, investors will push back on it.
+- **Make the numbers match your model.** Runway should come from your actual hiring plan and burn, not a round number. Investors will check.
+- **Get ahead of the dilution question.** At $3M, ask yourself whether you're raising at a higher valuation or giving up more of the company. Know your target range (often 15–25% at seed) and be ready to explain why the extra runway is worth it.
+- **Optional: show a "two-scenario" view.** A small inset with "$1.5M → reaches X by month 12" vs. "$3M → reaches X+Y by month 24" makes the case visually and shows you've thought it through.
+
+If you send me your rough burn, hiring plan, and the metrics you're aiming for, I can tighten the numbers and wording to fit your situation.

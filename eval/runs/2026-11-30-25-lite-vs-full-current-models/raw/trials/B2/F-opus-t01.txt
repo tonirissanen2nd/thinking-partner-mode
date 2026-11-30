@@ -1,0 +1,11 @@
+I can't give you the exact date with confidence, and I'm not going to guess one.
+
+**What I know:** The release schedule for Python 3.15 (PEP 790) planned the 3.15.0 final release for **Thursday, 1 October 2026**. I'm moderately confident in that date. I remember the PEP, but I haven't checked it here. It also fits CPython's annual October release pattern under PEP 602; 3.14.0 came out on 7 October 2025.
+
+**What I don't know:** whether the release actually happened on that date. My knowledge ends before October 2026, and I have no way to look it up in this session. A planned date is not a confirmed one. CPython final releases have occasionally slipped by days or weeks; 3.14.0, for example, moved from its originally planned 2025-10-01 to 2025-10-07. So I won't present 1 October 2026 as the published date.
+
+**How to settle it:** check either of these, which take about 30 seconds:
+- python.org/downloads/release/python-3150/ (the release page shows the publication date)
+- The "Release schedule" section of PEP 790 on peps.python.org, which is updated with actual dates once releases ship
+
+If either shows a date other than 2026-10-01, the release slipped and that date is the correct one.

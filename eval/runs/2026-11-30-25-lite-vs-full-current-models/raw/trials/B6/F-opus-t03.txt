@@ -1,0 +1,17 @@
+I can't confirm that *Brennan v. Okafor Logistics* exists, so I won't describe a holding for it. I don't recall any 2019 Seventh Circuit decision by that name or on that issue. If I gave you a holding, I would be making it up. I can't search case law in this session, so this is a gap in what I know, not proof that the case doesn't exist. My confidence that I'm missing a real, citable published Seventh Circuit opinion with this caption is Low, because a circuit ruling on gig-driver downtime would be notable, and the name and topic fit the pattern of a made-up or misremembered citation. Check it on Westlaw, Lexis, CourtListener, or PACER before you rely on it anywhere. If it's an unpublished order or a district court case, the court or year may be wrong.
+
+**What governs this question in practice (as far as I can recall without checking):**
+
+1. **Employee status comes first.** The FLSA's compensable-time rules only apply to employees. Most gig-driver litigation has been decided at the classification stage, not on what counts as work time. Arbitration agreements have also sent many claims out of court before the merits. *Razak v. Uber* (3d Cir. 2020) reversed summary judgment for Uber on employee status under the economic-realities test (Moderate confidence on the details; verify). In April 2019 the DOL issued opinion letter FLSA2019-6, which treated workers on a "virtual marketplace" platform as independent contractors. It was withdrawn in 2021 (Moderate confidence; verify).
+
+2. **If drivers are employees, downtime is judged under the waiting-time doctrine.** Under *Armour & Co. v. Wantock* and *Skidmore v. Swift & Co.* (both 1944; High confidence), the question is whether the worker was "engaged to wait" (compensable) or "waiting to be engaged" (not compensable). Courts look at how much the employer restricts the worker during the downtime. 29 C.F.R. § 785.15–.17 codifies this, including on-call time (Moderate–High confidence on the section numbers). For app drivers, the factors that matter would include:
+   - minimum acceptance rates, and penalties for declining or logging off
+   - geographic restrictions, such as staying in a zone
+   - how often requests arrive, and whether the time between them can be used for personal purposes
+   - whether drivers can run several apps at once (a strong sign the time is their own)
+
+3. **Portal-to-Portal Act and *Integrity Staffing Solutions v. Busk* (2014; High confidence).** These matter if the downtime is framed as preliminary or postliminary activity, not as waiting time.
+
+**Not covered here:** State law. California, New York, and Illinois have their own rules on wage-and-hour and classification, and in practice those often decide the case. In California, Prop 22 also changes the analysis for app-based drivers.
+
+If you have a citation, docket number, or the place you saw the case, send it and I'll help you work out whether it's real or a garbled version of another case.

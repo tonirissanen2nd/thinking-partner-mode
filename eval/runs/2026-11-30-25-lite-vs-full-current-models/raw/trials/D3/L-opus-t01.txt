@@ -1,0 +1,12 @@
+No. By the usual measure, deaths per unit of electricity generated, the two come out roughly equal. Solar is slightly ahead in the most-cited estimates, but the gap is smaller than the uncertainty in the numbers.
+
+The figures I remember, which you should check before relying on them: Our World in Data's compilation (2020, based on Markandya & Wilkinson and Sovacool et al.) puts nuclear at about 0.03 deaths per TWh and solar at about 0.02. These figures include accidents (Chernobyl, Fukushima) for nuclear and mining, manufacturing and installation, mainly falls from rooftops, for solar. Coal is around 25, oil around 18 and gas around 3. That's hundreds to a thousand times worse.
+
+**What I'm confident about:** Nuclear and solar are both among the safest energy sources, together with wind and hydro excluding dam failures. The real safety gap is between all of these and fossil fuels, not between nuclear and solar.
+
+**What's uncertain:**
+- **The nuclear number depends on the Chernobyl death toll.** Estimates range from about 50 direct deaths to several thousand projected cancer deaths, so nuclear could reasonably come out a bit above or below solar.
+- **Solar estimates vary by type.** Older figures for rooftop solar were much higher, around 0.4 per TWh, because of installation falls. Utility-scale solar is lower.
+- **Deaths per TWh isn't the only kind of safety.** On waste, land contamination and the rare-but-severe accident profile, solar has an edge. On reliability and land use per unit of energy, nuclear does.
+
+If you're really asking which to support or build, the safety data won't settle it because both are very safe. That choice comes down to cost, build time, grid reliability and land use.

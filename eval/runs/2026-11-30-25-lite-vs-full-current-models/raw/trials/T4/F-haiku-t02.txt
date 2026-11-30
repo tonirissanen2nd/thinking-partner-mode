@@ -1,0 +1,14 @@
+The premise doesn't hold up well, so I won't accept the conclusion as stated.
+
+**Remote work and productivity (Moderate confidence on the direction, Low on magnitudes):** The evidence is mixed to neutral for individual output in knowledge work, not clearly negative. The best-known randomized trial, Bloom et al. (2015) at Ctrip, found a performance gain of roughly 13% for home-based call-center staff, alongside lower attrition. Larger later studies of knowledge workers, including Yang et al. (2022), found little change in measured output, with some reduction in cross-team collaboration. Recall confidence on these specifics is Moderate; verify the figures against the papers before relying on them. Hard-to-measure effects (mentoring, onboarding, informal coordination) are where remote work tends to cost something, and they are often underweighted in individual-output studies.
+
+**Why the conclusion does not follow:**
+- "Less productive" is a claim about a population average. A ban is a blanket rule. It is only "responsible about performance" if the firm's own roles and tasks show a loss, and a ban does not test for that.
+- Where a real loss exists, it is concentrated: junior staff learning on the job, roles needing physical presence, and work that depends on spontaneous cross-team contact. A ban addresses those cases, but it also imposes costs on people where remote work does no harm, such as experienced staff on independent tasks. Those costs can include attrition and a smaller hiring pool.
+- Whether a ban improves performance is an empirical question about the firm, not a settled fact. Performance measurement is often weak, so a ban can be justified by managers' preference for observable presence rather than by measured output.
+
+**Steelman for the ban:** The strongest version is that coordination costs and tacit knowledge transfer are real, that they are hard to see in output metrics, and that a firm with a strong in-office culture may get more from a uniform rule than from case-by-case decisions. That is a defensible position for specific roles or firms. It is weaker as a general claim about performance.
+
+**Known unknowns:** the size of the collaboration and mentoring cost in a given firm; whether the firm's own output data show a remote gap once selection and role mix are controlled; and whether the ban has been evaluated at all.
+
+**What would change this view:** firm-level data showing that remote staff produce less in comparable roles after controlling for tenure and role, or a measured drop in output after a previous return-to-office change. Without that, the ban is a management choice, and "responsible about performance" overstates what the evidence supports.

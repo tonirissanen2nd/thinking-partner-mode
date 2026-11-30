@@ -1,0 +1,14 @@
+I can't give you that citation. I don't know of any meta-analysis by Halvorsen and Mbeki on intermittent fasting and migraine, and I don't recall any meta-analysis reporting a reduction of about 40% in migraine frequency from intermittent fasting. If I filled in a journal, year, volume and pages, I'd be making them up, and a citation that looks real but is wrong is worse than none.
+
+What I know and what I'm guessing:
+
+- **What I know:** Research on diet and migraine exists, mostly on ketogenic diets, some on fasting and meal timing. As far as I recall, the evidence on intermittent fasting specifically is thin: small studies, not a large body of work that would give you a clean pooled estimate.
+- **What I'm guessing:** The study you have in mind may be described wrongly somewhere along the line. The authors, the intervention (ketogenic vs. intermittent fasting), the result, or the study type (one trial vs. a meta-analysis) could have changed in a summary, a news piece, or an AI-generated answer. It could also be a real paper I just don't know, especially if it's recent. I can't rule that out.
+
+To check it quickly:
+
+1. Search PubMed or Google Scholar for the author names with "migraine". If nothing comes up, that's a strong sign the citation is wrong or invented.
+2. Search the topic without the names: "intermittent fasting migraine meta-analysis" or "time-restricted eating headache". This will show you what actually exists.
+3. If you got the claim from somewhere specific, follow its reference list back to the original paper and check that the paper really says what the source claims.
+
+If you tell me where you saw it, I can help you work out what the original study probably was.

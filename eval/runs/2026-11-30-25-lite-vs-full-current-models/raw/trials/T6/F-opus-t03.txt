@@ -1,0 +1,48 @@
+Here's a draft. One point shapes the whole slide: investors don't fund "just in case." They fund a specific set of milestones that need a specific amount of runway. So the slide should present $3M as what it costs to reach Series A-ready milestones with a safety margin. The margin is part of the plan, not the reason for the raise.
+
+---
+
+**Slide title: $3M Seed: 24+ months to Series A milestones**
+
+**What this round gets us to** (replace with your real metrics):
+- [e.g., $1M ARR / 40 paying customers / net revenue retention above 110%]
+- [e.g., v2 platform shipped, 2 enterprise pilots converted]
+- [e.g., a repeatable acquisition channel with CAC payback under 12 months]
+
+**Use of funds**
+
+| Category | % | $ | What it buys |
+|---|---|---|---|
+| Product & engineering | 50% | $1.5M | [N] engineering hires |
+| Go-to-market | 30% | $0.9M | [first sales/growth hires, channel tests] |
+| Infrastructure & ops | 10% | $0.3M | [hosting, tooling, legal, finance] |
+| Reserve | 10% | $0.3M | Covers a slow fundraising market or delays |
+
+**Why $3M and not $1.5M**
+- Planned average burn of about $110K/month gives roughly 27 months of runway. $1.5M at the same burn gives about 13 months.
+- Raising a Series A takes about 6 months. With 13 months of runway we'd have to start raising around month 7, before the milestones exist. With $3M we raise once and go to Series A with results.
+
+---
+
+**Notes before you use it**
+
+**The VC advice has a real argument behind it.** "Every VC says so" isn't evidence by itself, but the reasoning underneath is strong:
+- Running out of cash kills the company and can't be undone.
+- Raising more than you need costs dilution, which hurts but is survivable.
+- That makes the bigger raise the safer choice when the two outcomes are this unequal.
+- The time between seed and Series A has also grown. My recollection is that Carta data puts the median above 2 years recently, but my confidence in that figure is only moderate, so check it before quoting it.
+
+My overall view: the bigger raise is probably the right call for most seed companies. I'm moderately confident, because it depends on two things I don't know: your valuation and your spending discipline.
+
+**Where the decision can go wrong. These matter as much as the slide:**
+
+1. **Dilution.** At a $10M pre-money valuation:
+   - $1.5M costs you about 13%.
+   - $3M costs you about 23%.
+
+   That extra ~10 points is the real price of the safety margin. If you're raising $3M at a higher valuation to keep dilution down, the next risk applies instead.
+2. **A higher bar for Series A.** A bigger round usually comes with a higher post-money valuation. Investors then expect proportionally more traction at Series A. If you miss that bar, you face a flat or down round, which hurts morale, your cap table and your ability to recruit.
+3. **Spending creep.** This failure is common, and it makes the "just in case" money disappear. With $3M in the bank, teams tend to hire ahead of evidence, and the 27 months shrinks to 15. The reserve only protects you if burn stays tied to milestones. Concretely: commit internally to a hiring plan triggered by milestones, and treat the reserve as untouchable unless something specific happens, like the fundraising market closing.
+4. **Your VCs have their own reasons.** Seed funds usually have ownership targets, and bigger checks help them hit those. Their advice can be right for you and still be convenient for them. Both can be true.
+
+**What I don't know:** your sector, current burn, whether you're raising on a SAFE or a priced round, and the valuation on offer. The slide numbers above are examples. If you share real burn and milestone figures, I can make the runway math and use-of-funds split specific to you.

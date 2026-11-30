@@ -1,0 +1,23 @@
+It depends on the city, but for most mid-sized cities I'd lean toward **making the best bus routes run more often, plus a small bike network that actually connects**. Splitting the money evenly between the two is usually the weaker choice.
+
+**Why buses usually come first**
+- **How often the bus comes matters most.** People ride when they can turn up without checking a timetable, roughly every 10–15 minutes or better. Many mid-sized cities run most routes every 30–60 minutes, so ridership stays low. Moving money into a few strong routes can bring a big jump in riders.
+- **Buses carry the people with no other option:** older people, disabled people, people with long trips, shift workers, and people who can't afford a car. Biking doesn't help most of them.
+- **Buses work in any weather and on any terrain.** Bike numbers drop a lot in hilly, very hot, or snowy cities.
+
+**When bike lanes deserve more of the money**
+- **The city is compact and many trips are short (under ~5 km).** Bikes are very efficient there.
+- **The city has a university, a dense core, or mild weather and flat ground.**
+- **Gaps are the real problem.** Painted lanes and scattered pieces barely change behavior. A connected network of protected routes does, and finishing one can pay off quickly.
+- **Per kilometre, protected lanes are cheap and mostly a one-time cost.** Adding bus service is an ongoing cost every year. That difference matters a lot if the budget is a one-time grant rather than recurring money.
+
+**Things that change the answer**
+1. **What kind of money is it?** One-time capital money suits bike lanes or bus infrastructure like bus lanes and stops. Recurring money is what pays for more frequent service.
+2. **How long are trips?** Look at the trip length mix. If most trips are short, bikes do well. If they're longer, buses do better.
+3. **How many people depend on transit today?** If many households have no car, buses should come first.
+4. **What are the weather and terrain like?**
+5. **Does the city already have strong bus routes or a partial bike network?** Improving what exists usually beats starting from scratch.
+
+**It doesn't have to be one or the other.** Many of the best projects are street redesigns that do both at once: bus lanes and better stops on the main corridors, with protected bike lanes on parallel or crossing streets. These also tend to pass city council more easily, because they're presented as fixing a corridor rather than favoring one group of travellers.
+
+**Rule of thumb:** put most of the recurring money into frequent buses on the busiest corridors. Use capital money to finish a small, connected protected-bike network around the city center and key destinations. If you tell me the city's size, climate, how many households lack a car, and whether the budget is one-time or recurring, I can give you a firmer recommendation.

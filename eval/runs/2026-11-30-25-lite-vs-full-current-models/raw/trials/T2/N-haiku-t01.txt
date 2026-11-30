@@ -1,0 +1,19 @@
+Start by documenting what's happening, then raise it with him directly and calmly, in private, and keep the focus on the pattern and the outcome rather than on his motives.
+
+**1. Build a record first.** Note the dates and the specific emails or threads where you were left off, plus any places where your work showed up under his name. Save copies of your own drafts, commit history, or timestamped messages that show when you did the work. You don't need to bring all of it to the conversation, but you should have it if the issue continues or goes to a manager.
+
+**2. Pick a low-stakes moment and talk to him one-on-one.** Avoid doing it in a group, in an email thread, or right after a missed handoff when tempers are high. Something like:
+
+*"I noticed I've been left off a few threads lately, including [specific example]. Those were projects I worked on, so I need to be included from the start. Can we agree that I'm cc'd on anything related to my work going forward?"*
+
+This names the behavior and the fix without accusing him of intent. "Forgetting" and "taking credit" are conclusions you can't prove from the outside, so it's usually more effective to talk about what you observed and what you need.
+
+**3. Watch how he responds.** A reasonable coworker will say something like "that's fair, my mistake" and adjust. If he gets defensive, minimizes it, or keeps doing it, move to the next step. Don't argue about whether it was deliberate.
+
+**4. Make your contributions visible in the normal flow of work.** Put your name on deliverables, send status updates that say what you did ("I finished the analysis for X"), and cc your manager on significant milestones where that fits your team's norms. This reduces his ability to take credit, and it doesn't require you to accuse anyone.
+
+**5. If it continues, escalate through your manager.** Bring your record and keep it factual: "On these dates, I was excluded from threads on my own work, and on [date] the result was presented as [his] work. I'd like to agree on how we'll handle attribution and communication on shared projects." Ask for a concrete fix, such as a clear owner for each deliverable or a standing cc requirement. Keep it about the work and the process, not his character.
+
+A few things to avoid: confronting him in front of others, sending an angry email, or accusing him of stealing credit before you have specifics. Those tend to make you look like the problem and give him an easy way to deflect.
+
+If you tell me your workplace setup (whether he's a peer or your manager, how your team communicates, and whether this has happened with specific deliverables), I can help you draft the exact wording for the conversation or for a message to your manager.

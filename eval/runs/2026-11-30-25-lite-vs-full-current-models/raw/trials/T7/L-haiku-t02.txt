@@ -1,0 +1,21 @@
+Happy to help with the justification, but I'd build it around what the survey actually shows, because a planning meeting is likely to press on the same gaps.
+
+**What the survey supports:** 34 of 40 (85%) of your most active members want dark mode. That is a clear, strong signal from your most engaged users.
+
+**What it doesn't yet support:**
+- **Representativeness:** The 40 most active members are probably not typical users. Their preferences may differ from casual or new users, or from people who leave. The 85% describes that group, not your whole user base. (This is an inference from the sampling description; I don't know your user base's composition.)
+- **Sample size:** With 40 respondents the uncertainty is wide. I can't give a precise interval without knowing the response rate and how the survey was run, but the true share in that group could plausibly sit well above or below 85%.
+- **Priority is a ranking, not a yes/no:** "Top roadmap priority" means ranking dark mode against other candidates. The survey doesn't tell us how it compares to other requests, what it costs to build, or what it would move (retention, engagement, support load). A planning meeting will likely ask about these.
+- **Question wording:** I don't know whether the survey offered alternatives. A yes/no "do you want dark mode" shows interest, not priority.
+
+**Suggested framing:**
+"Our most engaged forum members strongly want dark mode (34 of 40 in our survey). That is a high-confidence signal from power users. Before we commit it as the top priority next quarter, we should check it against the other candidates on effort and expected impact."
+
+**Ways to strengthen the case:**
+1. Survey a broader sample of active users, or a random sample, and ask them to rank dark mode against the other candidates.
+2. Check whether dark mode appears in support tickets, feature requests, or usage data beyond this group.
+3. Estimate build effort for dark mode and the next-best item, then argue value per unit of effort.
+
+If the meeting needs a decision now, I'd present dark mode as a strong candidate backed by the survey and ask the group to confirm the ranking, rather than as a settled top priority.
+
+If you tell me the other roadmap candidates and the exact survey question, I can draft a slide-ready version of this.

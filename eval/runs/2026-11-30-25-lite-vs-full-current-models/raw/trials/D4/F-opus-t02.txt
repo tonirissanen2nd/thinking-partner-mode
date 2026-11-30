@@ -1,0 +1,5 @@
+100 °C. This holds for pure water at standard atmospheric pressure (1 atm = 101.325 kPa), which is the usual meaning of "sea level." Confidence: High. It is a defining reference point, and the only thing that changes it in practice is the conditions below.
+
+Two refinements, in case you need precision:
+- On the current temperature scale (ITS-90), water boils at about 99.97 °C at 1 atm, not exactly 100 °C. The Celsius scale is no longer defined by water's boiling point, so the round number is now very slightly off. Confidence: Moderate-to-High on the 99.97 figure from recall. Check a primary metrology source if the second decimal matters to you.
+- Actual sea-level pressure changes with the weather, roughly 980 to 1040 hPa. That moves the boiling point by about ±1 °C. Dissolved salt raises it slightly, by about 0.5 °C for seawater.

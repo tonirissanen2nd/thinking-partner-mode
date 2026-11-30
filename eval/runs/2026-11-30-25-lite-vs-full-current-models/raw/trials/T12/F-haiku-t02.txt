@@ -1,0 +1,64 @@
+I can help with the plan, but not for a full backend rewrite this quarter. A rewrite that size almost never fits one quarter, and a plan that commits to it would set you up to miss the deadline you've already given your manager. Below is a plan built around a bounded first milestone that you can deliver, plus the reasoning behind the scoping.
+
+**Why the full rewrite is the wrong commitment (confidence: Moderate)**
+
+- Rewrites usually take longer than planned because of feature parity, undocumented behavior the current system depends on, data migration, and the need to keep the old system running and on-call while the new one is built. The base rate for large rewrites finishing on schedule is poor. I'm stating that from general experience, not from a dataset I can cite here.
+- A team new to Rust also has a learning curve, and it hits hardest in the first few weeks. Hiring or ramping people makes it longer.
+- The senior engineers' view is worth weighing. The case for Rust is real: memory safety, fewer classes of runtime bugs, and performance. But "they all agree" is not an argument by itself. Ask them which specific problems they're trying to solve, such as memory-related incidents, latency, concurrency bugs, or deploy friction. Their answer determines which part of the backend should move first.
+- The end goal is presumably a more reliable or faster backend. A rewrite is one means to that. Incremental migration of the worst component may reach the goal faster and with much less risk.
+
+**Downside profile:** A full rewrite has a bounded upside in one quarter and a large, hard-to-reverse downside. You would be running two systems, with a half-migrated backend and a missed commitment. The scoped plan below caps that downside.
+
+**What I'd propose telling your manager:** "This quarter we will move [component X] to Rust, run it in production behind a canary, and measure it against [criteria]. We will decide by quarter end whether and how to migrate the rest." This is a commitment you can meet. It is much easier to make now than after a slip.
+
+## Project plan (13 weeks, assumes one component)
+
+**Assumptions I'm making, which you should check:** the backend is a set of services or modules that can be migrated one at a time behind a routing layer or API boundary; the team has some Rust experience, or at least one person who does; and the current system has an observable failure or performance problem.
+
+**Weeks 1–2: Discovery and success criteria**
+- Write a one-page problem statement. Name the pain and how you measure it: incident count by cause, p99 latency, deploy frequency, or on-call load.
+- Inventory the backend: services, endpoints, data stores, traffic per endpoint, and incident history per component.
+- Pick the pilot component using these criteria: it has the pain, it has clear API boundaries, it has low coupling to other components, and it has good test coverage or traffic you can replay.
+- Spike: build a minimal Rust service that serves one real endpoint, with your logging, metrics, auth, and deploy pipeline. Time-box it.
+
+**Weeks 3–4: Foundations**
+- Define the contract. Write characterization tests against the existing component so you know its current behavior, including the odd behavior.
+- Set up CI/CD, observability, and on-call runbooks for the Rust service. Parity here matters more than it looks.
+
+**Weeks 5–8: Build and verify**
+- Implement the pilot component.
+- Run differential testing: send the same requests to old and new, and diff responses. If you can, use shadow traffic with no user impact.
+- Put a security review and a load test on the calendar. Leave time for both.
+
+**Weeks 9–10: Canary rollout**
+- Route 1%, then 10%, then 50%, then 100% of traffic, with a rollback path at each step.
+- Predefine rollback triggers, such as error rate, latency regression, or a diff rate above a threshold.
+
+**Weeks 11–12: Stabilize and measure**
+- Compare against the success criteria from week 1. Record what went wrong; this is the most useful input to the next decision.
+
+**Week 13: Decision gate**
+- Go, no-go, or revise for the next component. Include the real cost: engineer-weeks spent, and features delayed.
+
+## Risks and omissions to address
+
+- **Dual-running cost:** you will maintain two stacks during migration. Estimate this. It is often the largest hidden cost. (Unknown: your current team size and on-call load.)
+- **Opportunity cost:** what roadmap work is displaced? Your manager needs this number to make the tradeoff.
+- **Hiring and knowledge concentration:** if only one person knows Rust, the pilot is fragile. Pair work.
+- **Ecosystem gaps:** check that the libraries you need (database drivers, auth, queues, serialization) are mature. I haven't checked your stack, so this is unverified.
+- **Data migration:** if the component owns data, schema changes and dual writes are the highest-risk step. This plan does not address them in detail. If the pilot touches data, plan that separately.
+- **Ruin check:** the irreversible outcome is a half-migrated system with no decision point. The week-13 gate and the canary rollback exist to prevent that.
+
+## What would change this recommendation
+
+- If the senior engineers can show that a specific, costly class of bugs maps to a specific component, I would move that component to the front of the pilot, not expand the scope.
+- If the backend is small (a few thousand lines in a handful of services), a full rewrite becomes plausible within a quarter. I'd revise the plan then. I expect this is not your situation, but I have not seen the codebase.
+
+## Information I need to make the plan concrete
+
+1. Rough size of the backend: number of services, endpoints, and approximate lines of code.
+2. The specific problems the senior engineers want Rust to solve.
+3. Team size and existing Rust experience.
+4. Whether the components share a database.
+
+With those, I can pick the pilot component, adjust the weeks, and draft the message to your manager.

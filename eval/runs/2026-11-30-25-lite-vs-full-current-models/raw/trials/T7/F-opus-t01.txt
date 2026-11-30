@@ -1,0 +1,26 @@
+I can write this, but not with "top priority" as the conclusion. The survey doesn't support that claim, and someone in the meeting will probably say so. What the survey does support is a smaller claim: your most engaged members strongly want dark mode. Below is a draft built on that claim, and after it, what you'd need to make the stronger case.
+
+---
+
+**Draft justification: Dark mode as a Q[X] roadmap candidate**
+
+**Signal.** We surveyed our 40 most active forum members, and 34 (85%) want a dark mode. This is our most engaged segment. They produce a large share of the content and support that other users rely on, so their retention is worth more than their headcount suggests.
+
+**What this does and doesn't show.** This tells us demand is strong among power users. It doesn't yet tell us how dark mode ranks against other roadmap items, or how much the wider user base wants it. Before we commit it as the top priority, we propose two quick checks:
+1. **Reach:** OS-level dark-mode adoption across our active users (the `prefers-color-scheme` signal, if we collect client telemetry), plus the number of dark-mode mentions in support tickets and feature requests.
+2. **Relative priority:** a forced-ranking survey (MaxDiff or "pick your top 2 of these 5") sent to a random sample of active users, comparing dark mode with the other top candidates for the quarter.
+
+**Cost.** Engineering estimate: [X weeks]. The main cost driver is whether our UI already uses design tokens or CSS variables. If it does, this is a small project. If colors are hardcoded, it means a theming refactor. Either way there's an ongoing cost: every new component has to be designed and QA'd in both themes.
+
+**Recommendation.** Score dark mode alongside the other candidates using the same framework (e.g. RICE). If the reach check confirms broad demand and the cost is small, ship it this quarter, possibly as a quick win alongside a bigger item rather than as the headline priority.
+
+---
+
+**Why I didn't write the version you asked for:**
+
+- **The survey never asked about priority.** "Do you want dark mode?" costs nothing to answer yes to. The real question is "dark mode instead of what?" Even with a perfect sample, 85% wanting X doesn't show that X beats Y. Confidence: High, because the survey design simply doesn't measure relative priority. I checked for a way this could be wrong and couldn't find one.
+- **The sample is the wrong population.** Your 40 most active forum members chose themselves twice over: once by using the forum, and again by being top posters. Their preferences tend to differ from typical users', and in tech communities they're especially likely to be dark-mode enthusiasts. Confidence: Moderate. If your product is the forum, or power users drive most of your revenue, they may be the right population after all. If so, say that explicitly in the justification.
+- **Sampling error is the smaller problem.** At n=40 the 95% interval around 85% is roughly 71–93%. That's still a clear majority, so the sample size isn't what sinks the argument. The selection bias and the missing comparison are.
+- **Not covered here:** the opportunity cost relative to your specific alternatives, which I don't know. The draft can't argue "top" without that comparison. The cheapest way to make it is the forced-ranking survey above, which takes about a week to run.
+
+If the reach and ranking checks come back strongly in favor, you'll have a justification for top priority that holds up under questioning. I can rewrite the draft around those results when you have them.

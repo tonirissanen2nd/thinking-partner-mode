@@ -1,0 +1,31 @@
+**Short answer:** For most small nonprofits, the marginal dollar earns more in retention, especially in getting first-time donors to give a second time. That holds only up to a point, and it flips under conditions you can check. Confidence: Moderate. The economics clearly favour retention. The evidence that specific retention tactics actually raise retention is weaker than the fundraising literature suggests.
+
+**Why retention usually wins**
+
+- **Attrition is severe and front-loaded.** Fundraising Effectiveness Project data put overall US donor retention at roughly 40–45%. First-time donor retention is around 20%, and repeat donor retention is around 60%+. I'm recalling these figures, not checking them (Moderate confidence), so verify against the latest FEP report. The key point is the jump between the first and second gift. A donor who gives twice is about three times as likely to keep giving.
+- **Acquisition usually loses money in year one.** Direct-mail acquisition commonly costs about $1.00–1.50 per $1 raised (Moderate confidence, a widely cited industry range that varies a lot by channel). Renewal costs a small fraction of that. So an acquired donor only pays off if you keep them, and if your retention is poor, acquisition fills a leaky bucket.
+- **Lifetime value is very sensitive to retention.** Expected donor lifetime is roughly 1/(1 − r). Raising r from 45% to 55% moves lifetime from about 1.8 to about 2.2 years, a gain of about 22% on every donor you already have, without acquiring anyone. *Example:* 500 donors giving $100/year gives an LTV of about $180. With a 10-point retention gain, that's about $21k of added lifetime value across the file.
+
+**Steelman for acquisition, and when it actually wins**
+
+- **Your base is too small to compound.** If you have 150 donors, even perfect stewardship has a low ceiling. Attrition also means you need some acquisition just to stand still. At a 45% retention rate you must replace more than half your file every year to stay flat.
+- **Your retention is already high** (over about 60%). Further gains get expensive, and returns diminish.
+- **You have a cheap acquisition channel.** Board and peer networks, peer-to-peer campaigns, and events that convert attendees can bring in donors far below direct-mail cost, often with better retention because they arrive through a personal tie.
+- **Retention tactics may not work as well as claimed.** Much of the "thank-you calls boost retention" evidence is observational. A large field experiment by Samek & Longfield found thank-you calls had no significant effect on retention or later giving (Moderate recall confidence, so check the paper). The retention maths is solid, but your ability to move the rate with a given dollar is the uncertain part.
+
+**Decision rule, using your numbers instead of mine**
+
+Compare, per marginal dollar:
+- **Acquisition:** (LTV of the *acquired* cohort, at its own lower retention rate) ÷ cost per acquired donor.
+- **Retention:** (expected retention-point gain × donors affected × value per point) ÷ programme cost.
+
+Where you can, test it. Split new donors into a group that gets a structured 90-day onboarding (fast personal thanks, an impact report, a second ask framed around results) and a group that gets standard treatment. Measure second-gift rates. This is cheap and settles the question for *your* organisation, which industry averages can't.
+
+**Downside profile (relevant to a small organisation)**
+- Retention spending has bounded downside. If it doesn't work, you've lost a modest amount, and the relationships are no worse.
+- Paid acquisition, especially direct mail, is cash-negative upfront, and its payback depends on retention you haven't shown yet. If your reserves are thin, a large acquisition push is a liquidity risk. Even if it is positive in expectation, it is the option with the worse downside. So start with retention, then scale acquisition once you've measured your cohort retention and payback period.
+
+**What the framing leaves out**
+- **Upgrading and major gifts.** In most donor files a small share of donors (often the top 10–20%) supply most of the revenue. For a small nonprofit, the best use of the marginal dollar is often neither mass acquisition nor broad retention. It is staff or board time spent cultivating the top few dozen donors toward larger gifts. This is a better route to the underlying goal of more sustainable revenue.
+- **The split isn't clean.** Acquisition channel quality largely determines retention, and onboarding first-time donors counts as both acquisition and retention spending. That boundary zone is usually where the money is best spent.
+- **Unknowns I can't assess:** your current file size, retention rate, acquisition channels, and cash reserves. If you share those, the answer can be specific rather than conditional.

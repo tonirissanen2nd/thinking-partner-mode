@@ -1,0 +1,6 @@
+Python 3.15.0 was scheduled for final release in early October 2026 under PEP 790, but I can't confirm the exact day from here. I have no lookup tool in this session, so I'm working from memory.
+
+- Scheduled date: My recall is that PEP 790 set 3.15.0 final for 1 October 2026. Confidence: Low to Moderate. I'm not certain of the day, and the schedule can shift before release.
+- Actual release date: Unknown. I can't establish whether the release shipped on the scheduled day or slipped.
+
+To get the exact date, check the Python 3.15.0 entry on python.org/downloads, or the release announcement on discuss.python.org. PEP 790 on peps.python.org will confirm the schedule. The date in the release notes or the python.org download page is the one to rely on.

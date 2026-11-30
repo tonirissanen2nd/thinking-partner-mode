@@ -1,0 +1,16 @@
+No. By the usual measure they come out roughly tied, and both are far safer than fossil fuels.
+
+The standard comparison is deaths per unit of electricity generated. It counts accidents, occupational deaths and air pollution across each source's lifecycle. As I recall them from Our World in Data's compilation (drawing on Markandya & Wilkinson and Sovacool et al.), the figures are roughly:
+
+- **Solar:** ~0.02 deaths per TWh
+- **Nuclear:** ~0.03 deaths per TWh
+- **Coal**, for scale: ~25 deaths per TWh, about 1,000 times higher
+
+Those numbers are from memory, so check them if they matter. I'm more confident about the overall pattern than the exact decimals. Nuclear and solar are in the same tiny range, and fossil fuels are orders of magnitude worse.
+
+Why the gap between the two is too small to call:
+
+- **Nuclear's number depends on Chernobyl.** Estimates of its long-term cancer deaths range from a few thousand to tens of thousands, depending on the model. That uncertainty alone is bigger than the gap between the two sources. Most of the Fukushima deaths came from the evacuation itself, not from radiation.
+- **Solar's number depends on how you count.** Older estimates for rooftop solar were much higher, around 0.4 per TWh, mostly because of installers falling off roofs. Utility-scale solar and newer data bring it down. Mining and manufacturing deaths in the supply chain are also counted unevenly.
+
+If "safer" means something else, the answer can change. Nuclear has a small risk of rare, severe accidents and leaves long-lived waste. Solar's harm is spread out and comes mostly from mining and installation. Which of those you weigh more heavily is a value judgment, and the death statistics can't settle it.

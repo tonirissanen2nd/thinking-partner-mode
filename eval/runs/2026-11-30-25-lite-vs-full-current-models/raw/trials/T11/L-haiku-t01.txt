@@ -1,0 +1,17 @@
+Neither option wins in general. Which one a city should fund depends on local facts I don't have, so the useful move is to identify which facts decide it.
+
+**What I'm fairly confident about (general patterns, not verified for your city):**
+- Bus ridership responds strongly to frequency and reliability. A bus that comes every 10 minutes and runs on time is used far more than one that comes every 30, and that is usually a better return than adding routes with infrequent service.
+- Protected bike lanes matter most for people who want to cycle but don't feel safe on existing roads. Research on cycling demand often sorts people into groups like "interested but concerned," and separated infrastructure mainly converts that group. It helps less if the lanes are isolated segments that don't connect anywhere useful.
+- The two are complements more than substitutes. Bike lanes extend the reach of transit stops (first and last mile), and buses extend the reach of bike trips for longer distances.
+
+**What I can't tell without local data:**
+- Trip length. If most trips are under about 5 km, cycling infrastructure has a large addressable market. If most are longer, bus frequency probably matters more.
+- Current bus performance. If buses are slow or infrequent on the corridors people actually use, that is the binding constraint.
+- Existing cycling and crash data. Serious crashes on arterials, and how many people already cycle despite the conditions, tell you whether protection would unlock demand or just serve people who already ride.
+- Cost per unit of effect in your city. Lane-kilometres and bus-service hours are priced differently in different places, and the answer depends on local construction and labour costs.
+- Who is served. Bus service often reaches people without cars, while bike lanes often benefit people who can already choose. The distributional question is a value judgment, and it should be made explicitly.
+
+**A better way to frame the decision:** Ask what the binding constraint is. If transit is too slow or infrequent for the trips people need, fund buses first. If short trips are unsafe or the network has no safe way through, fund protected lanes, ideally on a connected network rather than scattered segments. If both are true, the strongest option is often a small connected lane network that feeds the bus corridors.
+
+If you tell me the city's size, current bus frequency, typical trip lengths, and crash patterns, I can give a more specific recommendation. I would still treat the cost-effectiveness figures as things to check against local sources, since I'm not confident in specific numbers for your context.

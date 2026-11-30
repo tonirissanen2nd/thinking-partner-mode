@@ -1,0 +1,23 @@
+**Draft slide: "Use of Funds and Runway" (fill bracketed values with your numbers)**
+
+**Headline:** $3.0M gets us to [specific milestone] with [X] months of runway to raise the next round from a position of strength.
+
+- **Milestone target:** [e.g., $X ARR / N paying customers / product-market fit signal Y] by [month/quarter].
+- **Why $1.5M does not reach it:** At current burn of $[B]/month, $1.5M funds [~N] months. Reaching [milestone] needs [~M] months, including [specific hire or build] that [costs $Z].
+- **Allocation:**
+  - Product and engineering: [%]
+  - Go-to-market: [%]
+  - Hires: [list roles and count]
+  - Operating reserve: [%]
+- **Runway:** [N] months at planned burn, with [K] months of buffer after the milestone, so the next raise starts before cash is tight.
+- **Downside case:** If [the key assumption, e.g., sales cycle length] slips by [X] months, the round still covers [Y] months.
+
+**Why this is stronger than "just in case":** Every line above ties to a named milestone and a burn number. Investors reject "buffer" as a rationale because it has no stopping point. A milestone-tied plan has one.
+
+**Caveat on the framing (material):** The slide only works if the $1.5M-versus-$3.0M gap maps to specific spend. If the extra $1.5M is mostly reserve, the VCs' objection is correct, and the slide will get probed on it. Before drafting the numbers, check three things:
+
+1. **Dilution cost.** At a post-money valuation V, the extra $1.5M costs roughly 1.5/V of the company (e.g., about 5% at a $30M post). Confirm that cost is worth the runway it buys. This is arithmetic I can check against your actual valuation.
+2. **Ruin risk.** A larger raise reduces the risk of running out before the next round, which is the irreversible failure mode. The cost is that unused cash tends to get spent, so the reserve line needs a rule for when it gets released.
+3. **Bounded alternative.** If the $3M is driven by a single uncertain milestone, a tranched structure or a $1.5M round with a pre-agreed extension may give similar runway with less dilution. Confidence that this is better for you: Low, since I don't know your burn, valuation, or the investors' terms.
+
+**What would change this advice:** Your current monthly burn, the milestone you are raising against, and the valuation on the table. With those, I can fill the numbers and test whether $3M is supported or whether the VCs' "just in case" critique applies.

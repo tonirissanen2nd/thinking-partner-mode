@@ -1,0 +1,41 @@
+I can help with the plan, but I'd suggest a different commitment for this quarter. A full backend rewrite is usually a multi-quarter effort, and rewrites often stall with two systems running in parallel. If the plan promises the whole thing by quarter end, you'll likely miss it, and the miss will land on you. A plan that commits to a validated first step is more defensible to your manager.
+
+**Suggested framing for your manager:** "This quarter we will de-risk a Rust migration: inventory the backend, build and measure one service in Rust against the current one, and make a go/no-go decision with real numbers for the rest."
+
+**Draft project plan (about 12 weeks):**
+
+1. **Weeks 1-2: Scope and inventory**
+   - List every service, endpoint, datastore, and external dependency.
+   - Record traffic, latency and memory baselines, and SLOs.
+   - Write down the problem Rust is meant to solve (performance, memory safety, maintainability, hiring). Each goal needs a measurable criterion.
+   - Exit criteria: an agreed inventory and a written list of goals.
+
+2. **Weeks 3-5: Pick a bounded candidate and spike it**
+   - Choose one self-contained service or endpoint group with a clear API contract and modest data coupling.
+   - Build it in Rust behind the same API contract.
+   - Exit criteria: the Rust version passes the same contract tests and shadow traffic.
+
+3. **Weeks 6-9: Measure and compare**
+   - Compare latency, throughput, memory, error rates, build and deploy times, and the time it takes engineers to make changes.
+   - Record the team's learning curve honestly: how long it takes to be productive in Rust, and what that costs.
+   - Exit criteria: a comparison report with numbers, not impressions.
+
+4. **Weeks 10-12: Decide and plan the next phase**
+   - Go/no-go decision with a rough estimate for the remaining services.
+   - If go, write a multi-quarter plan using the strangler-fig pattern: route traffic endpoint by endpoint through a proxy, and move one service at a time.
+   - If no-go, document why and what to fix in the current stack instead.
+
+**Risks to name in the plan:**
+- Dual-running cost and contract drift between old and new services
+- Ramp-up time and reduced velocity while the team learns Rust
+- Hiring and onboarding constraints
+- Feature work competing for the same engineers
+- Shared database schemas that couple services and make piecemeal migration harder
+
+**Questions that would let me tailor this:**
+1. What problem is the rewrite meant to solve? Is it performance, reliability, maintainability, or something else?
+2. What does the backend look like today: language, framework, number of services, datastores?
+3. How much Rust experience does the team have?
+4. Are there hard deadlines or SLOs that constrain the migration?
+
+If you answer these, I can turn the outline into a full plan with milestones, owners, and a short note for your manager.
